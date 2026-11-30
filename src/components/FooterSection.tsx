@@ -3,6 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { getAssetPath } from "@/lib/basePath";
 
 // Kandyan Ornamental Border Band matching Figma
 function KandyanBorderBand() {
@@ -32,7 +33,7 @@ export default function FooterSection() {
             <Link href="/" className="flex items-center gap-3 group">
               <div className="w-12 h-12 relative shrink-0">
                 <Image
-                  src="/images/figma/logo_elephant.png"
+                  src={getAssetPath("/images/figma/logo_elephant.png")}
                   alt="Athugalpura Osu Crest"
                   fill
                   className="object-contain group-hover:scale-105 transition-transform"

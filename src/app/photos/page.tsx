@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { getAssetPath } from "@/lib/basePath";
 import Nav from "@/components/Nav";
 import FooterSection from "@/components/FooterSection";
 
@@ -121,7 +122,7 @@ export default function PhotosPage() {
         <div className="absolute inset-0 z-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/kandyan_dancer_ritual.jpg"
+            src={getAssetPath("/images/kandyan_dancer_ritual.jpg")}
             alt="Gallery Heritage"
             className="w-full h-full object-cover object-center opacity-30 filter contrast-125"
           />
@@ -188,7 +189,7 @@ export default function PhotosPage() {
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src={item.image}
+                  src={getAssetPath(item.image)}
                   alt={item.titleEn}
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
                 />
@@ -239,7 +240,7 @@ export default function PhotosPage() {
             <div className="relative aspect-video w-full bg-black">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={selectedPhoto.image}
+                src={getAssetPath(selectedPhoto.image)}
                 alt={selectedPhoto.titleEn}
                 className="w-full h-full object-contain"
               />

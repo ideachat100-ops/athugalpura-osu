@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import { getAssetPath } from "@/lib/basePath";
 import Nav from "@/components/Nav";
 import FooterSection from "@/components/FooterSection";
 
@@ -28,7 +29,7 @@ export default function ContactPage() {
         <div className="absolute inset-0 z-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/figma/temple_tooth_kandy.jpg"
+            src={getAssetPath("/images/figma/temple_tooth_kandy.jpg")}
             alt="Contact Athugalpura Osu"
             className="w-full h-full object-cover object-center opacity-30 filter contrast-125"
           />

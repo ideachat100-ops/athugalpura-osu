@@ -261,7 +261,7 @@ export default function ProductsPage() {
                 <div className="relative aspect-video w-full bg-[#1C1815] overflow-hidden">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
-                    src={p.image}
+                    src={getAssetPath(p.image)}
                     alt={p.titleEn}
                     className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-500"
                   />
