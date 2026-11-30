@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+  /* Exact Figma Brand Color Palette */
+  --color-brand-maroon: #581C24;
+  --color-brand-maroon-dark: #3B0A11;
+  --color-brand-maroon-deep: #2A060C;
+  
+  --color-brand-gold: #C6A15B;
+  --color-brand-gold-light: #E2C98F;
+  --color-brand-gold-dark: #A57F3A;
+  
+  --color-brand-dark: #211D19;
+  --color-brand-dark-soft: #2B2621;
+  
+  --color-brand-cream: #F5EBD8;
+  --color-brand-cream-light: #FAF3E6;
+  --color-brand-cream-card: #FDFBF7;
+  
+  --color-brand-green: #183A27;
+  --color-brand-green-dark: #122B1E;
+  --color-brand-brown: #70513A;
+
+  --font-abhaya: "Abhaya Libre", serif;
+  --font-cinzel: "Cinzel", serif;
+  --font-yaldevi: "Yaldevi", sans-serif;
+  --font-playfair: "Playfair Display", serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #211D19;
+  color: #F5EBD8;
+  font-family: var(--font-yaldevi);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #211D19;
+}
+::-webkit-scrollbar-thumb {
+  background: #C6A15B;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E2C98F;
+}
+
+/* Custom Font Helpers */
+.font-abhaya {
+  font-family: var(--font-abhaya);
+}
+.font-cinzel {
+  font-family: var(--font-cinzel);
+}
+.font-yaldevi {
+  font-family: var(--font-yaldevi);
+}
+.font-playfair {
+  font-family: var(--font-playfair);
+}
+
+/* Traditional Kandyan Geometric Border Band */
+.kandyan-border {
+  height: 24px;
+  width: 100%;
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent,
+    transparent 10px,
+    #C6A15B 10px,
+    #C6A15B 20px
+  );
+  position: relative;
+}
+
+/* Flourish divider */
+.figma-lotus-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+.figma-lotus-divider::before,
+.figma-lotus-divider::after {
+  content: "";
+  height: 1px;
+  width: 60px;
+  background: linear-gradient(90deg, transparent, #C6A15B);
+}
+.figma-lotus-divider::after {
+  background: linear-gradient(90deg, #C6A15B, transparent);
+}

@@ -1,0 +1,2603 @@
+
+==================== PAGE: About (6:412) ====================
+About – Desktop 1440 (6:412, FRAME)
+  Nav (sticky) (6:413, INSTANCE)
+    Logo (I6:413;2:19, FRAME)
+      Wordmark (I6:413;2:30, FRAME)
+        brandSi (I6:413;2:31, TEXT) [Abhaya Libre ExtraBold 800, 28px] -> "ඇතුගල්පුර ඔසු"
+        brandEn (I6:413;2:32, TEXT) [Cinzel 400, 10px] -> "ATHUGALPURA OSU"
+    Frame 1 (I6:413;16:1622, FRAME)
+      Links (I6:413;2:33, FRAME)
+        NavItem / HOME (I6:413;2:34, FRAME)
+          si (I6:413;2:35, TEXT) [Yaldevi 500, 13px] -> "මුල් පිටුව"
+          en (I6:413;2:36, TEXT) [Cinzel 400, 11px] -> "HOME"
+        NavItem / ABOUT (I6:413;2:37, FRAME)
+          si (I6:413;2:38, TEXT) [Yaldevi 500, 13px] -> "අප ගැන"
+          en (I6:413;2:39, TEXT) [Cinzel 400, 11px] -> "ABOUT"
+        NavItem / SERVICES (I6:413;2:40, FRAME)
+          si (I6:413;2:41, TEXT) [Yaldevi 500, 13px] -> "සේවා"
+          en (I6:413;2:42, TEXT) [Cinzel 400, 11px] -> "SERVICES"
+        NavItem / PRODUCTS (I6:413;2:43, FRAME)
+          si (I6:413;2:44, TEXT) [Yaldevi 500, 13px] -> "නිෂ්පාදන"
+          en (I6:413;2:45, TEXT) [Cinzel 400, 11px] -> "PRODUCTS"
+        NavItem / PHOTOS (I6:413;2:46, FRAME)
+          si (I6:413;2:47, TEXT) [Yaldevi 500, 13px] -> "ඡායාරූප"
+          en (I6:413;2:48, TEXT) [Cinzel 400, 11px] -> "PHOTOS"
+        NavItem / CONTACT (I6:413;2:49, FRAME)
+          si (I6:413;2:50, TEXT) [Yaldevi 500, 13px] -> "සම්බන්ධ වන්න"
+          en (I6:413;2:51, TEXT) [Cinzel 400, 11px] -> "CONTACT"
+    Order Now CTA (I6:413;2:52, INSTANCE)
+      en (I6:413;2:52;2:15, TEXT) [Cinzel 700, 12px] -> "ORDER NOW"
+      Rectangle (I6:413;2:52;2:16, RECTANGLE)
+      si (I6:413;2:52;2:17, TEXT) [Abhaya Libre SemiBold 600, 17px] -> "ඇණවුම"
+  Page Hero (6:451, FRAME)
+    Lotus mandala (decor) (6:452, FRAME)
+      Temple_of_the_Tooth,_Kandy_0517 1 (26:1776, RECTANGLE) [IMAGE: 31e9f929aeb843bc2404bf06e7a43a8a5b4ce5a7]
+    HOME / ABOUT US (6:462, TEXT) [Cinzel 700, 12px] -> "HOME  /  ABOUT US"
+    අප ගැන (6:463, TEXT) [Abhaya Libre ExtraBold 800, 76px] -> "අප ගැන"
+    ABOUT ATHUGALPURA OSU (6:464, TEXT) [Cinzel 400, 18px] -> "ABOUT ATHUGALPURA OSU"
+    Ornament / Lotus Divider (6:465, FRAME)
+      Rectangle (6:466, RECTANGLE)
+      lotus (6:467, FRAME)
+        Vector (6:468, VECTOR)
+        Vector (6:469, VECTOR)
+        Vector (6:470, VECTOR)
+        Vector (6:471, VECTOR)
+        Vector (6:472, VECTOR)
+        Vector (6:473, VECTOR)
+        Vector (6:474, VECTOR)
+        Vector (6:475, VECTOR)
+        Vector (6:476, VECTOR)
+      Rectangle (6:477, RECTANGLE)
+    Kandyan border band (6:478, FRAME)
+      Vector (6:479, VECTOR)
+      Vector (6:480, VECTOR)
+      Vector (6:481, VECTOR)
+      Vector (6:482, VECTOR)
+      Vector (6:483, VECTOR)
+      Vector (6:484, VECTOR)
+      Vector (6:485, VECTOR)
+      Vector (6:486, VECTOR)
+      Vector (6:487, VECTOR)
+      Vector (6:488, VECTOR)
+      Vector (6:489, VECTOR)
+      Vector (6:490, VECTOR)
+      Vector (6:491, VECTOR)
+      Vector (6:492, VECTOR)
+      Vector (6:493, VECTOR)
+      Vector (6:494, VECTOR)
+      Vector (6:495, VECTOR)
+      Vector (6:496, VECTOR)
+      Vector (6:497, VECTOR)
+      Vector (6:498, VECTOR)
+      Vector (6:499, VECTOR)
+      Vector (6:500, VECTOR)
+      Vector (6:501, VECTOR)
+      Vector (6:502, VECTOR)
+      Vector (6:503, VECTOR)
+      Vector (6:504, VECTOR)
+      Vector (6:505, VECTOR)
+      Vector (6:506, VECTOR)
+      Vector (6:507, VECTOR)
+      Vector (6:508, VECTOR)
+      Vector (6:509, VECTOR)
+      Vector (6:510, VECTOR)
+      Vector (6:511, VECTOR)
+      Vector (6:512, VECTOR)
+      Vector (6:513, VECTOR)
+      Vector (6:514, VECTOR)
+      Vector (6:515, VECTOR)
+      Vector (6:516, VECTOR)
+      Vector (6:517, VECTOR)
+      Vector (6:518, VECTOR)
+      Vector (6:519, VECTOR)
+      Vector (6:520, VECTOR)
+      Vector (6:521, VECTOR)
+      Vector (6:522, VECTOR)
+      Vector (6:523, VECTOR)
+      Vector (6:524, VECTOR)
+      Vector (6:525, VECTOR)
+      Vector (6:526, VECTOR)
+      Vector (6:527, VECTOR)
+      Vector (6:528, VECTOR)
+      Vector (6:529, VECTOR)
+      Vector (6:530, VECTOR)
+      Vector (6:531, VECTOR)
+      Vector (6:532, VECTOR)
+      Vector (6:533, VECTOR)
+      Vector (6:534, VECTOR)
+      Vector (6:535, VECTOR)
+      Vector (6:536, VECTOR)
+      Vector (6:537, VECTOR)
+      Vector (6:538, VECTOR)
+      Vector (6:539, VECTOR)
+      Vector (6:540, VECTOR)
+      Vector (6:541, VECTOR)
+      Vector (6:542, VECTOR)
+      Vector (6:543, VECTOR)
+      Vector (6:544, VECTOR)
+      Vector (6:545, VECTOR)
+      Vector (6:546, VECTOR)
+      Vector (6:547, VECTOR)
+      Vector (6:548, VECTOR)
+      Vector (6:549, VECTOR)
+      Vector (6:550, VECTOR)
+      Vector (6:551, VECTOR)
+  Institution Intro (6:552, FRAME)
+    IMG / Institution heritage (6:553, FRAME)
+      Traditional Herbalist Preparing Remedies 1 (27:1781, RECTANGLE) [IMAGE: 8910f054df9b3d9b42d7eab82ea903b79b0888b6]
+    Copy (6:566, FRAME)
+      Eyebrow (6:567, FRAME)
+        THE INSTITUTION (6:568, TEXT) [Cinzel 700, 13px] -> "THE INSTITUTION"
+        • (6:569, TEXT) [Playfair Display 400, 14px] -> "•"
+        ආයතනය (6:570, TEXT) [Yaldevi 500, 15px] -> "ආයතනය"
+      ඇතුගල්පුර ඔසු (6:571, TEXT) [Abhaya Libre ExtraBold 800, 72px] -> "ඇතුගල්පුර ඔසු"
+      A living home for Hela Wedakama. (6:572, TEXT) [Playfair Display 400, 26px] -> "A living home for Hela Wedakama."
+      Ornament / Lotus Divider (6:573, FRAME)
+        Rectangle (6:574, RECTANGLE)
+        lotus (6:575, FRAME)
+          Vector (6:576, VECTOR)
+          Vector (6:577, VECTOR)
+          Vector (6:578, VECTOR)
+          Vector (6:579, VECTOR)
+          Vector (6:580, VECTOR)
+          Vector (6:581, VECTOR)
+          Vector (6:582, VECTOR)
+          Vector (6:583, VECTOR)
+          Vector (6:584, VECTOR)
+      Athugalpura Osu is a traditional Sri Lankan institution devoted to Hela Wedakama, ancient herbal knowledge and Manthra Shasthraya. Our work is guided by inherited wisdom, careful practice and deep respect for the island’s cultural memory. (6:585, TEXT) [Playfair Display 400, 17px] -> "Athugalpura Osu is a traditional Sri Lankan institution devoted to Hela Wedakama, ancient herbal knowledge and Manthra Shasthraya. Our work is guided by inherited wisdom, careful practice and deep respect for the island’s cultural memory."
+      හෙළ වෙදකම, ඖෂධීය දැනුම සහ මන්ත්‍ර ශාස්ත්‍රය රැකගනිමින් එය නව පරපුරට ගෙන යාම අපගේ පරමාර්ථයයි. (6:586, TEXT) [Yaldevi 400, 17px] -> "හෙළ වෙදකම, ඖෂධීය දැනුම සහ මන්ත්‍ර ශාස්ත්‍රය රැකගනිමින් එය නව පරපුරට ගෙන යාම අපගේ පරමාර්ථයයි."
+  Philosophy (6:587, FRAME)
+    Heading / Section – Dark (6:588, INSTANCE)
+      eyebrow (I6:588;2:93, TEXT) [Cinzel 700, 13px] -> "PHILOSOPHY OF HELA WEDAKAMA"
+      titleSi (I6:588;2:94, TEXT) [Abhaya Libre ExtraBold 800, 48px] -> "හෙළ වෙදකමේ දර්ශනය"
+      subEn (I6:588;2:95, TEXT) [Playfair Display 400, 20px] -> "Harmony, lineage and honest practice"
+      Ornament / Lotus Divider (I6:588;2:96, FRAME)
+        Rectangle (I6:588;2:97, RECTANGLE)
+        lotus (I6:588;2:98, FRAME)
+          Vector (I6:588;2:99, VECTOR)
+          Vector (I6:588;2:100, VECTOR)
+          Vector (I6:588;2:101, VECTOR)
+          Vector (I6:588;2:102, VECTOR)
+          Vector (I6:588;2:103, VECTOR)
+          Vector (I6:588;2:104, VECTOR)
+          Vector (I6:588;2:105, VECTOR)
+          Vector (I6:588;2:106, VECTOR)
+          Vector (I6:588;2:107, VECTOR)
+        Rectangle (I6:588;2:108, RECTANGLE)
+    Pillars (6:605, FRAME)
+      Pillar (6:606, FRAME)
+        I (6:607, TEXT) [Cinzel 700, 30px] -> "I"
+        lotus (6:608, FRAME)
+          Vector (6:609, VECTOR)
+          Vector (6:610, VECTOR)
+          Vector (6:611, VECTOR)
+          Vector (6:612, VECTOR)
+          Vector (6:613, VECTOR)
+          Vector (6:614, VECTOR)
+          Vector (6:615, VECTOR)
+          Vector (6:616, VECTOR)
+          Vector (6:617, VECTOR)
+        ස්වභාවධර්මය සමඟ සමතුලිතතාව (6:618, TEXT) [Abhaya Libre 700, 28px] -> "ස්වභාවධර්මය සමඟ සමතුලිතතාව"
+        BALANCE WITH NATURE (6:619, TEXT) [Cinzel 700, 12px] -> "BALANCE WITH NATURE"
+        Traditional medicine begins with respect for the plants, seasons and land of Sri Lanka. (6:620, TEXT) [Playfair Display 400, 15px] -> "Traditional medicine begins with respect for the plants, seasons and land of Sri Lanka."
+      Pillar (6:621, FRAME)
+        II (6:622, TEXT) [Cinzel 700, 30px] -> "II"
+        lotus (6:623, FRAME)
+          Vector (6:624, VECTOR)
+          Vector (6:625, VECTOR)
+          Vector (6:626, VECTOR)
+          Vector (6:627, VECTOR)
+          Vector (6:628, VECTOR)
+          Vector (6:629, VECTOR)
+          Vector (6:630, VECTOR)
+          Vector (6:631, VECTOR)
+          Vector (6:632, VECTOR)
+        පරම්පරාගත දැනුම (6:633, TEXT) [Abhaya Libre 700, 28px] -> "පරම්පරාගත දැනුම"
+        INHERITED KNOWLEDGE (6:634, TEXT) [Cinzel 700, 12px] -> "INHERITED KNOWLEDGE"
+        Wisdom passed from teacher to student, preserved through patient practice. (6:635, TEXT) [Playfair Display 400, 15px] -> "Wisdom passed from teacher to student, preserved through patient practice."
+      Pillar (6:636, FRAME)
+        III (6:637, TEXT) [Cinzel 700, 30px] -> "III"
+        lotus (6:638, FRAME)
+          Vector (6:639, VECTOR)
+          Vector (6:640, VECTOR)
+          Vector (6:641, VECTOR)
+          Vector (6:642, VECTOR)
+          Vector (6:643, VECTOR)
+          Vector (6:644, VECTOR)
+          Vector (6:645, VECTOR)
+          Vector (6:646, VECTOR)
+          Vector (6:647, VECTOR)
+        ගෞරවය හා අවංකභාවය (6:648, TEXT) [Abhaya Libre 700, 28px] -> "ගෞරවය හා අවංකභාවය"
+        RESPECT & HONESTY (6:649, TEXT) [Cinzel 700, 12px] -> "RESPECT & HONESTY"
+        We share tradition truthfully, without exaggerated claims or guaranteed outcomes. (6:650, TEXT) [Playfair Display 400, 15px] -> "We share tradition truthfully, without exaggerated claims or guaranteed outcomes."
+  Traditional Knowledge (6:651, FRAME)
+    Copy (6:652, FRAME)
+      Eyebrow (6:653, FRAME)
+        GENERATIONAL EXPERIENCE (6:654, TEXT) [Cinzel 700, 13px] -> "GENERATIONAL EXPERIENCE"
+        • (6:655, TEXT) [Playfair Display 400, 14px] -> "•"
+        පරම්පරාගත අත්දැකීම් (6:656, TEXT) [Yaldevi 500, 15px] -> "පරම්පරාගත අත්දැකීම්"
+      පරම්පරා ගණනාවක අත්දැකීම් (6:657, TEXT) [Abhaya Libre ExtraBold 800, 52px] -> "පරම්පරා ගණනාවක අත්දැකීම්"
+      “Knowledge kept alive is knowledge shared with care.” (6:658, TEXT) [Playfair Display 400, 28px] -> "“Knowledge kept alive is knowledge shared with care.”"
+      Ornament / Lotus Divider (6:659, FRAME)
+        Rectangle (6:660, RECTANGLE)
+        lotus (6:661, FRAME)
+          Vector (6:662, VECTOR)
+          Vector (6:663, VECTOR)
+          Vector (6:664, VECTOR)
+          Vector (6:665, VECTOR)
+          Vector (6:666, VECTOR)
+          Vector (6:667, VECTOR)
+          Vector (6:668, VECTOR)
+          Vector (6:669, VECTOR)
+          Vector (6:670, VECTOR)
+      Every preparation and practice at Athugalpura Osu follows methods learned through years of apprenticeship, guided by elders and refined by generations. [Replace with the institution’s own story.] (6:671, TEXT) [Playfair Display 400, 16px] -> "Every preparation and practice at Athugalpura Osu follows methods learned through years of apprenticeship, guided by elders and refined by generations. [Replace with the institution’s own story.]"
+    Visuals (6:672, FRAME)
+      IMG / Ola leaf manuscript (6:673, FRAME)
+        lotus watermark (6:674, FRAME)
+          Vector (6:675, VECTOR)
+          Vector (6:676, VECTOR)
+          Vector (6:677, VECTOR)
+          Vector (6:678, VECTOR)
+          Vector (6:679, VECTOR)
+          Vector (6:680, VECTOR)
+          Vector (6:681, VECTOR)
+          Vector (6:682, VECTOR)
+          Vector (6:683, VECTOR)
+        OLA LEAF MANUSCRIPT (6:684, TEXT) [Cinzel 700, 11px] -> "OLA LEAF MANUSCRIPT"
+        Ancient texts (6:685, TEXT) [Playfair Display 400, 12px] -> "Ancient texts"
+      IMG / Herbal knowledge (6:686, FRAME)
+        lotus watermark (6:687, FRAME)
+          Vector (6:688, VECTOR)
+          Vector (6:689, VECTOR)
+          Vector (6:690, VECTOR)
+          Vector (6:691, VECTOR)
+          Vector (6:692, VECTOR)
+          Vector (6:693, VECTOR)
+          Vector (6:694, VECTOR)
+          Vector (6:695, VECTOR)
+          Vector (6:696, VECTOR)
+        HERBAL KNOWLEDGE (6:697, TEXT) [Cinzel 700, 11px] -> "HERBAL KNOWLEDGE"
+        Plants & preparation (6:698, TEXT) [Playfair Display 400, 12px] -> "Plants & preparation"
+  Values & Mission (6:699, FRAME)
+    Heading / Section – Light (6:700, INSTANCE)
+      eyebrow (I6:700;2:76, TEXT) [Cinzel 700, 13px] -> "VALUES & MISSION"
+      titleSi (I6:700;2:77, TEXT) [Abhaya Libre ExtraBold 800, 48px] -> "අපගේ වටිනාකම් හා මෙහෙවර"
+      subEn (I6:700;2:78, TEXT) [Playfair Display 400, 20px] -> "What guides every consultation and creation"
+      Ornament / Lotus Divider (I6:700;2:79, FRAME)
+        Rectangle (I6:700;2:80, RECTANGLE)
+        lotus (I6:700;2:81, FRAME)
+          Vector (I6:700;2:82, VECTOR)
+          Vector (I6:700;2:83, VECTOR)
+          Vector (I6:700;2:84, VECTOR)
+          Vector (I6:700;2:85, VECTOR)
+          Vector (I6:700;2:86, VECTOR)
+          Vector (I6:700;2:87, VECTOR)
+          Vector (I6:700;2:88, VECTOR)
+          Vector (I6:700;2:89, VECTOR)
+          Vector (I6:700;2:90, VECTOR)
+        Rectangle (I6:700;2:91, RECTANGLE)
+    Mission Cards (6:717, FRAME)
+      Card (6:718, FRAME)
+        OUR MISSION (6:719, TEXT) [Cinzel 700, 12px] -> "OUR MISSION"
+        අපගේ මෙහෙවර (6:720, TEXT) [Abhaya Libre ExtraBold 800, 40px] -> "අපගේ මෙහෙවර"
+        To preserve and share Hela Wedakama with integrity, keeping Sri Lanka’s healing heritage alive for future generations. (6:721, TEXT) [Playfair Display 400, 16px] -> "To preserve and share Hela Wedakama with integrity, keeping Sri Lanka’s healing heritage alive for future generations."
+      Card (6:722, FRAME)
+        OUR VISION (6:723, TEXT) [Cinzel 700, 12px] -> "OUR VISION"
+        අපගේ දැක්ම (6:724, TEXT) [Abhaya Libre ExtraBold 800, 40px] -> "අපගේ දැක්ම"
+        A Sri Lanka that treasures its indigenous knowledge, practised with dignity, honesty and care. (6:725, TEXT) [Playfair Display 400, 16px] -> "A Sri Lanka that treasures its indigenous knowledge, practised with dignity, honesty and care."
+    Values (6:726, FRAME)
+      Value (6:727, FRAME)
+        lotus (6:728, FRAME)
+          Vector (6:729, VECTOR)
+          Vector (6:730, VECTOR)
+          Vector (6:731, VECTOR)
+          Vector (6:732, VECTOR)
+          Vector (6:733, VECTOR)
+          Vector (6:734, VECTOR)
+          Vector (6:735, VECTOR)
+          Vector (6:736, VECTOR)
+          Vector (6:737, VECTOR)
+        සත්‍යතාව (6:738, TEXT) [Abhaya Libre 700, 26px] -> "සත්‍යතාව"
+        AUTHENTICITY (6:739, TEXT) [Cinzel 700, 11px] -> "AUTHENTICITY"
+      Value (6:740, FRAME)
+        lotus (6:741, FRAME)
+          Vector (6:742, VECTOR)
+          Vector (6:743, VECTOR)
+          Vector (6:744, VECTOR)
+          Vector (6:745, VECTOR)
+          Vector (6:746, VECTOR)
+          Vector (6:747, VECTOR)
+          Vector (6:748, VECTOR)
+          Vector (6:749, VECTOR)
+          Vector (6:750, VECTOR)
+        ගෞරවය (6:751, TEXT) [Abhaya Libre 700, 26px] -> "ගෞරවය"
+        RESPECT (6:752, TEXT) [Cinzel 700, 11px] -> "RESPECT"
+      Value (6:753, FRAME)
+        lotus (6:754, FRAME)
+          Vector (6:755, VECTOR)
+          Vector (6:756, VECTOR)
+          Vector (6:757, VECTOR)
+          Vector (6:758, VECTOR)
+          Vector (6:759, VECTOR)
+          Vector (6:760, VECTOR)
+          Vector (6:761, VECTOR)
+          Vector (6:762, VECTOR)
+          Vector (6:763, VECTOR)
+        උරුමය (6:764, TEXT) [Abhaya Libre 700, 26px] -> "උරුමය"
+        HERITAGE (6:765, TEXT) [Cinzel 700, 11px] -> "HERITAGE"
+      Value (6:766, FRAME)
+        lotus (6:767, FRAME)
+          Vector (6:768, VECTOR)
+          Vector (6:769, VECTOR)
+          Vector (6:770, VECTOR)
+          Vector (6:771, VECTOR)
+          Vector (6:772, VECTOR)
+          Vector (6:773, VECTOR)
+          Vector (6:774, VECTOR)
+          Vector (6:775, VECTOR)
+          Vector (6:776, VECTOR)
+        අවංකභාවය (6:777, TEXT) [Abhaya Libre 700, 26px] -> "අවංකභාවය"
+        INTEGRITY (6:778, TEXT) [Cinzel 700, 11px] -> "INTEGRITY"
+  Timeline (6:779, FRAME)
+    Heading / Section – Dark (6:780, INSTANCE)
+      eyebrow (I6:780;2:93, TEXT) [Cinzel 700, 13px] -> "OUR JOURNEY"
+      titleSi (I6:780;2:94, TEXT) [Abhaya Libre ExtraBold 800, 48px] -> "අපගේ ගමන්මඟ"
+      subEn (I6:780;2:95, TEXT) [Playfair Display 400, 20px] -> "A timeline of heritage (edit with real dates)"
+      Ornament / Lotus Divider (I6:780;2:96, FRAME)
+        Rectangle (I6:780;2:97, RECTANGLE)
+        lotus (I6:780;2:98, FRAME)
+          Vector (I6:780;2:99, VECTOR)
+          Vector (I6:780;2:100, VECTOR)
+          Vector (I6:780;2:101, VECTOR)
+          Vector (I6:780;2:102, VECTOR)
+          Vector (I6:780;2:103, VECTOR)
+          Vector (I6:780;2:104, VECTOR)
+          Vector (I6:780;2:105, VECTOR)
+          Vector (I6:780;2:106, VECTOR)
+          Vector (I6:780;2:107, VECTOR)
+        Rectangle (I6:780;2:108, RECTANGLE)
+    Timeline Row (6:797, FRAME)
+      Milestone (6:798, FRAME)
+        [ ERA / YEAR ] (6:799, TEXT) [Cinzel 700, 12px] -> "[ ERA / YEAR ]"
+        Node (6:800, FRAME)
+          Rectangle (6:801, RECTANGLE)
+          node (6:802, FRAME)
+            Vector (6:803, VECTOR)
+            Vector (6:804, VECTOR)
+            Vector (6:805, VECTOR)
+            Vector (6:806, VECTOR)
+            Vector (6:807, VECTOR)
+            Vector (6:808, VECTOR)
+            Vector (6:809, VECTOR)
+            Vector (6:810, VECTOR)
+            Vector (6:811, VECTOR)
+          Rectangle (6:812, RECTANGLE)
+        පැරණි මූලයන් (6:813, TEXT) [Abhaya Libre 700, 24px] -> "පැරණි මූලයන්"
+        ANCIENT ROOTS (6:814, TEXT) [Cinzel 700, 11px] -> "ANCIENT ROOTS"
+        Origins of the healing tradition. (6:815, TEXT) [Playfair Display 400, 14px] -> "Origins of the healing tradition."
+      Milestone (6:816, FRAME)
+        [ ERA / YEAR ] (6:817, TEXT) [Cinzel 700, 12px] -> "[ ERA / YEAR ]"
+        Node (6:818, FRAME)
+          Rectangle (6:819, RECTANGLE)
+          node (6:820, FRAME)
+            Vector (6:821, VECTOR)
+            Vector (6:822, VECTOR)
+            Vector (6:823, VECTOR)
+            Vector (6:824, VECTOR)
+            Vector (6:825, VECTOR)
+            Vector (6:826, VECTOR)
+            Vector (6:827, VECTOR)
+            Vector (6:828, VECTOR)
+            Vector (6:829, VECTOR)
+          Rectangle (6:830, RECTANGLE)
+        උඩරට යුගයේ උරුමය (6:831, TEXT) [Abhaya Libre 700, 24px] -> "උඩරට යුගයේ උරුමය"
+        KANDYAN-ERA LINEAGE (6:832, TEXT) [Cinzel 700, 11px] -> "KANDYAN-ERA LINEAGE"
+        Knowledge preserved through royal-era practice. (6:833, TEXT) [Playfair Display 400, 14px] -> "Knowledge preserved through royal-era practice."
+      Milestone (6:834, FRAME)
+        [ ERA / YEAR ] (6:835, TEXT) [Cinzel 700, 12px] -> "[ ERA / YEAR ]"
+        Node (6:836, FRAME)
+          Rectangle (6:837, RECTANGLE)
+          node (6:838, FRAME)
+            Vector (6:839, VECTOR)
+            Vector (6:840, VECTOR)
+            Vector (6:841, VECTOR)
+            Vector (6:842, VECTOR)
+            Vector (6:843, VECTOR)
+            Vector (6:844, VECTOR)
+            Vector (6:845, VECTOR)
+            Vector (6:846, VECTOR)
+            Vector (6:847, VECTOR)
+          Rectangle (6:848, RECTANGLE)
+        පරම්පරාගත පිළිවෙත (6:849, TEXT) [Abhaya Libre 700, 24px] -> "පරම්පරාගත පිළිවෙත"
+        GENERATIONAL PRACTICE (6:850, TEXT) [Cinzel 700, 11px] -> "GENERATIONAL PRACTICE"
+        Teacher to student, family to family. (6:851, TEXT) [Playfair Display 400, 14px] -> "Teacher to student, family to family."
+      Milestone (6:852, FRAME)
+        [ YEAR ] (6:853, TEXT) [Cinzel 700, 12px] -> "[ YEAR ]"
+        Node (6:854, FRAME)
+          Rectangle (6:855, RECTANGLE)
+          node (6:856, FRAME)
+            Vector (6:857, VECTOR)
+            Vector (6:858, VECTOR)
+            Vector (6:859, VECTOR)
+            Vector (6:860, VECTOR)
+            Vector (6:861, VECTOR)
+            Vector (6:862, VECTOR)
+            Vector (6:863, VECTOR)
+            Vector (6:864, VECTOR)
+            Vector (6:865, VECTOR)
+          Rectangle (6:866, RECTANGLE)
+        ආයතනය ආරම්භය (6:867, TEXT) [Abhaya Libre 700, 24px] -> "ආයතනය ආරම්භය"
+        ATHUGALPURA OSU FOUNDED (6:868, TEXT) [Cinzel 700, 11px] -> "ATHUGALPURA OSU FOUNDED"
+        The institution is established. (6:869, TEXT) [Playfair Display 400, 14px] -> "The institution is established."
+      Milestone (6:870, FRAME)
+        TODAY (6:871, TEXT) [Cinzel 700, 12px] -> "TODAY"
+        Node (6:872, FRAME)
+          Rectangle (6:873, RECTANGLE)
+          node (6:874, FRAME)
+            Vector (6:875, VECTOR)
+            Vector (6:876, VECTOR)
+            Vector (6:877, VECTOR)
+            Vector (6:878, VECTOR)
+            Vector (6:879, VECTOR)
+            Vector (6:880, VECTOR)
+            Vector (6:881, VECTOR)
+            Vector (6:882, VECTOR)
+            Vector (6:883, VECTOR)
+          Rectangle (6:884, RECTANGLE)
+        අද සහ හෙට (6:885, TEXT) [Abhaya Libre 700, 24px] -> "අද සහ හෙට"
+        TODAY & BEYOND (6:886, TEXT) [Cinzel 700, 11px] -> "TODAY & BEYOND"
+        Sharing heritage with a new generation. (6:887, TEXT) [Playfair Display 400, 14px] -> "Sharing heritage with a new generation."
+  CTA Band (6:888, FRAME)
+    Copy (6:889, FRAME)
+      අප හා සම්බන්ධ වන්න (6:890, TEXT) [Abhaya Libre ExtraBold 800, 40px] -> "අප හා සම්බන්ධ වන්න"
+      Visit, enquire or learn more about our tradition. (6:891, TEXT) [Playfair Display 400, 18px] -> "Visit, enquire or learn more about our tradition."
+    Button / Maroon (6:892, INSTANCE)
+      label (I6:892;2:11, TEXT) [Abhaya Libre SemiBold 600, 18px] -> "සම්බන්ධ වන්න"
+  Footer (6:894, INSTANCE)
+    Kandyan border band (I6:894;2:164, FRAME)
+      Vector (I6:894;2:165, VECTOR)
+      Vector (I6:894;2:166, VECTOR)
+      Vector (I6:894;2:167, VECTOR)
+      Vector (I6:894;2:168, VECTOR)
+      Vector (I6:894;2:169, VECTOR)
+      Vector (I6:894;2:170, VECTOR)
+      Vector (I6:894;2:171, VECTOR)
+      Vector (I6:894;2:172, VECTOR)
+      Vector (I6:894;2:173, VECTOR)
+      Vector (I6:894;2:174, VECTOR)
+      Vector (I6:894;2:175, VECTOR)
+      Vector (I6:894;2:176, VECTOR)
+      Vector (I6:894;2:177, VECTOR)
+      Vector (I6:894;2:178, VECTOR)
+      Vector (I6:894;2:179, VECTOR)
+      Vector (I6:894;2:180, VECTOR)
+      Vector (I6:894;2:181, VECTOR)
+      Vector (I6:894;2:182, VECTOR)
+      Vector (I6:894;2:183, VECTOR)
+      Vector (I6:894;2:184, VECTOR)
+      Vector (I6:894;2:185, VECTOR)
+      Vector (I6:894;2:186, VECTOR)
+      Vector (I6:894;2:187, VECTOR)
+      Vector (I6:894;2:188, VECTOR)
+      Vector (I6:894;2:189, VECTOR)
+      Vector (I6:894;2:190, VECTOR)
+      Vector (I6:894;2:191, VECTOR)
+      Vector (I6:894;2:192, VECTOR)
+      Vector (I6:894;2:193, VECTOR)
+      Vector (I6:894;2:194, VECTOR)
+      Vector (I6:894;2:195, VECTOR)
+      Vector (I6:894;2:196, VECTOR)
+      Vector (I6:894;2:197, VECTOR)
+      Vector (I6:894;2:198, VECTOR)
+      Vector (I6:894;2:199, VECTOR)
+      Vector (I6:894;2:200, VECTOR)
+      Vector (I6:894;2:201, VECTOR)
+      Vector (I6:894;2:202, VECTOR)
+      Vector (I6:894;2:203, VECTOR)
+      Vector (I6:894;2:204, VECTOR)
+      Vector (I6:894;2:205, VECTOR)
+      Vector (I6:894;2:206, VECTOR)
+      Vector (I6:894;2:207, VECTOR)
+      Vector (I6:894;2:208, VECTOR)
+      Vector (I6:894;2:209, VECTOR)
+      Vector (I6:894;2:210, VECTOR)
+      Vector (I6:894;2:211, VECTOR)
+      Vector (I6:894;2:212, VECTOR)
+      Vector (I6:894;2:213, VECTOR)
+      Vector (I6:894;2:214, VECTOR)
+      Vector (I6:894;2:215, VECTOR)
+      Vector (I6:894;2:216, VECTOR)
+      Vector (I6:894;2:217, VECTOR)
+      Vector (I6:894;2:218, VECTOR)
+      Vector (I6:894;2:219, VECTOR)
+      Vector (I6:894;2:220, VECTOR)
+      Vector (I6:894;2:221, VECTOR)
+      Vector (I6:894;2:222, VECTOR)
+      Vector (I6:894;2:223, VECTOR)
+      Vector (I6:894;2:224, VECTOR)
+      Vector (I6:894;2:225, VECTOR)
+      Vector (I6:894;2:226, VECTOR)
+      Vector (I6:894;2:227, VECTOR)
+      Vector (I6:894;2:228, VECTOR)
+      Vector (I6:894;2:229, VECTOR)
+      Vector (I6:894;2:230, VECTOR)
+      Vector (I6:894;2:231, VECTOR)
+      Vector (I6:894;2:232, VECTOR)
+      Vector (I6:894;2:233, VECTOR)
+      Vector (I6:894;2:234, VECTOR)
+      Vector (I6:894;2:235, VECTOR)
+      Vector (I6:894;2:236, VECTOR)
+      Vector (I6:894;2:237, VECTOR)
+    FooterBody (I6:894;2:238, FRAME)
+      Brand (I6:894;2:239, FRAME)
+        Logo (I6:894;2:240, FRAME)
+          Lotus mark (I6:894;2:241, FRAME)
+            Vector (I6:894;2:242, VECTOR)
+            Vector (I6:894;2:243, VECTOR)
+            Vector (I6:894;2:244, VECTOR)
+            Vector (I6:894;2:245, VECTOR)
+            Vector (I6:894;2:246, VECTOR)
+            Vector (I6:894;2:247, VECTOR)
+            Vector (I6:894;2:248, VECTOR)
+            Vector (I6:894;2:249, VECTOR)
+            Vector (I6:894;2:250, VECTOR)
+          Wordmark (I6:894;2:251, FRAME)
+            ඇතුගල්පුර ඔසු (I6:894;2:252, TEXT) [Abhaya Libre ExtraBold 800, 30px] -> "ඇතුගල්පුර ඔසු"
+            ATHUGALPURA OSU (I6:894;2:253, TEXT) [Cinzel 400, 10px] -> "ATHUGALPURA OSU"
+        A traditional Sri Lankan institution preserving Hela Wedakama, herbal heritage and Manthra Shasthraya across generations. (I6:894;2:254, TEXT) [Playfair Display 400, 15px] -> "A traditional Sri Lankan institution preserving Hela Wedakama, herbal heritage and Manthra Shasthraya across generations."
+        Social (I6:894;2:255, FRAME)
+          Social / FB (I6:894;2:256, FRAME)
+            FB (I6:894;2:257, TEXT) [Cinzel 700, 11px] -> "FB"
+          Social / IG (I6:894;2:258, FRAME)
+            IG (I6:894;2:259, TEXT) [Cinzel 700, 11px] -> "IG"
+          Social / YT (I6:894;2:260, FRAME)
+            YT (I6:894;2:261, TEXT) [Cinzel 700, 11px] -> "YT"
+          Social / WA (I6:894;2:262, FRAME)
+            WA (I6:894;2:263, TEXT) [Cinzel 700, 11px] -> "WA"
+      Col / QUICK LINKS (I6:894;2:264, FRAME)
+        QUICK LINKS (I6:894;2:265, TEXT) [Cinzel 700, 13px] -> "QUICK LINKS"
+        Rectangle (I6:894;2:266, RECTANGLE)
+        Home (I6:894;2:267, TEXT) [Playfair Display 400, 15px] -> "Home"
+        About Us (I6:894;2:268, TEXT) [Playfair Display 400, 15px] -> "About Us"
+        Products (I6:894;2:269, TEXT) [Playfair Display 400, 15px] -> "Products"
+        Photos (I6:894;2:270, TEXT) [Playfair Display 400, 15px] -> "Photos"
+        Contact (I6:894;2:271, TEXT) [Playfair Display 400, 15px] -> "Contact"
+      Col / SERVICES (I6:894;2:272, FRAME)
+        SERVICES (I6:894;2:273, TEXT) [Cinzel 700, 13px] -> "SERVICES"
+        Rectangle (I6:894;2:274, RECTANGLE)
+        Hela Wedakama Consultation (I6:894;2:275, TEXT) [Playfair Display 400, 15px] -> "Hela Wedakama Consultation"
+        Herbal Treatment (I6:894;2:276, TEXT) [Playfair Display 400, 15px] -> "Herbal Treatment"
+        Manthra Shasthraya (I6:894;2:277, TEXT) [Playfair Display 400, 15px] -> "Manthra Shasthraya"
+        Indigenous Wellness (I6:894;2:278, TEXT) [Playfair Display 400, 15px] -> "Indigenous Wellness"
+        Personalised Consultation (I6:894;2:279, TEXT) [Playfair Display 400, 15px] -> "Personalised Consultation"
+      Col / CONTACT (I6:894;2:280, FRAME)
+        CONTACT (I6:894;2:281, TEXT) [Cinzel 700, 13px] -> "CONTACT"
+        Rectangle (I6:894;2:282, RECTANGLE)
+        Tel: +94 XX XXX XXXX (I6:894;2:283, TEXT) [Playfair Display 400, 15px] -> "Tel: +94 XX XXX XXXX"
+        WhatsApp: +94 XX XXX XXXX (I6:894;2:284, TEXT) [Playfair Display 400, 15px] -> "WhatsApp: +94 XX XXX XXXX"
+        info@athugalpuraosu.lk (I6:894;2:285, TEXT) [Playfair Display 400, 15px] -> "info@athugalpuraosu.lk"
+        [Address placeholder], Sri Lanka (I6:894;2:286, TEXT) [Playfair Display 400, 15px] -> "[Address placeholder], Sri Lanka"
+    Copyright (I6:894;2:287, FRAME)
+      © 2026 Athugalpura Osu (ඇතුගල්පුර ඔසු). All rights reserved. (I6:894;2:288, TEXT) [Playfair Display 400, 13px] -> "© 2026 Athugalpura Osu (ඇතුගල්පුර ඔසු). All rights reserved."
+      Traditional products are not a substitute for professional medical advice. (I6:894;2:289, TEXT) [Playfair Display 400, 13px] -> "Traditional products are not a substitute for professional medical advice."
+
+==================== PAGE: Services (6:1021) ====================
+Services – Desktop 1440 (6:1021, FRAME)
+  Nav (sticky) (6:1022, INSTANCE)
+    Logo (I6:1022;2:19, FRAME)
+      Wordmark (I6:1022;2:30, FRAME)
+        brandSi (I6:1022;2:31, TEXT) [Abhaya Libre ExtraBold 800, 28px] -> "ඇතුගල්පුර ඔසු"
+        brandEn (I6:1022;2:32, TEXT) [Cinzel 400, 10px] -> "ATHUGALPURA OSU"
+    Frame 1 (I6:1022;16:1622, FRAME)
+      Links (I6:1022;2:33, FRAME)
+        NavItem / HOME (I6:1022;2:34, FRAME)
+          si (I6:1022;2:35, TEXT) [Yaldevi 500, 13px] -> "මුල් පිටුව"
+          en (I6:1022;2:36, TEXT) [Cinzel 400, 11px] -> "HOME"
+        NavItem / ABOUT (I6:1022;2:37, FRAME)
+          si (I6:1022;2:38, TEXT) [Yaldevi 500, 13px] -> "අප ගැන"
+          en (I6:1022;2:39, TEXT) [Cinzel 400, 11px] -> "ABOUT"
+        NavItem / SERVICES (I6:1022;2:40, FRAME)
+          si (I6:1022;2:41, TEXT) [Yaldevi 500, 13px] -> "සේවා"
+          en (I6:1022;2:42, TEXT) [Cinzel 400, 11px] -> "SERVICES"
+        NavItem / PRODUCTS (I6:1022;2:43, FRAME)
+          si (I6:1022;2:44, TEXT) [Yaldevi 500, 13px] -> "නිෂ්පාදන"
+          en (I6:1022;2:45, TEXT) [Cinzel 400, 11px] -> "PRODUCTS"
+        NavItem / PHOTOS (I6:1022;2:46, FRAME)
+          si (I6:1022;2:47, TEXT) [Yaldevi 500, 13px] -> "ඡායාරූප"
+          en (I6:1022;2:48, TEXT) [Cinzel 400, 11px] -> "PHOTOS"
+        NavItem / CONTACT (I6:1022;2:49, FRAME)
+          si (I6:1022;2:50, TEXT) [Yaldevi 500, 13px] -> "සම්බන්ධ වන්න"
+          en (I6:1022;2:51, TEXT) [Cinzel 400, 11px] -> "CONTACT"
+    Order Now CTA (I6:1022;2:52, INSTANCE)
+      en (I6:1022;2:52;2:15, TEXT) [Cinzel 700, 12px] -> "ORDER NOW"
+      Rectangle (I6:1022;2:52;2:16, RECTANGLE)
+      si (I6:1022;2:52;2:17, TEXT) [Abhaya Libre SemiBold 600, 17px] -> "ඇණවුම"
+  Page Hero (6:1060, FRAME)
+    Lotus mandala (decor) (6:1061, FRAME)
+      1000_F_1577679845_cqOdlHVfX1eflCypJyr74s1OVcDonay3 1 (27:1877, RECTANGLE) [IMAGE: 92c9d1c3f6191aaf5d748bd3071b2c92ddbdd79f]
+    HOME / SERVICES (6:1071, TEXT) [Cinzel 700, 12px] -> "HOME  /  SERVICES"
+    අපගේ සේවා (6:1072, TEXT) [Abhaya Libre ExtraBold 800, 76px] -> "අපගේ සේවා"
+    OUR TRADITIONAL SERVICES (6:1073, TEXT) [Cinzel 400, 18px] -> "OUR TRADITIONAL SERVICES"
+    Ornament / Lotus Divider (6:1074, FRAME)
+      Rectangle (6:1075, RECTANGLE)
+      lotus (6:1076, FRAME)
+        Vector (6:1077, VECTOR)
+        Vector (6:1078, VECTOR)
+        Vector (6:1079, VECTOR)
+        Vector (6:1080, VECTOR)
+        Vector (6:1081, VECTOR)
+        Vector (6:1082, VECTOR)
+        Vector (6:1083, VECTOR)
+        Vector (6:1084, VECTOR)
+        Vector (6:1085, VECTOR)
+      Rectangle (6:1086, RECTANGLE)
+    Kandyan border band (6:1087, FRAME)
+      Vector (6:1088, VECTOR)
+      Vector (6:1089, VECTOR)
+      Vector (6:1090, VECTOR)
+      Vector (6:1091, VECTOR)
+      Vector (6:1092, VECTOR)
+      Vector (6:1093, VECTOR)
+      Vector (6:1094, VECTOR)
+      Vector (6:1095, VECTOR)
+      Vector (6:1096, VECTOR)
+      Vector (6:1097, VECTOR)
+      Vector (6:1098, VECTOR)
+      Vector (6:1099, VECTOR)
+      Vector (6:1100, VECTOR)
+      Vector (6:1101, VECTOR)
+      Vector (6:1102, VECTOR)
+      Vector (6:1103, VECTOR)
+      Vector (6:1104, VECTOR)
+      Vector (6:1105, VECTOR)
+      Vector (6:1106, VECTOR)
+      Vector (6:1107, VECTOR)
+      Vector (6:1108, VECTOR)
+      Vector (6:1109, VECTOR)
+      Vector (6:1110, VECTOR)
+      Vector (6:1111, VECTOR)
+      Vector (6:1112, VECTOR)
+      Vector (6:1113, VECTOR)
+      Vector (6:1114, VECTOR)
+      Vector (6:1115, VECTOR)
+      Vector (6:1116, VECTOR)
+      Vector (6:1117, VECTOR)
+      Vector (6:1118, VECTOR)
+      Vector (6:1119, VECTOR)
+      Vector (6:1120, VECTOR)
+      Vector (6:1121, VECTOR)
+      Vector (6:1122, VECTOR)
+      Vector (6:1123, VECTOR)
+      Vector (6:1124, VECTOR)
+      Vector (6:1125, VECTOR)
+      Vector (6:1126, VECTOR)
+      Vector (6:1127, VECTOR)
+      Vector (6:1128, VECTOR)
+      Vector (6:1129, VECTOR)
+      Vector (6:1130, VECTOR)
+      Vector (6:1131, VECTOR)
+      Vector (6:1132, VECTOR)
+      Vector (6:1133, VECTOR)
+      Vector (6:1134, VECTOR)
+      Vector (6:1135, VECTOR)
+      Vector (6:1136, VECTOR)
+      Vector (6:1137, VECTOR)
+      Vector (6:1138, VECTOR)
+      Vector (6:1139, VECTOR)
+      Vector (6:1140, VECTOR)
+      Vector (6:1141, VECTOR)
+      Vector (6:1142, VECTOR)
+      Vector (6:1143, VECTOR)
+      Vector (6:1144, VECTOR)
+      Vector (6:1145, VECTOR)
+      Vector (6:1146, VECTOR)
+      Vector (6:1147, VECTOR)
+      Vector (6:1148, VECTOR)
+      Vector (6:1149, VECTOR)
+      Vector (6:1150, VECTOR)
+      Vector (6:1151, VECTOR)
+      Vector (6:1152, VECTOR)
+      Vector (6:1153, VECTOR)
+      Vector (6:1154, VECTOR)
+      Vector (6:1155, VECTOR)
+      Vector (6:1156, VECTOR)
+      Vector (6:1157, VECTOR)
+      Vector (6:1158, VECTOR)
+      Vector (6:1159, VECTOR)
+      Vector (6:1160, VECTOR)
+  Intro (6:1161, FRAME)
+    Traditional consultations and heritage practices, offered with care. (6:1162, TEXT) [Playfair Display 400, 28px] -> "Traditional consultations and heritage practices, offered with care."
+    Notice (6:1163, FRAME)
+      lotus (6:1164, FRAME)
+        Vector (6:1165, VECTOR)
+        Vector (6:1166, VECTOR)
+        Vector (6:1167, VECTOR)
+        Vector (6:1168, VECTOR)
+        Vector (6:1169, VECTOR)
+        Vector (6:1170, VECTOR)
+        Vector (6:1171, VECTOR)
+        Vector (6:1172, VECTOR)
+        Vector (6:1173, VECTOR)
+      Our services are traditional and cultural in nature. We do not promise guaranteed cures or outcomes. (6:1174, TEXT) [Playfair Display 400, 15px] -> "Our services are traditional and cultural in nature. We do not promise guaranteed cures or outcomes."
+  Service Grid (6:1175, FRAME)
+    Row 1 (6:1176, FRAME)
+      Card / Service (6:1178, INSTANCE)
+        IMG / Service illustration (I6:1178;2:134, FRAME)
+          lotus watermark (I6:1178;2:135, FRAME)
+            Vector (I6:1178;2:136, VECTOR)
+            Vector (I6:1178;2:137, VECTOR)
+            Vector (I6:1178;2:138, VECTOR)
+            Vector (I6:1178;2:139, VECTOR)
+            Vector (I6:1178;2:140, VECTOR)
+            Vector (I6:1178;2:141, VECTOR)
+            Vector (I6:1178;2:142, VECTOR)
+            Vector (I6:1178;2:143, VECTOR)
+            Vector (I6:1178;2:144, VECTOR)
+          SERVICE ILLUSTRATION (I6:1178;2:145, TEXT) [Cinzel 700, 11px] -> "SERVICE ILLUSTRATION"
+          Kandyan-style artwork (I6:1178;2:146, TEXT) [Playfair Display 400, 12px] -> "Kandyan-style artwork"
+        Body (I6:1178;2:147, FRAME)
+          num (I6:1178;2:148, TEXT) [Cinzel 700, 12px] -> "No. 01"
+          titleSi (I6:1178;2:149, TEXT) [Abhaya Libre 700, 28px] -> "කේන්දර බැලීම"
+          titleEn (I6:1178;2:150, TEXT) [Cinzel 700, 13px] -> "Horoscope Reading"
+          desc (I6:1178;2:151, TEXT) [Playfair Display 400, 15px] -> "Horoscope readings are conducted using traditional methods."
+          Buttons (I6:1178;2:152, FRAME)
+            Learn More (I6:1178;2:153, FRAME)
+              වැඩි විස්තර (I6:1178;2:154, TEXT) [Abhaya Libre SemiBold 600, 16px] -> "වැඩි විස්තර"
+            Inquiry (I6:1178;2:155, FRAME)
+              විමසන්න (I6:1178;2:156, TEXT) [Abhaya Libre SemiBold 600, 16px] -> "විමසන්න"
+      Card / Service (6:1202, INSTANCE)
+        IMG / Service illustration (I6:1202;2:134, FRAME)
+          lotus watermark (I6:1202;2:135, FRAME)
+            Vector (I6:1202;2:136, VECTOR)
+            Vector (I6:1202;2:137, VECTOR)
+            Vector (I6:1202;2:138, VECTOR)
+            Vector (I6:1202;2:139, VECTOR)
+            Vector (I6:1202;2:140, VECTOR)
+            Vector (I6:1202;2:141, VECTOR)
+            Vector (I6:1202;2:142, VECTOR)
+            Vector (I6:1202;2:143, VECTOR)
+            Vector (I6:1202;2:144, VECTOR)
+          SERVICE ILLUSTRATION (I6:1202;2:145, TEXT) [Cinzel 700, 11px] -> "SERVICE ILLUSTRATION"
+          Kandyan-style artwork (I6:1202;2:146, TEXT) [Playfair Display 400, 12px] -> "Kandyan-style artwork"
+        Body (I6:1202;2:147, FRAME)
+          num (I6:1202;2:148, TEXT) [Cinzel 700, 12px] -> "No. 02"
+          titleSi (I6:1202;2:149, TEXT) [Abhaya Libre 700, 28px] -> "ඖෂධීය සත්කාර සේවා"
+          titleEn (I6:1202;2:150, TEXT) [Cinzel 700, 13px] -> "TRADITIONAL HERBAL TREATMENT"
+          desc (I6:1202;2:151, TEXT) [Playfair Display 400, 15px] -> "Herbal preparations and guidance shared in the spirit of heritage practice."
+          Buttons (I6:1202;2:152, FRAME)
+            Learn More (I6:1202;2:153, FRAME)
+              වැඩි විස්තර (I6:1202;2:154, TEXT) [Abhaya Libre SemiBold 600, 16px] -> "වැඩි විස්තර"
+            Inquiry (I6:1202;2:155, FRAME)
+              විමසන්න (I6:1202;2:156, TEXT) [Abhaya Libre SemiBold 600, 16px] -> "විමසන්න"
+      Card / Service (6:1226, INSTANCE)
+        IMG / Service illustration (I6:1226;2:134, FRAME)
+          lotus watermark (I6:1226;2:135, FRAME)
+            Vector (I6:1226;2:136, VECTOR)
+            Vector (I6:1226;2:137, VECTOR)
+            Vector (I6:1226;2:138, VECTOR)
+            Vector (I6:1226;2:139, VECTOR)
+            Vector (I6:1226;2:140, VECTOR)
+            Vector (I6:1226;2:141, VECTOR)
+            Vector (I6:1226;2:142, VECTOR)
+            Vector (I6:1226;2:143, VECTOR)
+            Vector (I6:1226;2:144, VECTOR)
+          SERVICE ILLUSTRATION (I6:1226;2:145, TEXT) [Cinzel 700, 11px] -> "SERVICE ILLUSTRATION"
+          Kandyan-style artwork (I6:1226;2:146, TEXT) [Playfair Display 400, 12px] -> "Kandyan-style artwork"
+        Body (I6:1226;2:147, FRAME)
+          num (I6:1226;2:148, TEXT) [Cinzel 700, 12px] -> "No. 03"
+          titleSi (I6:1226;2:149, TEXT) [Abhaya Libre 700, 28px] -> "මන්ත්‍ර ශාස්ත්‍ර සේවා"
+          titleEn (I6:1226;2:150, TEXT) [Cinzel 700, 13px] -> "MANTHRA SHASTHRAYA SERVICES"
+          desc (I6:1226;2:151, TEXT) [Playfair Display 400, 15px] -> "Cultural mantra knowledge preserved and offered through the traditional lineage."
+          Buttons (I6:1226;2:152, FRAME)
+            Learn More (I6:1226;2:153, FRAME)
+              වැඩි විස්තර (I6:1226;2:154, TEXT) [Abhaya Libre SemiBold 600, 16px] -> "වැඩි විස්තර"
+            Inquiry (I6:1226;2:155, FRAME)
+              විමසන්න (I6:1226;2:156, TEXT) [Abhaya Libre SemiBold 600, 16px] -> "විමසන්න"
+    Row 2 (6:1177, FRAME)
+      Card / Service (6:1250, INSTANCE)
+        IMG / Service illustration (I6:1250;2:134, FRAME)
+          lotus watermark (I6:1250;2:135, FRAME)
+            Vector (I6:1250;2:136, VECTOR)
+            Vector (I6:1250;2:137, VECTOR)
+            Vector (I6:1250;2:138, VECTOR)
+            Vector (I6:1250;2:139, VECTOR)
+            Vector (I6:1250;2:140, VECTOR)
+            Vector (I6:1250;2:141, VECTOR)
+            Vector (I6:1250;2:142, VECTOR)
+            Vector (I6:1250;2:143, VECTOR)
+            Vector (I6:1250;2:144, VECTOR)
+          SERVICE ILLUSTRATION (I6:1250;2:145, TEXT) [Cinzel 700, 11px] -> "SERVICE ILLUSTRATION"
+          Kandyan-style artwork (I6:1250;2:146, TEXT) [Playfair Display 400, 12px] -> "Kandyan-style artwork"
+        Body (I6:1250;2:147, FRAME)
+          num (I6:1250;2:148, TEXT) [Cinzel 700, 12px] -> "No. 04"
+          titleSi (I6:1250;2:149, TEXT) [Abhaya Libre 700, 28px] -> "නැකත් පත්‍ර සැදීම"
+          titleEn (I6:1250;2:150, TEXT) [Cinzel 700, 13px] -> "Preparation of Auspicious Time Charts"
+          desc (I6:1250;2:151, TEXT) [Playfair Display 400, 15px] -> "For wedding occasions   "
+          Buttons (I6:1250;2:152, FRAME)
+            Learn More (I6:1250;2:153, FRAME)
+              වැඩි විස්තර (I6:1250;2:154, TEXT) [Abhaya Libre SemiBold 600, 16px] -> "වැඩි විස්තර"
+            Inquiry (I6:1250;2:155, FRAME)
+              විමසන්න (I6:1250;2:156, TEXT) [Abhaya Libre SemiBold 600, 16px] -> "විමසන්න"
+      Card / Service (6:1274, INSTANCE)
+        IMG / Service illustration (I6:1274;2:134, FRAME)
+          lotus watermark (I6:1274;2:135, FRAME)
+            Vector (I6:1274;2:136, VECTOR)
+            Vector (I6:1274;2:137, VECTOR)
+            Vector (I6:1274;2:138, VECTOR)
+            Vector (I6:1274;2:139, VECTOR)
+            Vector (I6:1274;2:140, VECTOR)
+            Vector (I6:1274;2:141, VECTOR)
+            Vector (I6:1274;2:142, VECTOR)
+            Vector (I6:1274;2:143, VECTOR)
+            Vector (I6:1274;2:144, VECTOR)
+          SERVICE ILLUSTRATION (I6:1274;2:145, TEXT) [Cinzel 700, 11px] -> "SERVICE ILLUSTRATION"
+          Kandyan-style artwork (I6:1274;2:146, TEXT) [Playfair Display 400, 12px] -> "Kandyan-style artwork"
+        Body (I6:1274;2:147, FRAME)
+          num (I6:1274;2:148, TEXT) [Cinzel 700, 12px] -> "No. 05"
+          titleSi (I6:1274;2:149, TEXT) [Abhaya Libre 700, 28px] -> "නිවස අරක්ෂා කිරීම.  "
+          titleEn (I6:1274;2:150, TEXT) [Cinzel 700, 13px] -> "Protecting the home."
+          desc (I6:1274;2:151, TEXT) [Playfair Display 400, 15px] -> "Security measures for homes"
+          Buttons (I6:1274;2:152, FRAME)
+            Learn More (I6:1274;2:153, FRAME)
+              වැඩි විස්තර (I6:1274;2:154, TEXT) [Abhaya Libre SemiBold 600, 16px] -> "වැඩි විස්තර"
+            Inquiry (I6:1274;2:155, FRAME)
+              විමසන්න (I6:1274;2:156, TEXT) [Abhaya Libre SemiBold 600, 16px] -> "විමසන්න"
+      Need guidance card (6:1298, FRAME)
+        lotus (6:1299, FRAME)
+          Vector (6:1300, VECTOR)
+          Vector (6:1301, VECTOR)
+          Vector (6:1302, VECTOR)
+          Vector (6:1303, VECTOR)
+          Vector (6:1304, VECTOR)
+          Vector (6:1305, VECTOR)
+          Vector (6:1306, VECTOR)
+          Vector (6:1307, VECTOR)
+          Vector (6:1308, VECTOR)
+        මග පෙන්වීමක් අවශ්‍යද? (6:1309, TEXT) [Abhaya Libre ExtraBold 800, 32px] -> "මග පෙන්වීමක් අවශ්‍යද?"
+        Not sure which service is right? Speak with us and we will gladly guide you. (6:1310, TEXT) [Playfair Display 400, 15px] -> "Not sure which service is right? Speak with us and we will gladly guide you."
+        Button / Gold (Primary) (6:1311, INSTANCE)
+          label (I6:1311;2:5, TEXT) [Abhaya Libre SemiBold 600, 18px] -> "අප හා සම්බන්ධ වන්න"
+  How it works (6:1313, FRAME)
+    Heading / Section – Light (6:1314, INSTANCE)
+      eyebrow (I6:1314;2:76, TEXT) [Cinzel 700, 13px] -> "HOW IT WORKS"
+      titleSi (I6:1314;2:77, TEXT) [Abhaya Libre ExtraBold 800, 48px] -> "ඔබේ සංචාරය"
+      subEn (I6:1314;2:78, TEXT) [Playfair Display 400, 20px] -> "A simple, respectful path from first contact to guidance"
+      Ornament / Lotus Divider (I6:1314;2:79, FRAME)
+        Rectangle (I6:1314;2:80, RECTANGLE)
+        lotus (I6:1314;2:81, FRAME)
+          Vector (I6:1314;2:82, VECTOR)
+          Vector (I6:1314;2:83, VECTOR)
+          Vector (I6:1314;2:84, VECTOR)
+          Vector (I6:1314;2:85, VECTOR)
+          Vector (I6:1314;2:86, VECTOR)
+          Vector (I6:1314;2:87, VECTOR)
+          Vector (I6:1314;2:88, VECTOR)
+          Vector (I6:1314;2:89, VECTOR)
+          Vector (I6:1314;2:90, VECTOR)
+        Rectangle (I6:1314;2:91, RECTANGLE)
+    Steps (6:1331, FRAME)
+      Step (6:1332, FRAME)
+        Num (6:1333, FRAME)
+          1 (6:1334, TEXT) [Cinzel 700, 22px] -> "1"
+        සම්බන්ධ වන්න (6:1335, TEXT) [Abhaya Libre 700, 26px] -> "සම්බන්ධ වන්න"
+        REACH OUT (6:1336, TEXT) [Cinzel 700, 11px] -> "REACH OUT"
+        Contact us by phone, WhatsApp or the enquiry form. (6:1337, TEXT) [Playfair Display 400, 15px] -> "Contact us by phone, WhatsApp or the enquiry form."
+      Step (6:1338, FRAME)
+        Num (6:1339, FRAME)
+          2 (6:1340, TEXT) [Cinzel 700, 22px] -> "2"
+        උපදේශනය (6:1341, TEXT) [Abhaya Libre 700, 26px] -> "උපදේශනය"
+        CONSULTATION (6:1342, TEXT) [Cinzel 700, 11px] -> "CONSULTATION"
+        Share your questions in an unhurried conversation. (6:1343, TEXT) [Playfair Display 400, 15px] -> "Share your questions in an unhurried conversation."
+      Step (6:1344, FRAME)
+        Num (6:1345, FRAME)
+          3 (6:1346, TEXT) [Cinzel 700, 22px] -> "3"
+        සම්ප්‍රදායික මග පෙන්වීම (6:1347, TEXT) [Abhaya Libre 700, 26px] -> "සම්ප්‍රදායික මග පෙන්වීම"
+        TRADITIONAL GUIDANCE (6:1348, TEXT) [Cinzel 700, 11px] -> "TRADITIONAL GUIDANCE"
+        Receive guidance rooted in Hela Wedakama. (6:1349, TEXT) [Playfair Display 400, 15px] -> "Receive guidance rooted in Hela Wedakama."
+      Step (6:1350, FRAME)
+        Num (6:1351, FRAME)
+          4 (6:1352, TEXT) [Cinzel 700, 22px] -> "4"
+        පසු විපරම (6:1353, TEXT) [Abhaya Libre 700, 26px] -> "පසු විපරම"
+        FOLLOW-UP (6:1354, TEXT) [Cinzel 700, 11px] -> "FOLLOW-UP"
+        Stay in touch for further questions and support. (6:1355, TEXT) [Playfair Display 400, 15px] -> "Stay in touch for further questions and support."
+  CTA Band (6:1356, FRAME)
+    Copy (6:1357, FRAME)
+      උපදේශනයක් වෙන්කරවා ගන්න (6:1358, TEXT) [Abhaya Libre ExtraBold 800, 40px] -> "උපදේශනයක් වෙන්කරවා ගන්න"
+      Reach out to arrange a traditional consultation. (6:1359, TEXT) [Playfair Display 400, 18px] -> "Reach out to arrange a traditional consultation."
+    Button / Maroon (6:1360, INSTANCE)
+      label (I6:1360;2:11, TEXT) [Abhaya Libre SemiBold 600, 18px] -> "දැන් අමතන්න"
+  Footer (6:1362, INSTANCE)
+    Kandyan border band (I6:1362;2:164, FRAME)
+      Vector (I6:1362;2:165, VECTOR)
+      Vector (I6:1362;2:166, VECTOR)
+      Vector (I6:1362;2:167, VECTOR)
+      Vector (I6:1362;2:168, VECTOR)
+      Vector (I6:1362;2:169, VECTOR)
+      Vector (I6:1362;2:170, VECTOR)
+      Vector (I6:1362;2:171, VECTOR)
+      Vector (I6:1362;2:172, VECTOR)
+      Vector (I6:1362;2:173, VECTOR)
+      Vector (I6:1362;2:174, VECTOR)
+      Vector (I6:1362;2:175, VECTOR)
+      Vector (I6:1362;2:176, VECTOR)
+      Vector (I6:1362;2:177, VECTOR)
+      Vector (I6:1362;2:178, VECTOR)
+      Vector (I6:1362;2:179, VECTOR)
+      Vector (I6:1362;2:180, VECTOR)
+      Vector (I6:1362;2:181, VECTOR)
+      Vector (I6:1362;2:182, VECTOR)
+      Vector (I6:1362;2:183, VECTOR)
+      Vector (I6:1362;2:184, VECTOR)
+      Vector (I6:1362;2:185, VECTOR)
+      Vector (I6:1362;2:186, VECTOR)
+      Vector (I6:1362;2:187, VECTOR)
+      Vector (I6:1362;2:188, VECTOR)
+      Vector (I6:1362;2:189, VECTOR)
+      Vector (I6:1362;2:190, VECTOR)
+      Vector (I6:1362;2:191, VECTOR)
+      Vector (I6:1362;2:192, VECTOR)
+      Vector (I6:1362;2:193, VECTOR)
+      Vector (I6:1362;2:194, VECTOR)
+      Vector (I6:1362;2:195, VECTOR)
+      Vector (I6:1362;2:196, VECTOR)
+      Vector (I6:1362;2:197, VECTOR)
+      Vector (I6:1362;2:198, VECTOR)
+      Vector (I6:1362;2:199, VECTOR)
+      Vector (I6:1362;2:200, VECTOR)
+      Vector (I6:1362;2:201, VECTOR)
+      Vector (I6:1362;2:202, VECTOR)
+      Vector (I6:1362;2:203, VECTOR)
+      Vector (I6:1362;2:204, VECTOR)
+      Vector (I6:1362;2:205, VECTOR)
+      Vector (I6:1362;2:206, VECTOR)
+      Vector (I6:1362;2:207, VECTOR)
+      Vector (I6:1362;2:208, VECTOR)
+      Vector (I6:1362;2:209, VECTOR)
+      Vector (I6:1362;2:210, VECTOR)
+      Vector (I6:1362;2:211, VECTOR)
+      Vector (I6:1362;2:212, VECTOR)
+      Vector (I6:1362;2:213, VECTOR)
+      Vector (I6:1362;2:214, VECTOR)
+      Vector (I6:1362;2:215, VECTOR)
+      Vector (I6:1362;2:216, VECTOR)
+      Vector (I6:1362;2:217, VECTOR)
+      Vector (I6:1362;2:218, VECTOR)
+      Vector (I6:1362;2:219, VECTOR)
+      Vector (I6:1362;2:220, VECTOR)
+      Vector (I6:1362;2:221, VECTOR)
+      Vector (I6:1362;2:222, VECTOR)
+      Vector (I6:1362;2:223, VECTOR)
+      Vector (I6:1362;2:224, VECTOR)
+      Vector (I6:1362;2:225, VECTOR)
+      Vector (I6:1362;2:226, VECTOR)
+      Vector (I6:1362;2:227, VECTOR)
+      Vector (I6:1362;2:228, VECTOR)
+      Vector (I6:1362;2:229, VECTOR)
+      Vector (I6:1362;2:230, VECTOR)
+      Vector (I6:1362;2:231, VECTOR)
+      Vector (I6:1362;2:232, VECTOR)
+      Vector (I6:1362;2:233, VECTOR)
+      Vector (I6:1362;2:234, VECTOR)
+      Vector (I6:1362;2:235, VECTOR)
+      Vector (I6:1362;2:236, VECTOR)
+      Vector (I6:1362;2:237, VECTOR)
+    FooterBody (I6:1362;2:238, FRAME)
+      Brand (I6:1362;2:239, FRAME)
+        Logo (I6:1362;2:240, FRAME)
+          Lotus mark (I6:1362;2:241, FRAME)
+            Vector (I6:1362;2:242, VECTOR)
+            Vector (I6:1362;2:243, VECTOR)
+            Vector (I6:1362;2:244, VECTOR)
+            Vector (I6:1362;2:245, VECTOR)
+            Vector (I6:1362;2:246, VECTOR)
+            Vector (I6:1362;2:247, VECTOR)
+            Vector (I6:1362;2:248, VECTOR)
+            Vector (I6:1362;2:249, VECTOR)
+            Vector (I6:1362;2:250, VECTOR)
+          Wordmark (I6:1362;2:251, FRAME)
+            ඇතුගල්පුර ඔසු (I6:1362;2:252, TEXT) [Abhaya Libre ExtraBold 800, 30px] -> "ඇතුගල්පුර ඔසු"
+            ATHUGALPURA OSU (I6:1362;2:253, TEXT) [Cinzel 400, 10px] -> "ATHUGALPURA OSU"
+        A traditional Sri Lankan institution preserving Hela Wedakama, herbal heritage and Manthra Shasthraya across generations. (I6:1362;2:254, TEXT) [Playfair Display 400, 15px] -> "A traditional Sri Lankan institution preserving Hela Wedakama, herbal heritage and Manthra Shasthraya across generations."
+        Social (I6:1362;2:255, FRAME)
+          Social / FB (I6:1362;2:256, FRAME)
+            FB (I6:1362;2:257, TEXT) [Cinzel 700, 11px] -> "FB"
+          Social / IG (I6:1362;2:258, FRAME)
+            IG (I6:1362;2:259, TEXT) [Cinzel 700, 11px] -> "IG"
+          Social / YT (I6:1362;2:260, FRAME)
+            YT (I6:1362;2:261, TEXT) [Cinzel 700, 11px] -> "YT"
+          Social / WA (I6:1362;2:262, FRAME)
+            WA (I6:1362;2:263, TEXT) [Cinzel 700, 11px] -> "WA"
+      Col / QUICK LINKS (I6:1362;2:264, FRAME)
+        QUICK LINKS (I6:1362;2:265, TEXT) [Cinzel 700, 13px] -> "QUICK LINKS"
+        Rectangle (I6:1362;2:266, RECTANGLE)
+        Home (I6:1362;2:267, TEXT) [Playfair Display 400, 15px] -> "Home"
+        About Us (I6:1362;2:268, TEXT) [Playfair Display 400, 15px] -> "About Us"
+        Products (I6:1362;2:269, TEXT) [Playfair Display 400, 15px] -> "Products"
+        Photos (I6:1362;2:270, TEXT) [Playfair Display 400, 15px] -> "Photos"
+        Contact (I6:1362;2:271, TEXT) [Playfair Display 400, 15px] -> "Contact"
+      Col / SERVICES (I6:1362;2:272, FRAME)
+        SERVICES (I6:1362;2:273, TEXT) [Cinzel 700, 13px] -> "SERVICES"
+        Rectangle (I6:1362;2:274, RECTANGLE)
+        Hela Wedakama Consultation (I6:1362;2:275, TEXT) [Playfair Display 400, 15px] -> "Hela Wedakama Consultation"
+        Herbal Treatment (I6:1362;2:276, TEXT) [Playfair Display 400, 15px] -> "Herbal Treatment"
+        Manthra Shasthraya (I6:1362;2:277, TEXT) [Playfair Display 400, 15px] -> "Manthra Shasthraya"
+        Indigenous Wellness (I6:1362;2:278, TEXT) [Playfair Display 400, 15px] -> "Indigenous Wellness"
+        Personalised Consultation (I6:1362;2:279, TEXT) [Playfair Display 400, 15px] -> "Personalised Consultation"
+      Col / CONTACT (I6:1362;2:280, FRAME)
+        CONTACT (I6:1362;2:281, TEXT) [Cinzel 700, 13px] -> "CONTACT"
+        Rectangle (I6:1362;2:282, RECTANGLE)
+        Tel: +94 XX XXX XXXX (I6:1362;2:283, TEXT) [Playfair Display 400, 15px] -> "Tel: +94 XX XXX XXXX"
+        WhatsApp: +94 XX XXX XXXX (I6:1362;2:284, TEXT) [Playfair Display 400, 15px] -> "WhatsApp: +94 XX XXX XXXX"
+        info@athugalpuraosu.lk (I6:1362;2:285, TEXT) [Playfair Display 400, 15px] -> "info@athugalpuraosu.lk"
+        [Address placeholder], Sri Lanka (I6:1362;2:286, TEXT) [Playfair Display 400, 15px] -> "[Address placeholder], Sri Lanka"
+    Copyright (I6:1362;2:287, FRAME)
+      © 2026 Athugalpura Osu (ඇතුගල්පුර ඔසු). All rights reserved. (I6:1362;2:288, TEXT) [Playfair Display 400, 13px] -> "© 2026 Athugalpura Osu (ඇතුගල්පුර ඔසු). All rights reserved."
+      Traditional products are not a substitute for professional medical advice. (I6:1362;2:289, TEXT) [Playfair Display 400, 13px] -> "Traditional products are not a substitute for professional medical advice."
+
+==================== PAGE: Products (7:920) ====================
+Products – Desktop 1440 (7:920, FRAME)
+  Nav (sticky) (7:921, INSTANCE)
+    Logo (I7:921;2:19, FRAME)
+      Wordmark (I7:921;2:30, FRAME)
+        brandSi (I7:921;2:31, TEXT) [Abhaya Libre ExtraBold 800, 28px] -> "ඇතුගල්පුර ඔසු"
+        brandEn (I7:921;2:32, TEXT) [Cinzel 400, 10px] -> "ATHUGALPURA OSU"
+    Frame 1 (I7:921;16:1622, FRAME)
+      Links (I7:921;2:33, FRAME)
+        NavItem / HOME (I7:921;2:34, FRAME)
+          si (I7:921;2:35, TEXT) [Yaldevi 500, 13px] -> "මුල් පිටුව"
+          en (I7:921;2:36, TEXT) [Cinzel 400, 11px] -> "HOME"
+        NavItem / ABOUT (I7:921;2:37, FRAME)
+          si (I7:921;2:38, TEXT) [Yaldevi 500, 13px] -> "අප ගැන"
+          en (I7:921;2:39, TEXT) [Cinzel 400, 11px] -> "ABOUT"
+        NavItem / SERVICES (I7:921;2:40, FRAME)
+          si (I7:921;2:41, TEXT) [Yaldevi 500, 13px] -> "සේවා"
+          en (I7:921;2:42, TEXT) [Cinzel 400, 11px] -> "SERVICES"
+        NavItem / PRODUCTS (I7:921;2:43, FRAME)
+          si (I7:921;2:44, TEXT) [Yaldevi 500, 13px] -> "නිෂ්පාදන"
+          en (I7:921;2:45, TEXT) [Cinzel 400, 11px] -> "PRODUCTS"
+        NavItem / PHOTOS (I7:921;2:46, FRAME)
+          si (I7:921;2:47, TEXT) [Yaldevi 500, 13px] -> "ඡායාරූප"
+          en (I7:921;2:48, TEXT) [Cinzel 400, 11px] -> "PHOTOS"
+        NavItem / CONTACT (I7:921;2:49, FRAME)
+          si (I7:921;2:50, TEXT) [Yaldevi 500, 13px] -> "සම්බන්ධ වන්න"
+          en (I7:921;2:51, TEXT) [Cinzel 400, 11px] -> "CONTACT"
+    Order Now CTA (I7:921;2:52, INSTANCE)
+      en (I7:921;2:52;2:15, TEXT) [Cinzel 700, 12px] -> "ORDER NOW"
+      Rectangle (I7:921;2:52;2:16, RECTANGLE)
+      si (I7:921;2:52;2:17, TEXT) [Abhaya Libre SemiBold 600, 17px] -> "ඇණවුම"
+  Page Hero (7:959, FRAME)
+    Lotus mandala (decor) (7:960, FRAME)
+      Vector (7:961, VECTOR)
+      Vector (7:962, VECTOR)
+      Vector (7:963, VECTOR)
+      Vector (7:964, VECTOR)
+      Vector (7:965, VECTOR)
+      Vector (7:966, VECTOR)
+      Vector (7:967, VECTOR)
+      Vector (7:968, VECTOR)
+      Vector (7:969, VECTOR)
+    HOME / PRODUCTS (7:970, TEXT) [Cinzel 700, 12px] -> "HOME  /  PRODUCTS"
+    අපගේ නිෂ්පාදන (7:971, TEXT) [Abhaya Libre ExtraBold 800, 72px] -> "අපගේ නිෂ්පාදන"
+    HERITAGE PRODUCTS (7:972, TEXT) [Cinzel 400, 18px] -> "HERITAGE PRODUCTS"
+    Ornament / Lotus Divider (7:973, FRAME)
+      Rectangle (7:974, RECTANGLE)
+      lotus (7:975, FRAME)
+        Vector (7:976, VECTOR)
+        Vector (7:977, VECTOR)
+        Vector (7:978, VECTOR)
+        Vector (7:979, VECTOR)
+        Vector (7:980, VECTOR)
+        Vector (7:981, VECTOR)
+        Vector (7:982, VECTOR)
+        Vector (7:983, VECTOR)
+        Vector (7:984, VECTOR)
+      Rectangle (7:985, RECTANGLE)
+    Kandyan border band (7:986, FRAME)
+      Vector (7:987, VECTOR)
+      Vector (7:988, VECTOR)
+      Vector (7:989, VECTOR)
+      Vector (7:990, VECTOR)
+      Vector (7:991, VECTOR)
+      Vector (7:992, VECTOR)
+      Vector (7:993, VECTOR)
+      Vector (7:994, VECTOR)
+      Vector (7:995, VECTOR)
+      Vector (7:996, VECTOR)
+      Vector (7:997, VECTOR)
+      Vector (7:998, VECTOR)
+      Vector (7:999, VECTOR)
+      Vector (7:1000, VECTOR)
+      Vector (7:1001, VECTOR)
+      Vector (7:1002, VECTOR)
+      Vector (7:1003, VECTOR)
+      Vector (7:1004, VECTOR)
+      Vector (7:1005, VECTOR)
+      Vector (7:1006, VECTOR)
+      Vector (7:1007, VECTOR)
+      Vector (7:1008, VECTOR)
+      Vector (7:1009, VECTOR)
+      Vector (7:1010, VECTOR)
+      Vector (7:1011, VECTOR)
+      Vector (7:1012, VECTOR)
+      Vector (7:1013, VECTOR)
+      Vector (7:1014, VECTOR)
+      Vector (7:1015, VECTOR)
+      Vector (7:1016, VECTOR)
+      Vector (7:1017, VECTOR)
+      Vector (7:1018, VECTOR)
+      Vector (7:1019, VECTOR)
+      Vector (7:1020, VECTOR)
+      Vector (7:1021, VECTOR)
+      Vector (7:1022, VECTOR)
+      Vector (7:1023, VECTOR)
+      Vector (7:1024, VECTOR)
+      Vector (7:1025, VECTOR)
+      Vector (7:1026, VECTOR)
+      Vector (7:1027, VECTOR)
+      Vector (7:1028, VECTOR)
+      Vector (7:1029, VECTOR)
+      Vector (7:1030, VECTOR)
+      Vector (7:1031, VECTOR)
+      Vector (7:1032, VECTOR)
+      Vector (7:1033, VECTOR)
+      Vector (7:1034, VECTOR)
+      Vector (7:1035, VECTOR)
+      Vector (7:1036, VECTOR)
+      Vector (7:1037, VECTOR)
+      Vector (7:1038, VECTOR)
+      Vector (7:1039, VECTOR)
+      Vector (7:1040, VECTOR)
+      Vector (7:1041, VECTOR)
+      Vector (7:1042, VECTOR)
+      Vector (7:1043, VECTOR)
+      Vector (7:1044, VECTOR)
+      Vector (7:1045, VECTOR)
+      Vector (7:1046, VECTOR)
+      Vector (7:1047, VECTOR)
+      Vector (7:1048, VECTOR)
+      Vector (7:1049, VECTOR)
+      Vector (7:1050, VECTOR)
+      Vector (7:1051, VECTOR)
+      Vector (7:1052, VECTOR)
+      Vector (7:1053, VECTOR)
+      Vector (7:1054, VECTOR)
+      Vector (7:1055, VECTOR)
+      Vector (7:1056, VECTOR)
+      Vector (7:1057, VECTOR)
+      Vector (7:1058, VECTOR)
+      Vector (7:1059, VECTOR)
+  Featured – WADRUYUDAYA (7:1060, FRAME)
+    Lotus mandala (decor) (7:1061, FRAME)
+      Vector (7:1062, VECTOR)
+      Vector (7:1063, VECTOR)
+      Vector (7:1064, VECTOR)
+      Vector (7:1065, VECTOR)
+      Vector (7:1066, VECTOR)
+      Vector (7:1067, VECTOR)
+      Vector (7:1068, VECTOR)
+      Vector (7:1069, VECTOR)
+      Vector (7:1070, VECTOR)
+    Gallery (7:1071, FRAME)
+      Main Photo Frame (7:1072, FRAME)
+        IMG / Wadruyudaya – main photo (7:1073, FRAME)
+          lotus watermark (7:1074, FRAME)
+            Vector (7:1075, VECTOR)
+            Vector (7:1076, VECTOR)
+            Vector (7:1077, VECTOR)
+            Vector (7:1078, VECTOR)
+            Vector (7:1079, VECTOR)
+            Vector (7:1080, VECTOR)
+            Vector (7:1081, VECTOR)
+            Vector (7:1082, VECTOR)
+            Vector (7:1083, VECTOR)
+          WADRUYUDAYA – MAIN PHOTO (7:1084, TEXT) [Cinzel 700, 11px] -> "WADRUYUDAYA – MAIN PHOTO"
+          Place the supplied product photograph here (7:1085, TEXT) [Playfair Display 400, 12px] -> "Place the supplied product photograph here"
+      Thumbnails (7:1086, FRAME)
+        IMG / Main (7:1087, FRAME)
+          lotus watermark (7:1088, FRAME)
+            Vector (7:1089, VECTOR)
+            Vector (7:1090, VECTOR)
+            Vector (7:1091, VECTOR)
+            Vector (7:1092, VECTOR)
+            Vector (7:1093, VECTOR)
+            Vector (7:1094, VECTOR)
+            Vector (7:1095, VECTOR)
+            Vector (7:1096, VECTOR)
+            Vector (7:1097, VECTOR)
+          MAIN (7:1098, TEXT) [Cinzel 700, 11px] -> "MAIN"
+        IMG / Detail 1 (7:1099, FRAME)
+          lotus watermark (7:1100, FRAME)
+            Vector (7:1101, VECTOR)
+            Vector (7:1102, VECTOR)
+            Vector (7:1103, VECTOR)
+            Vector (7:1104, VECTOR)
+            Vector (7:1105, VECTOR)
+            Vector (7:1106, VECTOR)
+            Vector (7:1107, VECTOR)
+            Vector (7:1108, VECTOR)
+            Vector (7:1109, VECTOR)
+          DETAIL 1 (7:1110, TEXT) [Cinzel 700, 11px] -> "DETAIL 1"
+        IMG / Detail 2 (7:1111, FRAME)
+          lotus watermark (7:1112, FRAME)
+            Vector (7:1113, VECTOR)
+            Vector (7:1114, VECTOR)
+            Vector (7:1115, VECTOR)
+            Vector (7:1116, VECTOR)
+            Vector (7:1117, VECTOR)
+            Vector (7:1118, VECTOR)
+            Vector (7:1119, VECTOR)
+            Vector (7:1120, VECTOR)
+            Vector (7:1121, VECTOR)
+          DETAIL 2 (7:1122, TEXT) [Cinzel 700, 11px] -> "DETAIL 2"
+        IMG / Packaging (7:1123, FRAME)
+          lotus watermark (7:1124, FRAME)
+            Vector (7:1125, VECTOR)
+            Vector (7:1126, VECTOR)
+            Vector (7:1127, VECTOR)
+            Vector (7:1128, VECTOR)
+            Vector (7:1129, VECTOR)
+            Vector (7:1130, VECTOR)
+            Vector (7:1131, VECTOR)
+            Vector (7:1132, VECTOR)
+            Vector (7:1133, VECTOR)
+          PACKAGING (7:1134, TEXT) [Cinzel 700, 11px] -> "PACKAGING"
+    Product Info (7:1135, FRAME)
+      Badge (7:1136, FRAME)
+        FEATURED PRODUCT (7:1137, TEXT) [Cinzel 700, 11px] -> "FEATURED PRODUCT"
+      Name SI (7:1138, TEXT) [Abhaya Libre ExtraBold 800, 124px] -> "වඩ්‍රයුදය"
+      Name EN (7:1139, TEXT) [Cinzel 700, 34px] -> "WADRUYUDAYA"
+      A traditional creation of Athugalpura Osu, offered with the dignity of Kandyan heritage. (7:1140, TEXT) [Playfair Display 400, 20px] -> "A traditional creation of Athugalpura Osu, offered with the dignity of Kandyan heritage."
+      Ornament / Lotus Divider (7:1141, FRAME)
+        Rectangle (7:1142, RECTANGLE)
+        lotus (7:1143, FRAME)
+          Vector (7:1144, VECTOR)
+          Vector (7:1145, VECTOR)
+          Vector (7:1146, VECTOR)
+          Vector (7:1147, VECTOR)
+          Vector (7:1148, VECTOR)
+          Vector (7:1149, VECTOR)
+          Vector (7:1150, VECTOR)
+          Vector (7:1151, VECTOR)
+          Vector (7:1152, VECTOR)
+      Wadruyudaya is the signature creation of Athugalpura Osu — prepared within the Hela Wedakama tradition and presented as a work of cultural heritage. [Replace with the institution’s own product description.] (7:1153, TEXT) [Playfair Display 400, 16px] -> "Wadruyudaya is the signature creation of Athugalpura Osu — prepared within the Hela Wedakama tradition and presented as a work of cultural heritage. [Replace with the institution’s own product description.]"
+      Features (7:1154, FRAME)
+        Feature (7:1155, FRAME)
+          bullet (7:1156, FRAME)
+            Vector (7:1157, VECTOR)
+            Vector (7:1158, VECTOR)
+            Vector (7:1159, VECTOR)
+            Vector (7:1160, VECTOR)
+            Vector (7:1161, VECTOR)
+            Vector (7:1162, VECTOR)
+            Vector (7:1163, VECTOR)
+            Vector (7:1164, VECTOR)
+            Vector (7:1165, VECTOR)
+          Prepared in the traditional Hela Wedakama manner (7:1166, TEXT) [Playfair Display 400, 15px] -> "Prepared in the traditional Hela Wedakama manner"
+        Feature (7:1167, FRAME)
+          bullet (7:1168, FRAME)
+            Vector (7:1169, VECTOR)
+            Vector (7:1170, VECTOR)
+            Vector (7:1171, VECTOR)
+            Vector (7:1172, VECTOR)
+            Vector (7:1173, VECTOR)
+            Vector (7:1174, VECTOR)
+            Vector (7:1175, VECTOR)
+            Vector (7:1176, VECTOR)
+            Vector (7:1177, VECTOR)
+          Heritage-inspired presentation and packaging (7:1178, TEXT) [Playfair Display 400, 15px] -> "Heritage-inspired presentation and packaging"
+        Feature (7:1179, FRAME)
+          bullet (7:1180, FRAME)
+            Vector (7:1181, VECTOR)
+            Vector (7:1182, VECTOR)
+            Vector (7:1183, VECTOR)
+            Vector (7:1184, VECTOR)
+            Vector (7:1185, VECTOR)
+            Vector (7:1186, VECTOR)
+            Vector (7:1187, VECTOR)
+            Vector (7:1188, VECTOR)
+            Vector (7:1189, VECTOR)
+          Guidance shared by experienced practitioners (7:1190, TEXT) [Playfair Display 400, 15px] -> "Guidance shared by experienced practitioners"
+        Feature (7:1191, FRAME)
+          bullet (7:1192, FRAME)
+            Vector (7:1193, VECTOR)
+            Vector (7:1194, VECTOR)
+            Vector (7:1195, VECTOR)
+            Vector (7:1196, VECTOR)
+            Vector (7:1197, VECTOR)
+            Vector (7:1198, VECTOR)
+            Vector (7:1199, VECTOR)
+            Vector (7:1200, VECTOR)
+            Vector (7:1201, VECTOR)
+          Made with respect for ancestral knowledge (7:1202, TEXT) [Playfair Display 400, 15px] -> "Made with respect for ancestral knowledge"
+        Feature (7:1203, FRAME)
+          bullet (7:1204, FRAME)
+            Vector (7:1205, VECTOR)
+            Vector (7:1206, VECTOR)
+            Vector (7:1207, VECTOR)
+            Vector (7:1208, VECTOR)
+            Vector (7:1209, VECTOR)
+            Vector (7:1210, VECTOR)
+            Vector (7:1211, VECTOR)
+            Vector (7:1212, VECTOR)
+            Vector (7:1213, VECTOR)
+          Honest information — no exaggerated claims (7:1214, TEXT) [Playfair Display 400, 15px] -> "Honest information — no exaggerated claims"
+      Spec Card (7:1215, FRAME)
+        Row (7:1216, FRAME)
+          PRICE (7:1217, TEXT) [Cinzel 700, 11px] -> "PRICE"
+          Rs. —,— (placeholder) (7:1218, TEXT) [Playfair Display 600, 20px] -> "Rs. —,— (placeholder)"
+        Row (7:1219, FRAME)
+          VOLUME / SIZE (7:1220, TEXT) [Cinzel 700, 11px] -> "VOLUME / SIZE"
+          [ placeholder ] (7:1221, TEXT) [Playfair Display 400, 15px] -> "[ placeholder ]"
+        Row (7:1222, FRAME)
+          AVAILABILITY (7:1223, TEXT) [Cinzel 700, 11px] -> "AVAILABILITY"
+          By enquiry or WhatsApp order (7:1224, TEXT) [Playfair Display 400, 15px] -> "By enquiry or WhatsApp order"
+      CTAs (7:1225, FRAME)
+        Order Now (7:1226, INSTANCE)
+          label (I7:1226;2:5, TEXT) [Abhaya Libre SemiBold 600, 18px] -> "දැන් ඇණවුම් කරන්න"
+        WhatsApp Order (7:1228, INSTANCE)
+          label (I7:1228;2:13, TEXT) [Yaldevi 600, 16px] -> "WhatsApp ඇණවුම"
+        Inquiry (7:1230, INSTANCE)
+          label (I7:1230;2:7, TEXT) [Abhaya Libre SemiBold 600, 18px] -> "විමසන්න"
+      Traditional product. Not intended to diagnose, treat or cure any disease. (7:1232, TEXT) [Playfair Display 400, 12px] -> "Traditional product. Not intended to diagnose, treat or cure any disease."
+  Heritage Presentation (7:1233, FRAME)
+    Row (7:1234, FRAME)
+      Pillar (7:1235, FRAME)
+        lotus (7:1236, FRAME)
+          Vector (7:1237, VECTOR)
+          Vector (7:1238, VECTOR)
+          Vector (7:1239, VECTOR)
+          Vector (7:1240, VECTOR)
+          Vector (7:1241, VECTOR)
+          Vector (7:1242, VECTOR)
+          Vector (7:1243, VECTOR)
+          Vector (7:1244, VECTOR)
+          Vector (7:1245, VECTOR)
+        සම්ප්‍රදායික නිර්මාණය (7:1246, TEXT) [Abhaya Libre 700, 26px] -> "සම්ප්‍රදායික නිර්මාණය"
+        CRAFTED TRADITIONALLY (7:1247, TEXT) [Cinzel 700, 11px] -> "CRAFTED TRADITIONALLY"
+        Each creation follows methods preserved through generations. (7:1248, TEXT) [Playfair Display 400, 15px] -> "Each creation follows methods preserved through generations."
+      Pillar (7:1249, FRAME)
+        lotus (7:1250, FRAME)
+          Vector (7:1251, VECTOR)
+          Vector (7:1252, VECTOR)
+          Vector (7:1253, VECTOR)
+          Vector (7:1254, VECTOR)
+          Vector (7:1255, VECTOR)
+          Vector (7:1256, VECTOR)
+          Vector (7:1257, VECTOR)
+          Vector (7:1258, VECTOR)
+          Vector (7:1259, VECTOR)
+        උරුමයෙන් පිරි ඉදිරිපත් කිරීම (7:1260, TEXT) [Abhaya Libre 700, 26px] -> "උරුමයෙන් පිරි ඉදිරිපත් කිරීම"
+        PRESENTED WITH HERITAGE (7:1261, TEXT) [Cinzel 700, 11px] -> "PRESENTED WITH HERITAGE"
+        Kandyan-inspired artistry in every detail of presentation. (7:1262, TEXT) [Playfair Display 400, 15px] -> "Kandyan-inspired artistry in every detail of presentation."
+      Pillar (7:1263, FRAME)
+        lotus (7:1264, FRAME)
+          Vector (7:1265, VECTOR)
+          Vector (7:1266, VECTOR)
+          Vector (7:1267, VECTOR)
+          Vector (7:1268, VECTOR)
+          Vector (7:1269, VECTOR)
+          Vector (7:1270, VECTOR)
+          Vector (7:1271, VECTOR)
+          Vector (7:1272, VECTOR)
+          Vector (7:1273, VECTOR)
+        සැලකිල්ලෙන් ඇණවුම (7:1274, TEXT) [Abhaya Libre 700, 26px] -> "සැලකිල්ලෙන් ඇණවුම"
+        ORDERED WITH CARE (7:1275, TEXT) [Cinzel 700, 11px] -> "ORDERED WITH CARE"
+        Simple enquiry and WhatsApp ordering, with honest guidance. (7:1276, TEXT) [Playfair Display 400, 15px] -> "Simple enquiry and WhatsApp ordering, with honest guidance."
+  Product Grid (7:1277, FRAME)
+    Heading / Section – Light (7:1278, INSTANCE)
+      eyebrow (I7:1278;2:76, TEXT) [Cinzel 700, 13px] -> "MORE PRODUCTS"
+      titleSi (I7:1278;2:77, TEXT) [Abhaya Libre ExtraBold 800, 48px] -> "අනෙකුත් නිෂ්පාදන"
+      subEn (I7:1278;2:78, TEXT) [Playfair Display 400, 20px] -> "Sample cards — fully editable"
+      Ornament / Lotus Divider (I7:1278;2:79, FRAME)
+        Rectangle (I7:1278;2:80, RECTANGLE)
+        lotus (I7:1278;2:81, FRAME)
+          Vector (I7:1278;2:82, VECTOR)
+          Vector (I7:1278;2:83, VECTOR)
+          Vector (I7:1278;2:84, VECTOR)
+          Vector (I7:1278;2:85, VECTOR)
+          Vector (I7:1278;2:86, VECTOR)
+          Vector (I7:1278;2:87, VECTOR)
+          Vector (I7:1278;2:88, VECTOR)
+          Vector (I7:1278;2:89, VECTOR)
+          Vector (I7:1278;2:90, VECTOR)
+        Rectangle (I7:1278;2:91, RECTANGLE)
+    Row 1 (7:1295, FRAME)
+      Card / Product (7:1297, INSTANCE)
+        IMG / Product photo (I7:1297;2:111, FRAME)
+          lotus watermark (I7:1297;2:112, FRAME)
+            Vector (I7:1297;2:113, VECTOR)
+            Vector (I7:1297;2:114, VECTOR)
+            Vector (I7:1297;2:115, VECTOR)
+            Vector (I7:1297;2:116, VECTOR)
+            Vector (I7:1297;2:117, VECTOR)
+            Vector (I7:1297;2:118, VECTOR)
+            Vector (I7:1297;2:119, VECTOR)
+            Vector (I7:1297;2:120, VECTOR)
+            Vector (I7:1297;2:121, VECTOR)
+          PRODUCT PHOTO (I7:1297;2:122, TEXT) [Cinzel 700, 11px] -> "PRODUCT PHOTO"
+          Replace with product image (I7:1297;2:123, TEXT) [Playfair Display 400, 12px] -> "Replace with product image"
+        Body (I7:1297;2:124, FRAME)
+          cat (I7:1297;2:125, TEXT) [Cinzel 400, 10px] -> "TRADITIONAL FORMULA"
+          nameSi (I7:1297;2:126, TEXT) [Abhaya Libre 700, 24px] -> "ඇතුගල්පුර කුබේර දූපය"
+          nameEn (I7:1297;2:127, TEXT) [Cinzel 700, 13px] -> "Athugalpura Kubera Island"
+          desc (I7:1297;2:128, TEXT) [Playfair Display 400, 14px] -> "Sample product — edit name, description and price."
+          PriceRow (I7:1297;2:129, FRAME)
+            price (I7:1297;2:130, TEXT) [Playfair Display 600, 16px] -> "Rs. 0,000"
+            Inquire (I7:1297;2:131, FRAME)
+              විමසන්න (I7:1297;2:132, TEXT) [Abhaya Libre SemiBold 600, 16px] -> "විමසන්න"
+      Card / Product (7:1320, INSTANCE)
+        IMG / Product photo (I7:1320;2:111, FRAME)
+          lotus watermark (I7:1320;2:112, FRAME)
+            Vector (I7:1320;2:113, VECTOR)
+            Vector (I7:1320;2:114, VECTOR)
+            Vector (I7:1320;2:115, VECTOR)
+            Vector (I7:1320;2:116, VECTOR)
+            Vector (I7:1320;2:117, VECTOR)
+            Vector (I7:1320;2:118, VECTOR)
+            Vector (I7:1320;2:119, VECTOR)
+            Vector (I7:1320;2:120, VECTOR)
+            Vector (I7:1320;2:121, VECTOR)
+          PRODUCT PHOTO (I7:1320;2:122, TEXT) [Cinzel 700, 11px] -> "PRODUCT PHOTO"
+          Replace with product image (I7:1320;2:123, TEXT) [Playfair Display 400, 12px] -> "Replace with product image"
+        Body (I7:1320;2:124, FRAME)
+          cat (I7:1320;2:125, TEXT) [Cinzel 400, 10px] -> "TRADITIONAL FORMULA"
+          nameSi (I7:1320;2:126, TEXT) [Abhaya Libre 700, 24px] -> "ඇස් වහා කටවහ \nදුරුකරන තෙම"
+          nameEn (I7:1320;2:127, TEXT) [Cinzel 700, 13px] -> "He who removes the\n'evil eye' and the 'evil tongue'"
+          desc (I7:1320;2:128, TEXT) [Playfair Display 400, 14px] -> "Sample product — edit name, description and price."
+          PriceRow (I7:1320;2:129, FRAME)
+            price (I7:1320;2:130, TEXT) [Playfair Display 600, 16px] -> "Rs. 0,000"
+            Inquire (I7:1320;2:131, FRAME)
+              විමසන්න (I7:1320;2:132, TEXT) [Abhaya Libre SemiBold 600, 16px] -> "විමසන්න"
+      Card / Product (7:1343, INSTANCE)
+        IMG / Product photo (I7:1343;2:111, FRAME)
+          lotus watermark (I7:1343;2:112, FRAME)
+            Vector (I7:1343;2:113, VECTOR)
+            Vector (I7:1343;2:114, VECTOR)
+            Vector (I7:1343;2:115, VECTOR)
+            Vector (I7:1343;2:116, VECTOR)
+            Vector (I7:1343;2:117, VECTOR)
+            Vector (I7:1343;2:118, VECTOR)
+            Vector (I7:1343;2:119, VECTOR)
+            Vector (I7:1343;2:120, VECTOR)
+            Vector (I7:1343;2:121, VECTOR)
+          PRODUCT PHOTO (I7:1343;2:122, TEXT) [Cinzel 700, 11px] -> "PRODUCT PHOTO"
+          Replace with product image (I7:1343;2:123, TEXT) [Playfair Display 400, 12px] -> "Replace with product image"
+        Body (I7:1343;2:124, FRAME)
+          cat (I7:1343;2:125, TEXT) [Cinzel 400, 10px] -> "TRADITIONAL FORMULA"
+          nameSi (I7:1343;2:126, TEXT) [Abhaya Libre 700, 24px] -> "කිළීහරිණය"
+          nameEn (I7:1343;2:127, TEXT) [Cinzel 700, 13px] -> "kiliharinaya"
+          desc (I7:1343;2:128, TEXT) [Playfair Display 400, 14px] -> "Sample product — edit name, description and price."
+          PriceRow (I7:1343;2:129, FRAME)
+            price (I7:1343;2:130, TEXT) [Playfair Display 600, 16px] -> "Rs. 0,000"
+            Inquire (I7:1343;2:131, FRAME)
+              විමසන්න (I7:1343;2:132, TEXT) [Abhaya Libre SemiBold 600, 16px] -> "විමසන්න"
+      Card / Product (7:1366, INSTANCE)
+        IMG / Product photo (I7:1366;2:111, FRAME)
+          lotus watermark (I7:1366;2:112, FRAME)
+            Vector (I7:1366;2:113, VECTOR)
+            Vector (I7:1366;2:114, VECTOR)
+            Vector (I7:1366;2:115, VECTOR)
+            Vector (I7:1366;2:116, VECTOR)
+            Vector (I7:1366;2:117, VECTOR)
+            Vector (I7:1366;2:118, VECTOR)
+            Vector (I7:1366;2:119, VECTOR)
+            Vector (I7:1366;2:120, VECTOR)
+            Vector (I7:1366;2:121, VECTOR)
+          PRODUCT PHOTO (I7:1366;2:122, TEXT) [Cinzel 700, 11px] -> "PRODUCT PHOTO"
+          Replace with product image (I7:1366;2:123, TEXT) [Playfair Display 400, 12px] -> "Replace with product image"
+        Body (I7:1366;2:124, FRAME)
+          cat (I7:1366;2:125, TEXT) [Cinzel 400, 10px] -> "TRADITIONAL FORMULA"
+          nameSi (I7:1366;2:126, TEXT) [Abhaya Libre 700, 24px] -> "යක්ෂ භූත පහන්\nතෛලය"
+          nameEn (I7:1366;2:127, TEXT) [Cinzel 700, 13px] -> "yaksha bhutha LAMP OIL"
+          desc (I7:1366;2:128, TEXT) [Playfair Display 400, 14px] -> "Sample product — edit name, description and price."
+          PriceRow (I7:1366;2:129, FRAME)
+            price (I7:1366;2:130, TEXT) [Playfair Display 600, 16px] -> "Rs. 0,000"
+            Inquire (I7:1366;2:131, FRAME)
+              විමසන්න (I7:1366;2:132, TEXT) [Abhaya Libre SemiBold 600, 16px] -> "විමසන්න"
+    Row 2 (7:1296, FRAME)
+      Card / Product (7:1389, INSTANCE)
+        IMG / Product photo (I7:1389;2:111, FRAME)
+          lotus watermark (I7:1389;2:112, FRAME)
+            Vector (I7:1389;2:113, VECTOR)
+            Vector (I7:1389;2:114, VECTOR)
+            Vector (I7:1389;2:115, VECTOR)
+            Vector (I7:1389;2:116, VECTOR)
+            Vector (I7:1389;2:117, VECTOR)
+            Vector (I7:1389;2:118, VECTOR)
+            Vector (I7:1389;2:119, VECTOR)
+            Vector (I7:1389;2:120, VECTOR)
+            Vector (I7:1389;2:121, VECTOR)
+          PRODUCT PHOTO (I7:1389;2:122, TEXT) [Cinzel 700, 11px] -> "PRODUCT PHOTO"
+          Replace with product image (I7:1389;2:123, TEXT) [Playfair Display 400, 12px] -> "Replace with product image"
+        Body (I7:1389;2:124, FRAME)
+          cat (I7:1389;2:125, TEXT) [Cinzel 400, 10px] -> "TRADITIONAL FORMULA"
+          nameSi (I7:1389;2:126, TEXT) [Abhaya Libre 700, 24px] -> "බෝධි පූජා  ඖෂධ \nමංජුසාව."
+          nameEn (I7:1389;2:127, TEXT) [Cinzel 700, 13px] -> "Bodhi Puja Medicinal\n  Offering Casket"
+          desc (I7:1389;2:128, TEXT) [Playfair Display 400, 14px] -> "Sample product — edit name, description and price."
+          PriceRow (I7:1389;2:129, FRAME)
+            price (I7:1389;2:130, TEXT) [Playfair Display 600, 16px] -> "Rs. 0,000"
+            Inquire (I7:1389;2:131, FRAME)
+              විමසන්න (I7:1389;2:132, TEXT) [Abhaya Libre SemiBold 600, 16px] -> "විමසන්න"
+      Card / Product (7:1412, INSTANCE)
+        IMG / Product photo (I7:1412;2:111, FRAME)
+          lotus watermark (I7:1412;2:112, FRAME)
+            Vector (I7:1412;2:113, VECTOR)
+            Vector (I7:1412;2:114, VECTOR)
+            Vector (I7:1412;2:115, VECTOR)
+            Vector (I7:1412;2:116, VECTOR)
+            Vector (I7:1412;2:117, VECTOR)
+            Vector (I7:1412;2:118, VECTOR)
+            Vector (I7:1412;2:119, VECTOR)
+            Vector (I7:1412;2:120, VECTOR)
+            Vector (I7:1412;2:121, VECTOR)
+          PRODUCT PHOTO (I7:1412;2:122, TEXT) [Cinzel 700, 11px] -> "PRODUCT PHOTO"
+          Replace with product image (I7:1412;2:123, TEXT) [Playfair Display 400, 12px] -> "Replace with product image"
+        Body (I7:1412;2:124, FRAME)
+          cat (I7:1412;2:125, TEXT) [Cinzel 400, 10px] -> "TRADITIONAL FORMULA"
+          nameSi (I7:1412;2:126, TEXT) [Abhaya Libre 700, 24px] -> "සුවඳ දුම් ද්‍රව්‍ය"
+          nameEn (I7:1412;2:127, TEXT) [Cinzel 700, 13px] -> "INCENSE & DHOOP"
+          desc (I7:1412;2:128, TEXT) [Playfair Display 400, 14px] -> "Sample product — edit name, description and price."
+          PriceRow (I7:1412;2:129, FRAME)
+            price (I7:1412;2:130, TEXT) [Playfair Display 600, 16px] -> "Rs. 0,000"
+            Inquire (I7:1412;2:131, FRAME)
+              විමසන්න (I7:1412;2:132, TEXT) [Abhaya Libre SemiBold 600, 16px] -> "විමසන්න"
+      Card / Product (7:1435, INSTANCE)
+        IMG / Product photo (I7:1435;2:111, FRAME)
+          lotus watermark (I7:1435;2:112, FRAME)
+            Vector (I7:1435;2:113, VECTOR)
+            Vector (I7:1435;2:114, VECTOR)
+            Vector (I7:1435;2:115, VECTOR)
+            Vector (I7:1435;2:116, VECTOR)
+            Vector (I7:1435;2:117, VECTOR)
+            Vector (I7:1435;2:118, VECTOR)
+            Vector (I7:1435;2:119, VECTOR)
+            Vector (I7:1435;2:120, VECTOR)
+            Vector (I7:1435;2:121, VECTOR)
+          PRODUCT PHOTO (I7:1435;2:122, TEXT) [Cinzel 700, 11px] -> "PRODUCT PHOTO"
+          Replace with product image (I7:1435;2:123, TEXT) [Playfair Display 400, 12px] -> "Replace with product image"
+        Body (I7:1435;2:124, FRAME)
+          cat (I7:1435;2:125, TEXT) [Cinzel 400, 10px] -> "TRADITIONAL FORMULA"
+          nameSi (I7:1435;2:126, TEXT) [Abhaya Libre 700, 24px] -> "තෑගි කට්ටලය"
+          nameEn (I7:1435;2:127, TEXT) [Cinzel 700, 13px] -> "HERITAGE GIFT SET"
+          desc (I7:1435;2:128, TEXT) [Playfair Display 400, 14px] -> "Sample product — edit name, description and price."
+          PriceRow (I7:1435;2:129, FRAME)
+            price (I7:1435;2:130, TEXT) [Playfair Display 600, 16px] -> "Rs. 0,000"
+            Inquire (I7:1435;2:131, FRAME)
+              විමසන්න (I7:1435;2:132, TEXT) [Abhaya Libre SemiBold 600, 16px] -> "විමසන්න"
+      Card / Product (7:1458, INSTANCE)
+        IMG / Product photo (I7:1458;2:111, FRAME)
+          lotus watermark (I7:1458;2:112, FRAME)
+            Vector (I7:1458;2:113, VECTOR)
+            Vector (I7:1458;2:114, VECTOR)
+            Vector (I7:1458;2:115, VECTOR)
+            Vector (I7:1458;2:116, VECTOR)
+            Vector (I7:1458;2:117, VECTOR)
+            Vector (I7:1458;2:118, VECTOR)
+            Vector (I7:1458;2:119, VECTOR)
+            Vector (I7:1458;2:120, VECTOR)
+            Vector (I7:1458;2:121, VECTOR)
+          PRODUCT PHOTO (I7:1458;2:122, TEXT) [Cinzel 700, 11px] -> "PRODUCT PHOTO"
+          Replace with product image (I7:1458;2:123, TEXT) [Playfair Display 400, 12px] -> "Replace with product image"
+        Body (I7:1458;2:124, FRAME)
+          cat (I7:1458;2:125, TEXT) [Cinzel 400, 10px] -> "TRADITIONAL FORMULA"
+          nameSi (I7:1458;2:126, TEXT) [Abhaya Libre 700, 24px] -> "ඇණවුම් මත"
+          nameEn (I7:1458;2:127, TEXT) [Cinzel 700, 13px] -> "MADE TO ORDER"
+          desc (I7:1458;2:128, TEXT) [Playfair Display 400, 14px] -> "Sample product — edit name, description and price."
+          PriceRow (I7:1458;2:129, FRAME)
+            price (I7:1458;2:130, TEXT) [Playfair Display 600, 16px] -> "Rs. 0,000"
+            Inquire (I7:1458;2:131, FRAME)
+              විමසන්න (I7:1458;2:132, TEXT) [Abhaya Libre SemiBold 600, 16px] -> "විමසන්න"
+  CTA Band (7:1481, FRAME)
+    Copy (7:1482, FRAME)
+      WhatsApp හරහා ඇණවුම් කරන්න (7:1483, TEXT) [Abhaya Libre ExtraBold 800, 40px] -> "WhatsApp හරහා ඇණවුම් කරන්න"
+      Order Wadruyudaya or enquire about any product. (7:1484, TEXT) [Playfair Display 400, 18px] -> "Order Wadruyudaya or enquire about any product."
+    Button / Maroon (7:1485, INSTANCE)
+      label (I7:1485;2:11, TEXT) [Abhaya Libre SemiBold 600, 18px] -> "WhatsApp ඇණවුම"
+  Footer (7:1487, INSTANCE)
+    Kandyan border band (I7:1487;2:164, FRAME)
+      Vector (I7:1487;2:165, VECTOR)
+      Vector (I7:1487;2:166, VECTOR)
+      Vector (I7:1487;2:167, VECTOR)
+      Vector (I7:1487;2:168, VECTOR)
+      Vector (I7:1487;2:169, VECTOR)
+      Vector (I7:1487;2:170, VECTOR)
+      Vector (I7:1487;2:171, VECTOR)
+      Vector (I7:1487;2:172, VECTOR)
+      Vector (I7:1487;2:173, VECTOR)
+      Vector (I7:1487;2:174, VECTOR)
+      Vector (I7:1487;2:175, VECTOR)
+      Vector (I7:1487;2:176, VECTOR)
+      Vector (I7:1487;2:177, VECTOR)
+      Vector (I7:1487;2:178, VECTOR)
+      Vector (I7:1487;2:179, VECTOR)
+      Vector (I7:1487;2:180, VECTOR)
+      Vector (I7:1487;2:181, VECTOR)
+      Vector (I7:1487;2:182, VECTOR)
+      Vector (I7:1487;2:183, VECTOR)
+      Vector (I7:1487;2:184, VECTOR)
+      Vector (I7:1487;2:185, VECTOR)
+      Vector (I7:1487;2:186, VECTOR)
+      Vector (I7:1487;2:187, VECTOR)
+      Vector (I7:1487;2:188, VECTOR)
+      Vector (I7:1487;2:189, VECTOR)
+      Vector (I7:1487;2:190, VECTOR)
+      Vector (I7:1487;2:191, VECTOR)
+      Vector (I7:1487;2:192, VECTOR)
+      Vector (I7:1487;2:193, VECTOR)
+      Vector (I7:1487;2:194, VECTOR)
+      Vector (I7:1487;2:195, VECTOR)
+      Vector (I7:1487;2:196, VECTOR)
+      Vector (I7:1487;2:197, VECTOR)
+      Vector (I7:1487;2:198, VECTOR)
+      Vector (I7:1487;2:199, VECTOR)
+      Vector (I7:1487;2:200, VECTOR)
+      Vector (I7:1487;2:201, VECTOR)
+      Vector (I7:1487;2:202, VECTOR)
+      Vector (I7:1487;2:203, VECTOR)
+      Vector (I7:1487;2:204, VECTOR)
+      Vector (I7:1487;2:205, VECTOR)
+      Vector (I7:1487;2:206, VECTOR)
+      Vector (I7:1487;2:207, VECTOR)
+      Vector (I7:1487;2:208, VECTOR)
+      Vector (I7:1487;2:209, VECTOR)
+      Vector (I7:1487;2:210, VECTOR)
+      Vector (I7:1487;2:211, VECTOR)
+      Vector (I7:1487;2:212, VECTOR)
+      Vector (I7:1487;2:213, VECTOR)
+      Vector (I7:1487;2:214, VECTOR)
+      Vector (I7:1487;2:215, VECTOR)
+      Vector (I7:1487;2:216, VECTOR)
+      Vector (I7:1487;2:217, VECTOR)
+      Vector (I7:1487;2:218, VECTOR)
+      Vector (I7:1487;2:219, VECTOR)
+      Vector (I7:1487;2:220, VECTOR)
+      Vector (I7:1487;2:221, VECTOR)
+      Vector (I7:1487;2:222, VECTOR)
+      Vector (I7:1487;2:223, VECTOR)
+      Vector (I7:1487;2:224, VECTOR)
+      Vector (I7:1487;2:225, VECTOR)
+      Vector (I7:1487;2:226, VECTOR)
+      Vector (I7:1487;2:227, VECTOR)
+      Vector (I7:1487;2:228, VECTOR)
+      Vector (I7:1487;2:229, VECTOR)
+      Vector (I7:1487;2:230, VECTOR)
+      Vector (I7:1487;2:231, VECTOR)
+      Vector (I7:1487;2:232, VECTOR)
+      Vector (I7:1487;2:233, VECTOR)
+      Vector (I7:1487;2:234, VECTOR)
+      Vector (I7:1487;2:235, VECTOR)
+      Vector (I7:1487;2:236, VECTOR)
+      Vector (I7:1487;2:237, VECTOR)
+    FooterBody (I7:1487;2:238, FRAME)
+      Brand (I7:1487;2:239, FRAME)
+        Logo (I7:1487;2:240, FRAME)
+          Lotus mark (I7:1487;2:241, FRAME)
+            Vector (I7:1487;2:242, VECTOR)
+            Vector (I7:1487;2:243, VECTOR)
+            Vector (I7:1487;2:244, VECTOR)
+            Vector (I7:1487;2:245, VECTOR)
+            Vector (I7:1487;2:246, VECTOR)
+            Vector (I7:1487;2:247, VECTOR)
+            Vector (I7:1487;2:248, VECTOR)
+            Vector (I7:1487;2:249, VECTOR)
+            Vector (I7:1487;2:250, VECTOR)
+          Wordmark (I7:1487;2:251, FRAME)
+            ඇතුගල්පුර ඔසු (I7:1487;2:252, TEXT) [Abhaya Libre ExtraBold 800, 30px] -> "ඇතුගල්පුර ඔසු"
+            ATHUGALPURA OSU (I7:1487;2:253, TEXT) [Cinzel 400, 10px] -> "ATHUGALPURA OSU"
+        A traditional Sri Lankan institution preserving Hela Wedakama, herbal heritage and Manthra Shasthraya across generations. (I7:1487;2:254, TEXT) [Playfair Display 400, 15px] -> "A traditional Sri Lankan institution preserving Hela Wedakama, herbal heritage and Manthra Shasthraya across generations."
+        Social (I7:1487;2:255, FRAME)
+          Social / FB (I7:1487;2:256, FRAME)
+            FB (I7:1487;2:257, TEXT) [Cinzel 700, 11px] -> "FB"
+          Social / IG (I7:1487;2:258, FRAME)
+            IG (I7:1487;2:259, TEXT) [Cinzel 700, 11px] -> "IG"
+          Social / YT (I7:1487;2:260, FRAME)
+            YT (I7:1487;2:261, TEXT) [Cinzel 700, 11px] -> "YT"
+          Social / WA (I7:1487;2:262, FRAME)
+            WA (I7:1487;2:263, TEXT) [Cinzel 700, 11px] -> "WA"
+      Col / QUICK LINKS (I7:1487;2:264, FRAME)
+        QUICK LINKS (I7:1487;2:265, TEXT) [Cinzel 700, 13px] -> "QUICK LINKS"
+        Rectangle (I7:1487;2:266, RECTANGLE)
+        Home (I7:1487;2:267, TEXT) [Playfair Display 400, 15px] -> "Home"
+        About Us (I7:1487;2:268, TEXT) [Playfair Display 400, 15px] -> "About Us"
+        Products (I7:1487;2:269, TEXT) [Playfair Display 400, 15px] -> "Products"
+        Photos (I7:1487;2:270, TEXT) [Playfair Display 400, 15px] -> "Photos"
+        Contact (I7:1487;2:271, TEXT) [Playfair Display 400, 15px] -> "Contact"
+      Col / SERVICES (I7:1487;2:272, FRAME)
+        SERVICES (I7:1487;2:273, TEXT) [Cinzel 700, 13px] -> "SERVICES"
+        Rectangle (I7:1487;2:274, RECTANGLE)
+        Hela Wedakama Consultation (I7:1487;2:275, TEXT) [Playfair Display 400, 15px] -> "Hela Wedakama Consultation"
+        Herbal Treatment (I7:1487;2:276, TEXT) [Playfair Display 400, 15px] -> "Herbal Treatment"
+        Manthra Shasthraya (I7:1487;2:277, TEXT) [Playfair Display 400, 15px] -> "Manthra Shasthraya"
+        Indigenous Wellness (I7:1487;2:278, TEXT) [Playfair Display 400, 15px] -> "Indigenous Wellness"
+        Personalised Consultation (I7:1487;2:279, TEXT) [Playfair Display 400, 15px] -> "Personalised Consultation"
+      Col / CONTACT (I7:1487;2:280, FRAME)
+        CONTACT (I7:1487;2:281, TEXT) [Cinzel 700, 13px] -> "CONTACT"
+        Rectangle (I7:1487;2:282, RECTANGLE)
+        Tel: +94 XX XXX XXXX (I7:1487;2:283, TEXT) [Playfair Display 400, 15px] -> "Tel: +94 XX XXX XXXX"
+        WhatsApp: +94 XX XXX XXXX (I7:1487;2:284, TEXT) [Playfair Display 400, 15px] -> "WhatsApp: +94 XX XXX XXXX"
+        info@athugalpuraosu.lk (I7:1487;2:285, TEXT) [Playfair Display 400, 15px] -> "info@athugalpuraosu.lk"
+        [Address placeholder], Sri Lanka (I7:1487;2:286, TEXT) [Playfair Display 400, 15px] -> "[Address placeholder], Sri Lanka"
+    Copyright (I7:1487;2:287, FRAME)
+      © 2026 Athugalpura Osu (ඇතුගල්පුර ඔසු). All rights reserved. (I7:1487;2:288, TEXT) [Playfair Display 400, 13px] -> "© 2026 Athugalpura Osu (ඇතුගල්පුර ඔසු). All rights reserved."
+      Traditional products are not a substitute for professional medical advice. (I7:1487;2:289, TEXT) [Playfair Display 400, 13px] -> "Traditional products are not a substitute for professional medical advice."
+
+==================== PAGE: Photos (8:1279) ====================
+Photos – Desktop 1440 (8:1279, FRAME)
+  Nav (sticky) (8:1280, INSTANCE)
+    Logo (I8:1280;2:19, FRAME)
+      Wordmark (I8:1280;2:30, FRAME)
+        brandSi (I8:1280;2:31, TEXT) [Abhaya Libre ExtraBold 800, 28px] -> "ඇතුගල්පුර ඔසු"
+        brandEn (I8:1280;2:32, TEXT) [Cinzel 400, 10px] -> "ATHUGALPURA OSU"
+    Frame 1 (I8:1280;16:1622, FRAME)
+      Links (I8:1280;2:33, FRAME)
+        NavItem / HOME (I8:1280;2:34, FRAME)
+          si (I8:1280;2:35, TEXT) [Yaldevi 500, 13px] -> "මුල් පිටුව"
+          en (I8:1280;2:36, TEXT) [Cinzel 400, 11px] -> "HOME"
+        NavItem / ABOUT (I8:1280;2:37, FRAME)
+          si (I8:1280;2:38, TEXT) [Yaldevi 500, 13px] -> "අප ගැන"
+          en (I8:1280;2:39, TEXT) [Cinzel 400, 11px] -> "ABOUT"
+        NavItem / SERVICES (I8:1280;2:40, FRAME)
+          si (I8:1280;2:41, TEXT) [Yaldevi 500, 13px] -> "සේවා"
+          en (I8:1280;2:42, TEXT) [Cinzel 400, 11px] -> "SERVICES"
+        NavItem / PRODUCTS (I8:1280;2:43, FRAME)
+          si (I8:1280;2:44, TEXT) [Yaldevi 500, 13px] -> "නිෂ්පාදන"
+          en (I8:1280;2:45, TEXT) [Cinzel 400, 11px] -> "PRODUCTS"
+        NavItem / PHOTOS (I8:1280;2:46, FRAME)
+          si (I8:1280;2:47, TEXT) [Yaldevi 500, 13px] -> "ඡායාරූප"
+          en (I8:1280;2:48, TEXT) [Cinzel 400, 11px] -> "PHOTOS"
+        NavItem / CONTACT (I8:1280;2:49, FRAME)
+          si (I8:1280;2:50, TEXT) [Yaldevi 500, 13px] -> "සම්බන්ධ වන්න"
+          en (I8:1280;2:51, TEXT) [Cinzel 400, 11px] -> "CONTACT"
+    Order Now CTA (I8:1280;2:52, INSTANCE)
+      en (I8:1280;2:52;2:15, TEXT) [Cinzel 700, 12px] -> "ORDER NOW"
+      Rectangle (I8:1280;2:52;2:16, RECTANGLE)
+      si (I8:1280;2:52;2:17, TEXT) [Abhaya Libre SemiBold 600, 17px] -> "ඇණවුම"
+  Page Hero (8:1318, FRAME)
+    Lotus mandala (decor) (8:1319, FRAME)
+      Vector (8:1320, VECTOR)
+      Vector (8:1321, VECTOR)
+      Vector (8:1322, VECTOR)
+      Vector (8:1323, VECTOR)
+      Vector (8:1324, VECTOR)
+      Vector (8:1325, VECTOR)
+      Vector (8:1326, VECTOR)
+      Vector (8:1327, VECTOR)
+      Vector (8:1328, VECTOR)
+    HOME / PHOTOS (8:1329, TEXT) [Cinzel 700, 12px] -> "HOME  /  PHOTOS"
+    ඡායාරූප ගැලරිය (8:1330, TEXT) [Abhaya Libre ExtraBold 800, 72px] -> "ඡායාරූප ගැලරිය"
+    PHOTO GALLERY (8:1331, TEXT) [Cinzel 400, 18px] -> "PHOTO GALLERY"
+    Ornament / Lotus Divider (8:1332, FRAME)
+      Rectangle (8:1333, RECTANGLE)
+      lotus (8:1334, FRAME)
+        Vector (8:1335, VECTOR)
+        Vector (8:1336, VECTOR)
+        Vector (8:1337, VECTOR)
+        Vector (8:1338, VECTOR)
+        Vector (8:1339, VECTOR)
+        Vector (8:1340, VECTOR)
+        Vector (8:1341, VECTOR)
+        Vector (8:1342, VECTOR)
+        Vector (8:1343, VECTOR)
+      Rectangle (8:1344, RECTANGLE)
+    Kandyan border band (8:1345, FRAME)
+      Vector (8:1346, VECTOR)
+      Vector (8:1347, VECTOR)
+      Vector (8:1348, VECTOR)
+      Vector (8:1349, VECTOR)
+      Vector (8:1350, VECTOR)
+      Vector (8:1351, VECTOR)
+      Vector (8:1352, VECTOR)
+      Vector (8:1353, VECTOR)
+      Vector (8:1354, VECTOR)
+      Vector (8:1355, VECTOR)
+      Vector (8:1356, VECTOR)
+      Vector (8:1357, VECTOR)
+      Vector (8:1358, VECTOR)
+      Vector (8:1359, VECTOR)
+      Vector (8:1360, VECTOR)
+      Vector (8:1361, VECTOR)
+      Vector (8:1362, VECTOR)
+      Vector (8:1363, VECTOR)
+      Vector (8:1364, VECTOR)
+      Vector (8:1365, VECTOR)
+      Vector (8:1366, VECTOR)
+      Vector (8:1367, VECTOR)
+      Vector (8:1368, VECTOR)
+      Vector (8:1369, VECTOR)
+      Vector (8:1370, VECTOR)
+      Vector (8:1371, VECTOR)
+      Vector (8:1372, VECTOR)
+      Vector (8:1373, VECTOR)
+      Vector (8:1374, VECTOR)
+      Vector (8:1375, VECTOR)
+      Vector (8:1376, VECTOR)
+      Vector (8:1377, VECTOR)
+      Vector (8:1378, VECTOR)
+      Vector (8:1379, VECTOR)
+      Vector (8:1380, VECTOR)
+      Vector (8:1381, VECTOR)
+      Vector (8:1382, VECTOR)
+      Vector (8:1383, VECTOR)
+      Vector (8:1384, VECTOR)
+      Vector (8:1385, VECTOR)
+      Vector (8:1386, VECTOR)
+      Vector (8:1387, VECTOR)
+      Vector (8:1388, VECTOR)
+      Vector (8:1389, VECTOR)
+      Vector (8:1390, VECTOR)
+      Vector (8:1391, VECTOR)
+      Vector (8:1392, VECTOR)
+      Vector (8:1393, VECTOR)
+      Vector (8:1394, VECTOR)
+      Vector (8:1395, VECTOR)
+      Vector (8:1396, VECTOR)
+      Vector (8:1397, VECTOR)
+      Vector (8:1398, VECTOR)
+      Vector (8:1399, VECTOR)
+      Vector (8:1400, VECTOR)
+      Vector (8:1401, VECTOR)
+      Vector (8:1402, VECTOR)
+      Vector (8:1403, VECTOR)
+      Vector (8:1404, VECTOR)
+      Vector (8:1405, VECTOR)
+      Vector (8:1406, VECTOR)
+      Vector (8:1407, VECTOR)
+      Vector (8:1408, VECTOR)
+      Vector (8:1409, VECTOR)
+      Vector (8:1410, VECTOR)
+      Vector (8:1411, VECTOR)
+      Vector (8:1412, VECTOR)
+      Vector (8:1413, VECTOR)
+      Vector (8:1414, VECTOR)
+      Vector (8:1415, VECTOR)
+      Vector (8:1416, VECTOR)
+      Vector (8:1417, VECTOR)
+      Vector (8:1418, VECTOR)
+  Filters (8:1419, FRAME)
+    Chip / All (8:1420, FRAME)
+      ALL (8:1421, TEXT) [Cinzel 700, 11px] -> "ALL"
+    Chip / Medicine Preparation (8:1422, FRAME)
+      MEDICINE PREPARATION (8:1423, TEXT) [Cinzel 700, 11px] -> "MEDICINE PREPARATION"
+    Chip / Herbal Ingredients (8:1424, FRAME)
+      HERBAL INGREDIENTS (8:1425, TEXT) [Cinzel 700, 11px] -> "HERBAL INGREDIENTS"
+    Chip / Healing Environment (8:1426, FRAME)
+      HEALING ENVIRONMENT (8:1427, TEXT) [Cinzel 700, 11px] -> "HEALING ENVIRONMENT"
+    Chip / Kandyan Artwork (8:1428, FRAME)
+      KANDYAN ARTWORK (8:1429, TEXT) [Cinzel 700, 11px] -> "KANDYAN ARTWORK"
+    Chip / Wadruyudaya (8:1430, FRAME)
+      WADRUYUDAYA (8:1431, TEXT) [Cinzel 700, 11px] -> "WADRUYUDAYA"
+    Chip / Institution (8:1432, FRAME)
+      INSTITUTION (8:1433, TEXT) [Cinzel 700, 11px] -> "INSTITUTION"
+  Masonry Grid (8:1434, FRAME)
+    Column 1 (8:1435, FRAME)
+      IMG / Wadruyudaya (8:1436, FRAME)
+        lotus watermark (8:1437, FRAME)
+          Vector (8:1438, VECTOR)
+          Vector (8:1439, VECTOR)
+          Vector (8:1440, VECTOR)
+          Vector (8:1441, VECTOR)
+          Vector (8:1442, VECTOR)
+          Vector (8:1443, VECTOR)
+          Vector (8:1444, VECTOR)
+          Vector (8:1445, VECTOR)
+          Vector (8:1446, VECTOR)
+        WADRUYUDAYA (8:1447, TEXT) [Cinzel 700, 11px] -> "WADRUYUDAYA"
+      IMG / Medicine preparation (8:1448, FRAME)
+        lotus watermark (8:1449, FRAME)
+          Vector (8:1450, VECTOR)
+          Vector (8:1451, VECTOR)
+          Vector (8:1452, VECTOR)
+          Vector (8:1453, VECTOR)
+          Vector (8:1454, VECTOR)
+          Vector (8:1455, VECTOR)
+          Vector (8:1456, VECTOR)
+          Vector (8:1457, VECTOR)
+          Vector (8:1458, VECTOR)
+        MEDICINE PREPARATION (8:1459, TEXT) [Cinzel 700, 11px] -> "MEDICINE PREPARATION"
+      IMG / Institution (8:1460, FRAME)
+        lotus watermark (8:1461, FRAME)
+          Vector (8:1462, VECTOR)
+          Vector (8:1463, VECTOR)
+          Vector (8:1464, VECTOR)
+          Vector (8:1465, VECTOR)
+          Vector (8:1466, VECTOR)
+          Vector (8:1467, VECTOR)
+          Vector (8:1468, VECTOR)
+          Vector (8:1469, VECTOR)
+          Vector (8:1470, VECTOR)
+        INSTITUTION (8:1471, TEXT) [Cinzel 700, 11px] -> "INSTITUTION"
+    Column 2 (8:1472, FRAME)
+      IMG / Herbal ingredients (8:1473, FRAME)
+        lotus watermark (8:1474, FRAME)
+          Vector (8:1475, VECTOR)
+          Vector (8:1476, VECTOR)
+          Vector (8:1477, VECTOR)
+          Vector (8:1478, VECTOR)
+          Vector (8:1479, VECTOR)
+          Vector (8:1480, VECTOR)
+          Vector (8:1481, VECTOR)
+          Vector (8:1482, VECTOR)
+          Vector (8:1483, VECTOR)
+        HERBAL INGREDIENTS (8:1484, TEXT) [Cinzel 700, 11px] -> "HERBAL INGREDIENTS"
+      IMG / Kandyan artwork (8:1485, FRAME)
+        lotus watermark (8:1486, FRAME)
+          Vector (8:1487, VECTOR)
+          Vector (8:1488, VECTOR)
+          Vector (8:1489, VECTOR)
+          Vector (8:1490, VECTOR)
+          Vector (8:1491, VECTOR)
+          Vector (8:1492, VECTOR)
+          Vector (8:1493, VECTOR)
+          Vector (8:1494, VECTOR)
+          Vector (8:1495, VECTOR)
+        KANDYAN ARTWORK (8:1496, TEXT) [Cinzel 700, 11px] -> "KANDYAN ARTWORK"
+        Hover overlay (8:1583, RECTANGLE)
+        Hover caption (8:1584, FRAME)
+          Text (8:1585, FRAME)
+            ඡායාරූපය බලන්න (8:1586, TEXT) [Abhaya Libre 700, 22px] -> "ඡායාරූපය බලන්න"
+            KANDYAN ARTWORK (8:1587, TEXT) [Cinzel 700, 10px] -> "KANDYAN ARTWORK"
+          Zoom (8:1588, FRAME)
+            + (8:1589, TEXT) [Cinzel 700, 20px] -> "+"
+        Annotation (8:1590, FRAME)
+          HOVER STATE (8:1591, TEXT) [Cinzel 700, 9px] -> "HOVER STATE"
+      IMG / Healing environment (8:1497, FRAME)
+        lotus watermark (8:1498, FRAME)
+          Vector (8:1499, VECTOR)
+          Vector (8:1500, VECTOR)
+          Vector (8:1501, VECTOR)
+          Vector (8:1502, VECTOR)
+          Vector (8:1503, VECTOR)
+          Vector (8:1504, VECTOR)
+          Vector (8:1505, VECTOR)
+          Vector (8:1506, VECTOR)
+          Vector (8:1507, VECTOR)
+        HEALING ENVIRONMENT (8:1508, TEXT) [Cinzel 700, 11px] -> "HEALING ENVIRONMENT"
+    Column 3 (8:1509, FRAME)
+      IMG / Kandyan wall painting (8:1510, FRAME)
+        lotus watermark (8:1511, FRAME)
+          Vector (8:1512, VECTOR)
+          Vector (8:1513, VECTOR)
+          Vector (8:1514, VECTOR)
+          Vector (8:1515, VECTOR)
+          Vector (8:1516, VECTOR)
+          Vector (8:1517, VECTOR)
+          Vector (8:1518, VECTOR)
+          Vector (8:1519, VECTOR)
+          Vector (8:1520, VECTOR)
+        KANDYAN WALL PAINTING (8:1521, TEXT) [Cinzel 700, 11px] -> "KANDYAN WALL PAINTING"
+      IMG / Wadruyudaya detail (8:1522, FRAME)
+        lotus watermark (8:1523, FRAME)
+          Vector (8:1524, VECTOR)
+          Vector (8:1525, VECTOR)
+          Vector (8:1526, VECTOR)
+          Vector (8:1527, VECTOR)
+          Vector (8:1528, VECTOR)
+          Vector (8:1529, VECTOR)
+          Vector (8:1530, VECTOR)
+          Vector (8:1531, VECTOR)
+          Vector (8:1532, VECTOR)
+        WADRUYUDAYA DETAIL (8:1533, TEXT) [Cinzel 700, 11px] -> "WADRUYUDAYA DETAIL"
+      IMG / Herbal preparation (8:1534, FRAME)
+        lotus watermark (8:1535, FRAME)
+          Vector (8:1536, VECTOR)
+          Vector (8:1537, VECTOR)
+          Vector (8:1538, VECTOR)
+          Vector (8:1539, VECTOR)
+          Vector (8:1540, VECTOR)
+          Vector (8:1541, VECTOR)
+          Vector (8:1542, VECTOR)
+          Vector (8:1543, VECTOR)
+          Vector (8:1544, VECTOR)
+        HERBAL PREPARATION (8:1545, TEXT) [Cinzel 700, 11px] -> "HERBAL PREPARATION"
+    Column 4 (8:1546, FRAME)
+      IMG / Ola leaf manuscript (8:1547, FRAME)
+        lotus watermark (8:1548, FRAME)
+          Vector (8:1549, VECTOR)
+          Vector (8:1550, VECTOR)
+          Vector (8:1551, VECTOR)
+          Vector (8:1552, VECTOR)
+          Vector (8:1553, VECTOR)
+          Vector (8:1554, VECTOR)
+          Vector (8:1555, VECTOR)
+          Vector (8:1556, VECTOR)
+          Vector (8:1557, VECTOR)
+        OLA LEAF MANUSCRIPT (8:1558, TEXT) [Cinzel 700, 11px] -> "OLA LEAF MANUSCRIPT"
+      IMG / Temple artwork (8:1559, FRAME)
+        lotus watermark (8:1560, FRAME)
+          Vector (8:1561, VECTOR)
+          Vector (8:1562, VECTOR)
+          Vector (8:1563, VECTOR)
+          Vector (8:1564, VECTOR)
+          Vector (8:1565, VECTOR)
+          Vector (8:1566, VECTOR)
+          Vector (8:1567, VECTOR)
+          Vector (8:1568, VECTOR)
+          Vector (8:1569, VECTOR)
+        TEMPLE ARTWORK (8:1570, TEXT) [Cinzel 700, 11px] -> "TEMPLE ARTWORK"
+      IMG / Activities (8:1571, FRAME)
+        lotus watermark (8:1572, FRAME)
+          Vector (8:1573, VECTOR)
+          Vector (8:1574, VECTOR)
+          Vector (8:1575, VECTOR)
+          Vector (8:1576, VECTOR)
+          Vector (8:1577, VECTOR)
+          Vector (8:1578, VECTOR)
+          Vector (8:1579, VECTOR)
+          Vector (8:1580, VECTOR)
+          Vector (8:1581, VECTOR)
+        ACTIVITIES (8:1582, TEXT) [Cinzel 700, 11px] -> "ACTIVITIES"
+  Footer (8:1718, INSTANCE)
+    Kandyan border band (I8:1718;2:164, FRAME)
+      Vector (I8:1718;2:165, VECTOR)
+      Vector (I8:1718;2:166, VECTOR)
+      Vector (I8:1718;2:167, VECTOR)
+      Vector (I8:1718;2:168, VECTOR)
+      Vector (I8:1718;2:169, VECTOR)
+      Vector (I8:1718;2:170, VECTOR)
+      Vector (I8:1718;2:171, VECTOR)
+      Vector (I8:1718;2:172, VECTOR)
+      Vector (I8:1718;2:173, VECTOR)
+      Vector (I8:1718;2:174, VECTOR)
+      Vector (I8:1718;2:175, VECTOR)
+      Vector (I8:1718;2:176, VECTOR)
+      Vector (I8:1718;2:177, VECTOR)
+      Vector (I8:1718;2:178, VECTOR)
+      Vector (I8:1718;2:179, VECTOR)
+      Vector (I8:1718;2:180, VECTOR)
+      Vector (I8:1718;2:181, VECTOR)
+      Vector (I8:1718;2:182, VECTOR)
+      Vector (I8:1718;2:183, VECTOR)
+      Vector (I8:1718;2:184, VECTOR)
+      Vector (I8:1718;2:185, VECTOR)
+      Vector (I8:1718;2:186, VECTOR)
+      Vector (I8:1718;2:187, VECTOR)
+      Vector (I8:1718;2:188, VECTOR)
+      Vector (I8:1718;2:189, VECTOR)
+      Vector (I8:1718;2:190, VECTOR)
+      Vector (I8:1718;2:191, VECTOR)
+      Vector (I8:1718;2:192, VECTOR)
+      Vector (I8:1718;2:193, VECTOR)
+      Vector (I8:1718;2:194, VECTOR)
+      Vector (I8:1718;2:195, VECTOR)
+      Vector (I8:1718;2:196, VECTOR)
+      Vector (I8:1718;2:197, VECTOR)
+      Vector (I8:1718;2:198, VECTOR)
+      Vector (I8:1718;2:199, VECTOR)
+      Vector (I8:1718;2:200, VECTOR)
+      Vector (I8:1718;2:201, VECTOR)
+      Vector (I8:1718;2:202, VECTOR)
+      Vector (I8:1718;2:203, VECTOR)
+      Vector (I8:1718;2:204, VECTOR)
+      Vector (I8:1718;2:205, VECTOR)
+      Vector (I8:1718;2:206, VECTOR)
+      Vector (I8:1718;2:207, VECTOR)
+      Vector (I8:1718;2:208, VECTOR)
+      Vector (I8:1718;2:209, VECTOR)
+      Vector (I8:1718;2:210, VECTOR)
+      Vector (I8:1718;2:211, VECTOR)
+      Vector (I8:1718;2:212, VECTOR)
+      Vector (I8:1718;2:213, VECTOR)
+      Vector (I8:1718;2:214, VECTOR)
+      Vector (I8:1718;2:215, VECTOR)
+      Vector (I8:1718;2:216, VECTOR)
+      Vector (I8:1718;2:217, VECTOR)
+      Vector (I8:1718;2:218, VECTOR)
+      Vector (I8:1718;2:219, VECTOR)
+      Vector (I8:1718;2:220, VECTOR)
+      Vector (I8:1718;2:221, VECTOR)
+      Vector (I8:1718;2:222, VECTOR)
+      Vector (I8:1718;2:223, VECTOR)
+      Vector (I8:1718;2:224, VECTOR)
+      Vector (I8:1718;2:225, VECTOR)
+      Vector (I8:1718;2:226, VECTOR)
+      Vector (I8:1718;2:227, VECTOR)
+      Vector (I8:1718;2:228, VECTOR)
+      Vector (I8:1718;2:229, VECTOR)
+      Vector (I8:1718;2:230, VECTOR)
+      Vector (I8:1718;2:231, VECTOR)
+      Vector (I8:1718;2:232, VECTOR)
+      Vector (I8:1718;2:233, VECTOR)
+      Vector (I8:1718;2:234, VECTOR)
+      Vector (I8:1718;2:235, VECTOR)
+      Vector (I8:1718;2:236, VECTOR)
+      Vector (I8:1718;2:237, VECTOR)
+    FooterBody (I8:1718;2:238, FRAME)
+      Brand (I8:1718;2:239, FRAME)
+        Logo (I8:1718;2:240, FRAME)
+          Lotus mark (I8:1718;2:241, FRAME)
+            Vector (I8:1718;2:242, VECTOR)
+            Vector (I8:1718;2:243, VECTOR)
+            Vector (I8:1718;2:244, VECTOR)
+            Vector (I8:1718;2:245, VECTOR)
+            Vector (I8:1718;2:246, VECTOR)
+            Vector (I8:1718;2:247, VECTOR)
+            Vector (I8:1718;2:248, VECTOR)
+            Vector (I8:1718;2:249, VECTOR)
+            Vector (I8:1718;2:250, VECTOR)
+          Wordmark (I8:1718;2:251, FRAME)
+            ඇතුගල්පුර ඔසු (I8:1718;2:252, TEXT) [Abhaya Libre ExtraBold 800, 30px] -> "ඇතුගල්පුර ඔසු"
+            ATHUGALPURA OSU (I8:1718;2:253, TEXT) [Cinzel 400, 10px] -> "ATHUGALPURA OSU"
+        A traditional Sri Lankan institution preserving Hela Wedakama, herbal heritage and Manthra Shasthraya across generations. (I8:1718;2:254, TEXT) [Playfair Display 400, 15px] -> "A traditional Sri Lankan institution preserving Hela Wedakama, herbal heritage and Manthra Shasthraya across generations."
+        Social (I8:1718;2:255, FRAME)
+          Social / FB (I8:1718;2:256, FRAME)
+            FB (I8:1718;2:257, TEXT) [Cinzel 700, 11px] -> "FB"
+          Social / IG (I8:1718;2:258, FRAME)
+            IG (I8:1718;2:259, TEXT) [Cinzel 700, 11px] -> "IG"
+          Social / YT (I8:1718;2:260, FRAME)
+            YT (I8:1718;2:261, TEXT) [Cinzel 700, 11px] -> "YT"
+          Social / WA (I8:1718;2:262, FRAME)
+            WA (I8:1718;2:263, TEXT) [Cinzel 700, 11px] -> "WA"
+      Col / QUICK LINKS (I8:1718;2:264, FRAME)
+        QUICK LINKS (I8:1718;2:265, TEXT) [Cinzel 700, 13px] -> "QUICK LINKS"
+        Rectangle (I8:1718;2:266, RECTANGLE)
+        Home (I8:1718;2:267, TEXT) [Playfair Display 400, 15px] -> "Home"
+        About Us (I8:1718;2:268, TEXT) [Playfair Display 400, 15px] -> "About Us"
+        Products (I8:1718;2:269, TEXT) [Playfair Display 400, 15px] -> "Products"
+        Photos (I8:1718;2:270, TEXT) [Playfair Display 400, 15px] -> "Photos"
+        Contact (I8:1718;2:271, TEXT) [Playfair Display 400, 15px] -> "Contact"
+      Col / SERVICES (I8:1718;2:272, FRAME)
+        SERVICES (I8:1718;2:273, TEXT) [Cinzel 700, 13px] -> "SERVICES"
+        Rectangle (I8:1718;2:274, RECTANGLE)
+        Hela Wedakama Consultation (I8:1718;2:275, TEXT) [Playfair Display 400, 15px] -> "Hela Wedakama Consultation"
+        Herbal Treatment (I8:1718;2:276, TEXT) [Playfair Display 400, 15px] -> "Herbal Treatment"
+        Manthra Shasthraya (I8:1718;2:277, TEXT) [Playfair Display 400, 15px] -> "Manthra Shasthraya"
+        Indigenous Wellness (I8:1718;2:278, TEXT) [Playfair Display 400, 15px] -> "Indigenous Wellness"
+        Personalised Consultation (I8:1718;2:279, TEXT) [Playfair Display 400, 15px] -> "Personalised Consultation"
+      Col / CONTACT (I8:1718;2:280, FRAME)
+        CONTACT (I8:1718;2:281, TEXT) [Cinzel 700, 13px] -> "CONTACT"
+        Rectangle (I8:1718;2:282, RECTANGLE)
+        Tel: +94 XX XXX XXXX (I8:1718;2:283, TEXT) [Playfair Display 400, 15px] -> "Tel: +94 XX XXX XXXX"
+        WhatsApp: +94 XX XXX XXXX (I8:1718;2:284, TEXT) [Playfair Display 400, 15px] -> "WhatsApp: +94 XX XXX XXXX"
+        info@athugalpuraosu.lk (I8:1718;2:285, TEXT) [Playfair Display 400, 15px] -> "info@athugalpuraosu.lk"
+        [Address placeholder], Sri Lanka (I8:1718;2:286, TEXT) [Playfair Display 400, 15px] -> "[Address placeholder], Sri Lanka"
+    Copyright (I8:1718;2:287, FRAME)
+      © 2026 Athugalpura Osu (ඇතුගල්පුර ඔසු). All rights reserved. (I8:1718;2:288, TEXT) [Playfair Display 400, 13px] -> "© 2026 Athugalpura Osu (ඇතුගල්පුර ඔසු). All rights reserved."
+      Traditional products are not a substitute for professional medical advice. (I8:1718;2:289, TEXT) [Playfair Display 400, 13px] -> "Traditional products are not a substitute for professional medical advice."
+
+==================== PAGE: Contact (8:1845) ====================
+Contact – Desktop 1440 (8:1845, FRAME)
+  Nav (sticky) (8:1846, INSTANCE)
+    Logo (I8:1846;2:19, FRAME)
+      Wordmark (I8:1846;2:30, FRAME)
+        brandSi (I8:1846;2:31, TEXT) [Abhaya Libre ExtraBold 800, 28px] -> "ඇතුගල්පුර ඔසු"
+        brandEn (I8:1846;2:32, TEXT) [Cinzel 400, 10px] -> "ATHUGALPURA OSU"
+    Frame 1 (I8:1846;16:1622, FRAME)
+      Links (I8:1846;2:33, FRAME)
+        NavItem / HOME (I8:1846;2:34, FRAME)
+          si (I8:1846;2:35, TEXT) [Yaldevi 500, 13px] -> "මුල් පිටුව"
+          en (I8:1846;2:36, TEXT) [Cinzel 400, 11px] -> "HOME"
+        NavItem / ABOUT (I8:1846;2:37, FRAME)
+          si (I8:1846;2:38, TEXT) [Yaldevi 500, 13px] -> "අප ගැන"
+          en (I8:1846;2:39, TEXT) [Cinzel 400, 11px] -> "ABOUT"
+        NavItem / SERVICES (I8:1846;2:40, FRAME)
+          si (I8:1846;2:41, TEXT) [Yaldevi 500, 13px] -> "සේවා"
+          en (I8:1846;2:42, TEXT) [Cinzel 400, 11px] -> "SERVICES"
+        NavItem / PRODUCTS (I8:1846;2:43, FRAME)
+          si (I8:1846;2:44, TEXT) [Yaldevi 500, 13px] -> "නිෂ්පාදන"
+          en (I8:1846;2:45, TEXT) [Cinzel 400, 11px] -> "PRODUCTS"
+        NavItem / PHOTOS (I8:1846;2:46, FRAME)
+          si (I8:1846;2:47, TEXT) [Yaldevi 500, 13px] -> "ඡායාරූප"
+          en (I8:1846;2:48, TEXT) [Cinzel 400, 11px] -> "PHOTOS"
+        NavItem / CONTACT (I8:1846;2:49, FRAME)
+          si (I8:1846;2:50, TEXT) [Yaldevi 500, 13px] -> "සම්බන්ධ වන්න"
+          en (I8:1846;2:51, TEXT) [Cinzel 400, 11px] -> "CONTACT"
+    Order Now CTA (I8:1846;2:52, INSTANCE)
+      en (I8:1846;2:52;2:15, TEXT) [Cinzel 700, 12px] -> "ORDER NOW"
+      Rectangle (I8:1846;2:52;2:16, RECTANGLE)
+      si (I8:1846;2:52;2:17, TEXT) [Abhaya Libre SemiBold 600, 17px] -> "ඇණවුම"
+  Page Hero (8:1884, FRAME)
+    Lotus mandala (decor) (8:1885, FRAME)
+      Vector (8:1886, VECTOR)
+      Vector (8:1887, VECTOR)
+      Vector (8:1888, VECTOR)
+      Vector (8:1889, VECTOR)
+      Vector (8:1890, VECTOR)
+      Vector (8:1891, VECTOR)
+      Vector (8:1892, VECTOR)
+      Vector (8:1893, VECTOR)
+      Vector (8:1894, VECTOR)
+    HOME / CONTACT (8:1895, TEXT) [Cinzel 700, 12px] -> "HOME  /  CONTACT"
+    සම්බන්ධ වන්න (8:1896, TEXT) [Abhaya Libre ExtraBold 800, 72px] -> "සම්බන්ධ වන්න"
+    CONTACT US (8:1897, TEXT) [Cinzel 400, 18px] -> "CONTACT US"
+    Ornament / Lotus Divider (8:1898, FRAME)
+      Rectangle (8:1899, RECTANGLE)
+      lotus (8:1900, FRAME)
+        Vector (8:1901, VECTOR)
+        Vector (8:1902, VECTOR)
+        Vector (8:1903, VECTOR)
+        Vector (8:1904, VECTOR)
+        Vector (8:1905, VECTOR)
+        Vector (8:1906, VECTOR)
+        Vector (8:1907, VECTOR)
+        Vector (8:1908, VECTOR)
+        Vector (8:1909, VECTOR)
+      Rectangle (8:1910, RECTANGLE)
+    Kandyan border band (8:1911, FRAME)
+      Vector (8:1912, VECTOR)
+      Vector (8:1913, VECTOR)
+      Vector (8:1914, VECTOR)
+      Vector (8:1915, VECTOR)
+      Vector (8:1916, VECTOR)
+      Vector (8:1917, VECTOR)
+      Vector (8:1918, VECTOR)
+      Vector (8:1919, VECTOR)
+      Vector (8:1920, VECTOR)
+      Vector (8:1921, VECTOR)
+      Vector (8:1922, VECTOR)
+      Vector (8:1923, VECTOR)
+      Vector (8:1924, VECTOR)
+      Vector (8:1925, VECTOR)
+      Vector (8:1926, VECTOR)
+      Vector (8:1927, VECTOR)
+      Vector (8:1928, VECTOR)
+      Vector (8:1929, VECTOR)
+      Vector (8:1930, VECTOR)
+      Vector (8:1931, VECTOR)
+      Vector (8:1932, VECTOR)
+      Vector (8:1933, VECTOR)
+      Vector (8:1934, VECTOR)
+      Vector (8:1935, VECTOR)
+      Vector (8:1936, VECTOR)
+      Vector (8:1937, VECTOR)
+      Vector (8:1938, VECTOR)
+      Vector (8:1939, VECTOR)
+      Vector (8:1940, VECTOR)
+      Vector (8:1941, VECTOR)
+      Vector (8:1942, VECTOR)
+      Vector (8:1943, VECTOR)
+      Vector (8:1944, VECTOR)
+      Vector (8:1945, VECTOR)
+      Vector (8:1946, VECTOR)
+      Vector (8:1947, VECTOR)
+      Vector (8:1948, VECTOR)
+      Vector (8:1949, VECTOR)
+      Vector (8:1950, VECTOR)
+      Vector (8:1951, VECTOR)
+      Vector (8:1952, VECTOR)
+      Vector (8:1953, VECTOR)
+      Vector (8:1954, VECTOR)
+      Vector (8:1955, VECTOR)
+      Vector (8:1956, VECTOR)
+      Vector (8:1957, VECTOR)
+      Vector (8:1958, VECTOR)
+      Vector (8:1959, VECTOR)
+      Vector (8:1960, VECTOR)
+      Vector (8:1961, VECTOR)
+      Vector (8:1962, VECTOR)
+      Vector (8:1963, VECTOR)
+      Vector (8:1964, VECTOR)
+      Vector (8:1965, VECTOR)
+      Vector (8:1966, VECTOR)
+      Vector (8:1967, VECTOR)
+      Vector (8:1968, VECTOR)
+      Vector (8:1969, VECTOR)
+      Vector (8:1970, VECTOR)
+      Vector (8:1971, VECTOR)
+      Vector (8:1972, VECTOR)
+      Vector (8:1973, VECTOR)
+      Vector (8:1974, VECTOR)
+      Vector (8:1975, VECTOR)
+      Vector (8:1976, VECTOR)
+      Vector (8:1977, VECTOR)
+      Vector (8:1978, VECTOR)
+      Vector (8:1979, VECTOR)
+      Vector (8:1980, VECTOR)
+      Vector (8:1981, VECTOR)
+      Vector (8:1982, VECTOR)
+      Vector (8:1983, VECTOR)
+      Vector (8:1984, VECTOR)
+  Contact Main (8:1985, FRAME)
+    Contact Form (8:1986, FRAME)
+      Eyebrow (8:1987, FRAME)
+        SEND AN ENQUIRY (8:1988, TEXT) [Cinzel 700, 13px] -> "SEND AN ENQUIRY"
+        • (8:1989, TEXT) [Playfair Display 400, 14px] -> "•"
+        පණිවිඩයක් එවන්න (8:1990, TEXT) [Yaldevi 500, 15px] -> "පණිවිඩයක් එවන්න"
+      අප හා සම්බන්ධ වන්න (8:1991, TEXT) [Abhaya Libre ExtraBold 800, 44px] -> "අප හා සම්බන්ධ වන්න"
+      Ornament / Lotus Divider (8:1992, FRAME)
+        Rectangle (8:1993, RECTANGLE)
+        lotus (8:1994, FRAME)
+          Vector (8:1995, VECTOR)
+          Vector (8:1996, VECTOR)
+          Vector (8:1997, VECTOR)
+          Vector (8:1998, VECTOR)
+          Vector (8:1999, VECTOR)
+          Vector (8:2000, VECTOR)
+          Vector (8:2001, VECTOR)
+          Vector (8:2002, VECTOR)
+          Vector (8:2003, VECTOR)
+      Row (8:2004, FRAME)
+        Field / Name (8:2005, FRAME)
+          Label (8:2006, FRAME)
+            නම (8:2007, TEXT) [Yaldevi 500, 14px] -> "නම"
+            NAME (8:2008, TEXT) [Cinzel 700, 10px] -> "NAME"
+          Input (8:2009, FRAME)
+            Your full name (8:2010, TEXT) [Playfair Display 400, 15px] -> "Your full name"
+        Field / Phone number (8:2011, FRAME)
+          Label (8:2012, FRAME)
+            දුරකථන අංකය (8:2013, TEXT) [Yaldevi 500, 14px] -> "දුරකථන අංකය"
+            PHONE NUMBER (8:2014, TEXT) [Cinzel 700, 10px] -> "PHONE NUMBER"
+          Input (8:2015, FRAME)
+            +94 XX XXX XXXX (8:2016, TEXT) [Playfair Display 400, 15px] -> "+94 XX XXX XXXX"
+      Field / Email (8:2017, FRAME)
+        Label (8:2018, FRAME)
+          විද්‍යුත් තැපෑල (8:2019, TEXT) [Yaldevi 500, 14px] -> "විද්‍යුත් තැපෑල"
+          EMAIL (8:2020, TEXT) [Cinzel 700, 10px] -> "EMAIL"
+        Input (8:2021, FRAME)
+          you@example.com (8:2022, TEXT) [Playfair Display 400, 15px] -> "you@example.com"
+      Field / Message (8:2023, FRAME)
+        Label (8:2024, FRAME)
+          පණිවිඩය (8:2025, TEXT) [Yaldevi 500, 14px] -> "පණිවිඩය"
+          MESSAGE (8:2026, TEXT) [Cinzel 700, 10px] -> "MESSAGE"
+        Input (8:2027, FRAME)
+          Write your message or question… (8:2028, TEXT) [Playfair Display 400, 15px] -> "Write your message or question…"
+      Buttons (8:2029, FRAME)
+        Submit (8:2030, INSTANCE)
+          label (I8:2030;2:5, TEXT) [Abhaya Libre SemiBold 600, 18px] -> "පණිවිඩය යවන්න"
+        WhatsApp Contact (8:2032, INSTANCE)
+          label (I8:2032;2:13, TEXT) [Yaldevi 600, 16px] -> "WhatsApp ඇණවුම"
+    Contact Info (8:2034, FRAME)
+      Info / Telephone (8:2035, FRAME)
+        Icon (8:2036, FRAME)
+          lotus (8:2037, FRAME)
+            Vector (8:2038, VECTOR)
+            Vector (8:2039, VECTOR)
+            Vector (8:2040, VECTOR)
+            Vector (8:2041, VECTOR)
+            Vector (8:2042, VECTOR)
+            Vector (8:2043, VECTOR)
+            Vector (8:2044, VECTOR)
+            Vector (8:2045, VECTOR)
+            Vector (8:2046, VECTOR)
+        Text (8:2047, FRAME)
+          Title (8:2048, FRAME)
+            දුරකථන (8:2049, TEXT) [Abhaya Libre 700, 22px] -> "දුරකථන"
+            TELEPHONE (8:2050, TEXT) [Cinzel 700, 10px] -> "TELEPHONE"
+          +94 XX XXX XXXX (8:2051, TEXT) [Playfair Display 400, 15px] -> "+94 XX XXX XXXX"
+          +94 XX XXX XXXX (8:2052, TEXT) [Playfair Display 400, 15px] -> "+94 XX XXX XXXX"
+      Info / WhatsApp (8:2053, FRAME)
+        Icon (8:2054, FRAME)
+          lotus (8:2055, FRAME)
+            Vector (8:2056, VECTOR)
+            Vector (8:2057, VECTOR)
+            Vector (8:2058, VECTOR)
+            Vector (8:2059, VECTOR)
+            Vector (8:2060, VECTOR)
+            Vector (8:2061, VECTOR)
+            Vector (8:2062, VECTOR)
+            Vector (8:2063, VECTOR)
+            Vector (8:2064, VECTOR)
+        Text (8:2065, FRAME)
+          Title (8:2066, FRAME)
+            WhatsApp (8:2067, TEXT) [Abhaya Libre 700, 22px] -> "WhatsApp"
+            WHATSAPP (8:2068, TEXT) [Cinzel 700, 10px] -> "WHATSAPP"
+          +94 XX XXX XXXX (tap to chat) (8:2069, TEXT) [Playfair Display 400, 15px] -> "+94 XX XXX XXXX (tap to chat)"
+      Info / Email (8:2070, FRAME)
+        Icon (8:2071, FRAME)
+          lotus (8:2072, FRAME)
+            Vector (8:2073, VECTOR)
+            Vector (8:2074, VECTOR)
+            Vector (8:2075, VECTOR)
+            Vector (8:2076, VECTOR)
+            Vector (8:2077, VECTOR)
+            Vector (8:2078, VECTOR)
+            Vector (8:2079, VECTOR)
+            Vector (8:2080, VECTOR)
+            Vector (8:2081, VECTOR)
+        Text (8:2082, FRAME)
+          Title (8:2083, FRAME)
+            විද්‍යුත් තැපෑල (8:2084, TEXT) [Abhaya Libre 700, 22px] -> "විද්‍යුත් තැපෑල"
+            EMAIL (8:2085, TEXT) [Cinzel 700, 10px] -> "EMAIL"
+          info@athugalpuraosu.lk (8:2086, TEXT) [Playfair Display 400, 15px] -> "info@athugalpuraosu.lk"
+      Info / Address (8:2087, FRAME)
+        Icon (8:2088, FRAME)
+          lotus (8:2089, FRAME)
+            Vector (8:2090, VECTOR)
+            Vector (8:2091, VECTOR)
+            Vector (8:2092, VECTOR)
+            Vector (8:2093, VECTOR)
+            Vector (8:2094, VECTOR)
+            Vector (8:2095, VECTOR)
+            Vector (8:2096, VECTOR)
+            Vector (8:2097, VECTOR)
+            Vector (8:2098, VECTOR)
+        Text (8:2099, FRAME)
+          Title (8:2100, FRAME)
+            ලිපිනය (8:2101, TEXT) [Abhaya Libre 700, 22px] -> "ලිපිනය"
+            ADDRESS (8:2102, TEXT) [Cinzel 700, 10px] -> "ADDRESS"
+          [Street / Road placeholder] (8:2103, TEXT) [Playfair Display 400, 15px] -> "[Street / Road placeholder]"
+          Athugalpura, Sri Lanka (8:2104, TEXT) [Playfair Display 400, 15px] -> "Athugalpura, Sri Lanka"
+      Business Hours (8:2105, FRAME)
+        Title (8:2106, FRAME)
+          වෙළඳ වේලාවන් (8:2107, TEXT) [Abhaya Libre 700, 22px] -> "වෙළඳ වේලාවන්"
+          BUSINESS HOURS (8:2108, TEXT) [Cinzel 700, 10px] -> "BUSINESS HOURS"
+        Row (8:2109, FRAME)
+          Monday – Friday (8:2110, TEXT) [Playfair Display 400, 15px] -> "Monday – Friday"
+          [ 9:00 AM – 5:00 PM ] (8:2111, TEXT) [Playfair Display 400, 15px] -> "[ 9:00 AM – 5:00 PM ]"
+        Row (8:2112, FRAME)
+          Saturday (8:2113, TEXT) [Playfair Display 400, 15px] -> "Saturday"
+          [ placeholder ] (8:2114, TEXT) [Playfair Display 400, 15px] -> "[ placeholder ]"
+        Row (8:2115, FRAME)
+          Sunday & Poya days (8:2116, TEXT) [Playfair Display 400, 15px] -> "Sunday & Poya days"
+          [ placeholder ] (8:2117, TEXT) [Playfair Display 400, 15px] -> "[ placeholder ]"
+      Social (8:2118, FRAME)
+        FOLLOW US (8:2119, TEXT) [Cinzel 700, 11px] -> "FOLLOW US"
+        Social / FB (8:2120, FRAME)
+          FB (8:2121, TEXT) [Cinzel 700, 11px] -> "FB"
+        Social / IG (8:2122, FRAME)
+          IG (8:2123, TEXT) [Cinzel 700, 11px] -> "IG"
+        Social / YT (8:2124, FRAME)
+          YT (8:2125, TEXT) [Cinzel 700, 11px] -> "YT"
+        Social / WA (8:2126, FRAME)
+          WA (8:2127, TEXT) [Cinzel 700, 11px] -> "WA"
+  Map Section (8:2128, FRAME)
+    Google Maps placeholder (8:2129, FRAME)
+      Map grid (placeholder) (8:2130, FRAME)
+        Vector (8:2131, VECTOR)
+        Vector (8:2132, VECTOR)
+        Vector (8:2133, VECTOR)
+        Vector (8:2134, VECTOR)
+        Vector (8:2135, VECTOR)
+        Vector (8:2136, VECTOR)
+        Vector (8:2137, VECTOR)
+        Vector (8:2138, VECTOR)
+        Vector (8:2139, VECTOR)
+        Vector (8:2140, VECTOR)
+        Vector (8:2141, VECTOR)
+        Vector (8:2142, VECTOR)
+        Vector (8:2143, VECTOR)
+        Vector (8:2144, VECTOR)
+        Vector (8:2145, VECTOR)
+        Vector (8:2146, VECTOR)
+        Vector (8:2147, VECTOR)
+        Vector (8:2148, VECTOR)
+        Vector (8:2149, VECTOR)
+        Vector (8:2150, VECTOR)
+        Vector (8:2151, VECTOR)
+        Vector (8:2152, VECTOR)
+        Vector (8:2153, VECTOR)
+        Vector (8:2154, VECTOR)
+        Vector (8:2155, VECTOR)
+        Vector (8:2156, VECTOR)
+      Pin (8:2157, FRAME)
+        lotus (8:2158, FRAME)
+          Vector (8:2159, VECTOR)
+          Vector (8:2160, VECTOR)
+          Vector (8:2161, VECTOR)
+          Vector (8:2162, VECTOR)
+          Vector (8:2163, VECTOR)
+          Vector (8:2164, VECTOR)
+          Vector (8:2165, VECTOR)
+          Vector (8:2166, VECTOR)
+          Vector (8:2167, VECTOR)
+      Label Card (8:2168, FRAME)
+        ස්ථානය (8:2169, TEXT) [Abhaya Libre 700, 24px] -> "ස්ථානය"
+        GOOGLE MAPS LOCATION PLACEHOLDER (8:2170, TEXT) [Cinzel 700, 10px] -> "GOOGLE MAPS LOCATION PLACEHOLDER"
+        Embed map here. [Address placeholder] (8:2171, TEXT) [Playfair Display 400, 14px] -> "Embed map here. [Address placeholder]"
+  Footer (8:2172, INSTANCE)
+    Kandyan border band (I8:2172;2:164, FRAME)
+      Vector (I8:2172;2:165, VECTOR)
+      Vector (I8:2172;2:166, VECTOR)
+      Vector (I8:2172;2:167, VECTOR)
+      Vector (I8:2172;2:168, VECTOR)
+      Vector (I8:2172;2:169, VECTOR)
+      Vector (I8:2172;2:170, VECTOR)
+      Vector (I8:2172;2:171, VECTOR)
+      Vector (I8:2172;2:172, VECTOR)
+      Vector (I8:2172;2:173, VECTOR)
+      Vector (I8:2172;2:174, VECTOR)
+      Vector (I8:2172;2:175, VECTOR)
+      Vector (I8:2172;2:176, VECTOR)
+      Vector (I8:2172;2:177, VECTOR)
+      Vector (I8:2172;2:178, VECTOR)
+      Vector (I8:2172;2:179, VECTOR)
+      Vector (I8:2172;2:180, VECTOR)
+      Vector (I8:2172;2:181, VECTOR)
+      Vector (I8:2172;2:182, VECTOR)
+      Vector (I8:2172;2:183, VECTOR)
+      Vector (I8:2172;2:184, VECTOR)
+      Vector (I8:2172;2:185, VECTOR)
+      Vector (I8:2172;2:186, VECTOR)
+      Vector (I8:2172;2:187, VECTOR)
+      Vector (I8:2172;2:188, VECTOR)
+      Vector (I8:2172;2:189, VECTOR)
+      Vector (I8:2172;2:190, VECTOR)
+      Vector (I8:2172;2:191, VECTOR)
+      Vector (I8:2172;2:192, VECTOR)
+      Vector (I8:2172;2:193, VECTOR)
+      Vector (I8:2172;2:194, VECTOR)
+      Vector (I8:2172;2:195, VECTOR)
+      Vector (I8:2172;2:196, VECTOR)
+      Vector (I8:2172;2:197, VECTOR)
+      Vector (I8:2172;2:198, VECTOR)
+      Vector (I8:2172;2:199, VECTOR)
+      Vector (I8:2172;2:200, VECTOR)
+      Vector (I8:2172;2:201, VECTOR)
+      Vector (I8:2172;2:202, VECTOR)
+      Vector (I8:2172;2:203, VECTOR)
+      Vector (I8:2172;2:204, VECTOR)
+      Vector (I8:2172;2:205, VECTOR)
+      Vector (I8:2172;2:206, VECTOR)
+      Vector (I8:2172;2:207, VECTOR)
+      Vector (I8:2172;2:208, VECTOR)
+      Vector (I8:2172;2:209, VECTOR)
+      Vector (I8:2172;2:210, VECTOR)
+      Vector (I8:2172;2:211, VECTOR)
+      Vector (I8:2172;2:212, VECTOR)
+      Vector (I8:2172;2:213, VECTOR)
+      Vector (I8:2172;2:214, VECTOR)
+      Vector (I8:2172;2:215, VECTOR)
+      Vector (I8:2172;2:216, VECTOR)
+      Vector (I8:2172;2:217, VECTOR)
+      Vector (I8:2172;2:218, VECTOR)
+      Vector (I8:2172;2:219, VECTOR)
+      Vector (I8:2172;2:220, VECTOR)
+      Vector (I8:2172;2:221, VECTOR)
+      Vector (I8:2172;2:222, VECTOR)
+      Vector (I8:2172;2:223, VECTOR)
+      Vector (I8:2172;2:224, VECTOR)
+      Vector (I8:2172;2:225, VECTOR)
+      Vector (I8:2172;2:226, VECTOR)
+      Vector (I8:2172;2:227, VECTOR)
+      Vector (I8:2172;2:228, VECTOR)
+      Vector (I8:2172;2:229, VECTOR)
+      Vector (I8:2172;2:230, VECTOR)
+      Vector (I8:2172;2:231, VECTOR)
+      Vector (I8:2172;2:232, VECTOR)
+      Vector (I8:2172;2:233, VECTOR)
+      Vector (I8:2172;2:234, VECTOR)
+      Vector (I8:2172;2:235, VECTOR)
+      Vector (I8:2172;2:236, VECTOR)
+      Vector (I8:2172;2:237, VECTOR)
+    FooterBody (I8:2172;2:238, FRAME)
+      Brand (I8:2172;2:239, FRAME)
+        Logo (I8:2172;2:240, FRAME)
+          Lotus mark (I8:2172;2:241, FRAME)
+            Vector (I8:2172;2:242, VECTOR)
+            Vector (I8:2172;2:243, VECTOR)
+            Vector (I8:2172;2:244, VECTOR)
+            Vector (I8:2172;2:245, VECTOR)
+            Vector (I8:2172;2:246, VECTOR)
+            Vector (I8:2172;2:247, VECTOR)
+            Vector (I8:2172;2:248, VECTOR)
+            Vector (I8:2172;2:249, VECTOR)
+            Vector (I8:2172;2:250, VECTOR)
+          Wordmark (I8:2172;2:251, FRAME)
+            ඇතුගල්පුර ඔසු (I8:2172;2:252, TEXT) [Abhaya Libre ExtraBold 800, 30px] -> "ඇතුගල්පුර ඔසු"
+            ATHUGALPURA OSU (I8:2172;2:253, TEXT) [Cinzel 400, 10px] -> "ATHUGALPURA OSU"
+        A traditional Sri Lankan institution preserving Hela Wedakama, herbal heritage and Manthra Shasthraya across generations. (I8:2172;2:254, TEXT) [Playfair Display 400, 15px] -> "A traditional Sri Lankan institution preserving Hela Wedakama, herbal heritage and Manthra Shasthraya across generations."
+        Social (I8:2172;2:255, FRAME)
+          Social / FB (I8:2172;2:256, FRAME)
+            FB (I8:2172;2:257, TEXT) [Cinzel 700, 11px] -> "FB"
+          Social / IG (I8:2172;2:258, FRAME)
+            IG (I8:2172;2:259, TEXT) [Cinzel 700, 11px] -> "IG"
+          Social / YT (I8:2172;2:260, FRAME)
+            YT (I8:2172;2:261, TEXT) [Cinzel 700, 11px] -> "YT"
+          Social / WA (I8:2172;2:262, FRAME)
+            WA (I8:2172;2:263, TEXT) [Cinzel 700, 11px] -> "WA"
+      Col / QUICK LINKS (I8:2172;2:264, FRAME)
+        QUICK LINKS (I8:2172;2:265, TEXT) [Cinzel 700, 13px] -> "QUICK LINKS"
+        Rectangle (I8:2172;2:266, RECTANGLE)
+        Home (I8:2172;2:267, TEXT) [Playfair Display 400, 15px] -> "Home"
+        About Us (I8:2172;2:268, TEXT) [Playfair Display 400, 15px] -> "About Us"
+        Products (I8:2172;2:269, TEXT) [Playfair Display 400, 15px] -> "Products"
+        Photos (I8:2172;2:270, TEXT) [Playfair Display 400, 15px] -> "Photos"
+        Contact (I8:2172;2:271, TEXT) [Playfair Display 400, 15px] -> "Contact"
+      Col / SERVICES (I8:2172;2:272, FRAME)
+        SERVICES (I8:2172;2:273, TEXT) [Cinzel 700, 13px] -> "SERVICES"
+        Rectangle (I8:2172;2:274, RECTANGLE)
+        Hela Wedakama Consultation (I8:2172;2:275, TEXT) [Playfair Display 400, 15px] -> "Hela Wedakama Consultation"
+        Herbal Treatment (I8:2172;2:276, TEXT) [Playfair Display 400, 15px] -> "Herbal Treatment"
+        Manthra Shasthraya (I8:2172;2:277, TEXT) [Playfair Display 400, 15px] -> "Manthra Shasthraya"
+        Indigenous Wellness (I8:2172;2:278, TEXT) [Playfair Display 400, 15px] -> "Indigenous Wellness"
+        Personalised Consultation (I8:2172;2:279, TEXT) [Playfair Display 400, 15px] -> "Personalised Consultation"
+      Col / CONTACT (I8:2172;2:280, FRAME)
+        CONTACT (I8:2172;2:281, TEXT) [Cinzel 700, 13px] -> "CONTACT"
+        Rectangle (I8:2172;2:282, RECTANGLE)
+        Tel: +94 XX XXX XXXX (I8:2172;2:283, TEXT) [Playfair Display 400, 15px] -> "Tel: +94 XX XXX XXXX"
+        WhatsApp: +94 XX XXX XXXX (I8:2172;2:284, TEXT) [Playfair Display 400, 15px] -> "WhatsApp: +94 XX XXX XXXX"
+        info@athugalpuraosu.lk (I8:2172;2:285, TEXT) [Playfair Display 400, 15px] -> "info@athugalpuraosu.lk"
+        [Address placeholder], Sri Lanka (I8:2172;2:286, TEXT) [Playfair Display 400, 15px] -> "[Address placeholder], Sri Lanka"
+    Copyright (I8:2172;2:287, FRAME)
+      © 2026 Athugalpura Osu (ඇතුගල්පුර ඔසු). All rights reserved. (I8:2172;2:288, TEXT) [Playfair Display 400, 13px] -> "© 2026 Athugalpura Osu (ඇතුගල්පුර ඔසු). All rights reserved."
+      Traditional products are not a substitute for professional medical advice. (I8:2172;2:289, TEXT) [Playfair Display 400, 13px] -> "Traditional products are not a substitute for professional medical advice."

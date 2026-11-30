@@ -1,0 +1,296 @@
+"use client";
+
+import React, { useState } from "react";
+import Link from "next/link";
+import Nav from "@/components/Nav";
+import FooterSection from "@/components/FooterSection";
+
+export default function ContactPage() {
+  const [submitted, setSubmitted] = useState(false);
+  const [formData, setFormData] = useState({
+    name: "",
+    phone: "",
+    email: "",
+    message: "",
+  });
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    setSubmitted(true);
+  };
+
+  return (
+    <div className="min-h-screen bg-[#211D19] text-[#F5EBD8] flex flex-col selection:bg-[#C6A15B] selection:text-[#211D19]">
+      <Nav />
+
+      {/* 1. Page Hero Banner */}
+      <section className="relative bg-[#211D19] py-20 lg:py-28 overflow-hidden border-b border-[#C6A15B]/30">
+        <div className="absolute inset-0 z-0">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/figma/temple_tooth_kandy.jpg"
+            alt="Contact Athugalpura Osu"
+            className="w-full h-full object-cover object-center opacity-30 filter contrast-125"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#211D19] via-[#211D19]/80 to-[#211D19]/60" />
+        </div>
+
+        <div className="relative z-10 max-w-[1440px] mx-auto px-6 lg:px-12 text-center space-y-4">
+          <div className="flex items-center justify-center gap-2 text-[#C6A15B]">
+            <Link href="/" className="font-cinzel text-xs tracking-[0.2em] hover:text-[#E2C98F] transition-colors">
+              HOME
+            </Link>
+            <span className="text-xs">/</span>
+            <span className="font-cinzel font-bold text-xs tracking-[0.2em] text-[#E2C98F]">
+              CONTACT
+            </span>
+          </div>
+
+          <h1 className="font-abhaya font-extrabold text-5xl sm:text-6xl lg:text-[76px] text-[#F5EBD8] tracking-tight">
+            සම්බන්ධ වන්න
+          </h1>
+
+          <p className="font-cinzel text-sm sm:text-lg tracking-[0.25em] text-[#E2C98F] uppercase">
+            CONTACT US
+          </p>
+
+          <div className="flex items-center justify-center gap-3 pt-2">
+            <div className="h-[1px] w-16 bg-gradient-to-r from-transparent to-[#C6A15B]" />
+            <span className="text-[#C6A15B] text-sm">✦</span>
+            <div className="h-[1px] w-16 bg-gradient-to-l from-transparent to-[#C6A15B]" />
+          </div>
+        </div>
+      </section>
+
+      {/* 2. Contact Main (Form & Info) */}
+      <section className="bg-[#F5EBD8] text-[#211D19] py-20 lg:py-28">
+        <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+            {/* Left: Enquiry Form */}
+            <div className="lg:col-span-7 bg-white p-8 sm:p-10 rounded-2xl border border-[#C6A15B]/40 shadow-xl space-y-6">
+              <div>
+                <div className="flex items-center gap-2 mb-2">
+                  <span className="font-cinzel font-bold text-xs tracking-[0.2em] text-[#70513A] uppercase">
+                    SEND AN ENQUIRY
+                  </span>
+                  <span className="text-[#C6A15B] text-sm">•</span>
+                  <span className="font-yaldevi font-semibold text-sm text-[#581C24]">
+                    පණිවිඩයක් එවන්න
+                  </span>
+                </div>
+                <h2 className="font-abhaya font-extrabold text-3xl sm:text-4xl text-[#581C24]">
+                  අප හා සම්බන්ධ වන්න
+                </h2>
+              </div>
+
+              {submitted ? (
+                <div className="bg-[#183A27] text-[#F5EBD8] p-8 rounded-xl text-center space-y-3">
+                  <span className="text-3xl text-[#C6A15B]">✦</span>
+                  <h3 className="font-abhaya font-bold text-2xl">
+                    ඔබගේ පණිවිඩය සාර්ථකව ලැබුණි!
+                  </h3>
+                  <p className="font-playfair text-sm text-[#F5EBD8]/90">
+                    We have received your enquiry and will respond with traditional care shortly.
+                  </p>
+                </div>
+              ) : (
+                <form onSubmit={handleSubmit} className="space-y-5">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div>
+                      <label className="block mb-1.5">
+                        <span className="font-yaldevi text-sm text-[#211D19] font-medium">නම</span>{" "}
+                        <span className="font-cinzel text-[10px] text-[#70513A] tracking-wider uppercase">
+                          / NAME
+                        </span>
+                      </label>
+                      <input
+                        type="text"
+                        required
+                        placeholder="Your full name"
+                        value={formData.name}
+                        onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                        className="w-full px-4 py-3 rounded border border-[#C6A15B]/40 bg-[#FAF6EF] text-[#211D19] focus:outline-none focus:border-[#581C24] font-playfair text-sm"
+                      />
+                    </div>
+
+                    <div>
+                      <label className="block mb-1.5">
+                        <span className="font-yaldevi text-sm text-[#211D19] font-medium">දුරකථන අංකය</span>{" "}
+                        <span className="font-cinzel text-[10px] text-[#70513A] tracking-wider uppercase">
+                          / PHONE
+                        </span>
+                      </label>
+                      <input
+                        type="tel"
+                        required
+                        placeholder="+94 XX XXX XXXX"
+                        value={formData.phone}
+                        onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                        className="w-full px-4 py-3 rounded border border-[#C6A15B]/40 bg-[#FAF6EF] text-[#211D19] focus:outline-none focus:border-[#581C24] font-playfair text-sm"
+                      />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label className="block mb-1.5">
+                      <span className="font-yaldevi text-sm text-[#211D19] font-medium">විද්‍යුත් තැපෑල</span>{" "}
+                      <span className="font-cinzel text-[10px] text-[#70513A] tracking-wider uppercase">
+                        / EMAIL
+                      </span>
+                    </label>
+                    <input
+                      type="email"
+                      required
+                      placeholder="you@example.com"
+                      value={formData.email}
+                      onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                      className="w-full px-4 py-3 rounded border border-[#C6A15B]/40 bg-[#FAF6EF] text-[#211D19] focus:outline-none focus:border-[#581C24] font-playfair text-sm"
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block mb-1.5">
+                      <span className="font-yaldevi text-sm text-[#211D19] font-medium">පණිවිඩය</span>{" "}
+                      <span className="font-cinzel text-[10px] text-[#70513A] tracking-wider uppercase">
+                        / MESSAGE
+                      </span>
+                    </label>
+                    <textarea
+                      rows={4}
+                      required
+                      placeholder="Write your message or question…"
+                      value={formData.message}
+                      onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+                      className="w-full px-4 py-3 rounded border border-[#C6A15B]/40 bg-[#FAF6EF] text-[#211D19] focus:outline-none focus:border-[#581C24] font-playfair text-sm"
+                    />
+                  </div>
+
+                  <div className="pt-2 flex flex-wrap gap-4">
+                    <button
+                      type="submit"
+                      className="bg-[#581C24] hover:bg-[#431219] text-[#F5EBD8] font-abhaya font-bold text-base px-8 py-3.5 rounded shadow-lg transition-all"
+                    >
+                      පණිවිඩය යවන්න
+                    </button>
+                    <a
+                      href="https://wa.me/94771234567?text=Hello%20Athugalpura%20Osu!%20I%20would%20like%20to%20send%20an%20enquiry."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center justify-center bg-[#183A27] hover:bg-[#122B1E] text-white font-yaldevi font-medium text-base px-7 py-3.5 rounded shadow-lg transition-all"
+                    >
+                      WhatsApp ඇණවුම
+                    </a>
+                  </div>
+                </form>
+              )}
+            </div>
+
+            {/* Right: Contact Details & Opening Hours */}
+            <div className="lg:col-span-5 space-y-8">
+              <div className="bg-[#211D19] text-[#F5EBD8] p-8 rounded-2xl border border-[#C6A15B]/40 shadow-xl space-y-6">
+                <div>
+                  <span className="font-cinzel font-bold text-xs text-[#C6A15B] tracking-widest uppercase block mb-1">
+                    COMMUNICATIONS
+                  </span>
+                  <h3 className="font-abhaya font-bold text-2xl text-[#F5EBD8]">
+                    සෘජු සම්බන්ධතා
+                  </h3>
+                </div>
+
+                <div className="space-y-4 font-playfair text-sm text-[#F5EBD8]/90">
+                  <div className="border-b border-[#C6A15B]/20 pb-3">
+                    <span className="font-cinzel text-xs text-[#C6A15B] block mb-0.5">TELEPHONE</span>
+                    <p className="font-medium text-base text-[#F5EBD8]">+94 XX XXX XXXX / +94 XX XXX XXXX</p>
+                  </div>
+
+                  <div className="border-b border-[#C6A15B]/20 pb-3">
+                    <span className="font-cinzel text-xs text-[#C6A15B] block mb-0.5">WHATSAPP</span>
+                    <a href="https://wa.me/94771234567" className="text-base text-[#E2C98F] hover:underline">
+                      +94 XX XXX XXXX (tap to chat)
+                    </a>
+                  </div>
+
+                  <div className="border-b border-[#C6A15B]/20 pb-3">
+                    <span className="font-cinzel text-xs text-[#C6A15B] block mb-0.5">EMAIL</span>
+                    <a href="mailto:info@athugalpuraosu.lk" className="text-base text-[#E2C98F] hover:underline">
+                      info@athugalpuraosu.lk
+                    </a>
+                  </div>
+
+                  <div>
+                    <span className="font-cinzel text-xs text-[#C6A15B] block mb-0.5">ADDRESS</span>
+                    <p className="text-base text-[#F5EBD8]">[Street / Road placeholder]</p>
+                    <p className="text-xs text-[#F5EBD8]/70">Athugalpura, Sri Lanka</p>
+                  </div>
+                </div>
+
+                {/* Business Hours */}
+                <div className="pt-4 border-t border-[#C6A15B]/30">
+                  <span className="font-cinzel font-bold text-xs text-[#C6A15B] tracking-widest uppercase block mb-3">
+                    BUSINESS HOURS
+                  </span>
+                  <div className="space-y-2 text-xs font-playfair">
+                    <div className="flex justify-between text-[#F5EBD8]/90">
+                      <span>Monday – Friday:</span>
+                      <span className="font-semibold text-[#E2C98F]">9:00 AM – 5:00 PM</span>
+                    </div>
+                    <div className="flex justify-between text-[#F5EBD8]/90">
+                      <span>Saturday:</span>
+                      <span>By Appointment</span>
+                    </div>
+                    <div className="flex justify-between text-[#F5EBD8]/60">
+                      <span>Sunday & Poya days:</span>
+                      <span>Closed / Observance</span>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Social Links */}
+                <div className="pt-4 border-t border-[#C6A15B]/20 flex items-center gap-3">
+                  <span className="font-cinzel text-xs text-[#C6A15B] tracking-wider uppercase">FOLLOW:</span>
+                  {["FB", "IG", "YT", "WA"].map((item) => (
+                    <a
+                      key={item}
+                      href="#"
+                      className="w-8 h-8 rounded-full border border-[#C6A15B] flex items-center justify-center font-cinzel text-[11px] font-bold text-[#C6A15B] hover:bg-[#C6A15B] hover:text-[#211D19] transition-colors"
+                    >
+                      {item}
+                    </a>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 3. Google Maps Location Section */}
+      <section className="bg-[#1C1815] py-16 border-t border-[#C6A15B]/30">
+        <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
+          <div className="text-center mb-10 space-y-2">
+            <span className="font-cinzel text-xs tracking-[0.25em] text-[#C6A15B] uppercase block">
+              LOCATION
+            </span>
+            <h2 className="font-abhaya font-extrabold text-3xl sm:text-4xl text-[#F5EBD8]">
+              ස්ථානය
+            </h2>
+            <p className="font-playfair text-sm text-[#E2C98F] italic">
+              Visit Athugalpura Osu in the historic town of Athugalpura, Sri Lanka
+            </p>
+          </div>
+
+          <div className="w-full h-[400px] rounded-2xl overflow-hidden border-2 border-[#C6A15B]/40 shadow-2xl relative bg-[#2A2420]">
+            <iframe
+              title="Athugalpura Osu Location"
+              src="https://maps.google.com/maps?q=Kurunegala,+Sri+Lanka&t=&z=13&ie=UTF8&iwloc=&output=embed"
+              className="w-full h-full border-0 filter contrast-110 grayscale-[30%]"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <FooterSection />
+    </div>
+  );
+}
