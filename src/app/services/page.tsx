@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { getAssetPath } from "@/lib/basePath";
 import Nav from "@/components/Nav";
 import FooterSection from "@/components/FooterSection";
 
@@ -94,7 +95,7 @@ export default function ServicesPage() {
         <div className="absolute inset-0 z-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/figma/kandyan_dancer_hero.jpg"
+            src={getAssetPath("/images/figma/kandyan_dancer_hero.jpg")}
             alt="Kandyan Traditional Arts"
             className="w-full h-full object-cover object-center opacity-30 filter contrast-125"
           />

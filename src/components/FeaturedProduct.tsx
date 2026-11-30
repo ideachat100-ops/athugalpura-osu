@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { getAssetPath } from "@/lib/basePath";
 
 export default function FeaturedProduct() {
   return (
@@ -12,7 +13,7 @@ export default function FeaturedProduct() {
             <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-[#C6A15B]/40 max-w-[500px] w-full aspect-[4/5] bg-black">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/figma/vajra_featured.png"
+                src={getAssetPath("/images/figma/vajra_featured.png")}
                 alt="වජ්‍රායුදය - Wadruyudaya"
                 className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
               />

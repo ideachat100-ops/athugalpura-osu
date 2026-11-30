@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import { getAssetPath } from "@/lib/basePath";
 
 export default function HeritageSection() {
   return (
@@ -81,7 +82,7 @@ export default function HeritageSection() {
             <div className="w-[190px] sm:w-[230px] lg:w-[260px] drop-shadow-xl transform hover:scale-[1.02] transition-transform duration-500">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/figma/heritage_5_164.png"
+                src={getAssetPath("/images/figma/heritage_5_164.png")}
                 alt="Ancient Ola Leaf Manuscript in traditional arch"
                 className="w-full h-auto object-contain block"
               />
@@ -91,7 +92,7 @@ export default function HeritageSection() {
             <div className="w-[170px] sm:w-[210px] lg:w-[240px] mt-12 sm:mt-16 lg:mt-24 drop-shadow-xl transform hover:scale-[1.02] transition-transform duration-500">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/figma/heritage_5_178.png"
+                src={getAssetPath("/images/figma/heritage_5_178.png")}
                 alt="Ola Leaf Manuscript Traditional Texts Card"
                 className="w-full h-auto object-contain block"
               />
@@ -105,7 +106,7 @@ export default function HeritageSection() {
         <div
           className="w-full h-16 sm:h-20 lg:h-24 bg-repeat-x bg-center drop-shadow-[0_2px_4px_rgba(0,0,0,0.15)]"
           style={{
-            backgroundImage: "url('/images/figma/gold_ornament_band.png')",
+            backgroundImage: `url('${getAssetPath("/images/figma/gold_ornament_band.png")}')`,
             backgroundSize: "auto 100%",
           }}
           role="img"

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { getAssetPath } from "@/lib/basePath";
 
 const services = [
   {
@@ -117,7 +118,7 @@ export default function ServicesSection() {
         <div
           className="w-full h-16 sm:h-20 lg:h-24 bg-repeat-x bg-center drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]"
           style={{
-            backgroundImage: "url('/images/figma/gold_ornament_band.png')",
+            backgroundImage: `url('${getAssetPath("/images/figma/gold_ornament_band.png")}')`,
             backgroundSize: "auto 100%",
           }}
           role="img"

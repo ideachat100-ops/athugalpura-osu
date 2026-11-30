@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
+import { getAssetPath } from "@/lib/basePath";
 
 export function KandyanBorderBand() {
   return (
@@ -62,7 +63,7 @@ export default function Hero() {
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={slide.image}
+              src={getAssetPath(slide.image)}
               alt={slide.subtitle}
               className="w-full h-full object-cover object-center filter contrast-110 brightness-95 scale-105 transition-transform duration-10000"
             />
@@ -160,7 +161,7 @@ export default function Hero() {
               <div className="absolute inset-0 bg-[#C6A15B]/15 rounded-full blur-3xl -z-10 group-hover:bg-[#C6A15B]/25 transition-all duration-700" />
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/figma/logo_elephant.png"
+                src={getAssetPath("/images/figma/logo_elephant.png")}
                 alt="ඇතුගල්පුර ඔසු - Athugalpura Osu Royal Elephant"
                 className="w-full max-w-[420px] lg:max-w-[500px] h-auto object-contain filter drop-shadow-[0_25px_50px_rgba(0,0,0,0.85)] transform transition-transform duration-500 hover:scale-[1.02]"
               />

@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
+import { getAssetPath } from "@/lib/basePath";
 
 const navItems = [
   { si: "මුල් පිටුව", en: "HOME", href: "/" },
@@ -25,7 +26,7 @@ export default function Nav() {
         <Link href="/" className="flex items-center gap-3.5 group">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/figma/logo_elephant.png"
+            src={getAssetPath("/images/figma/logo_elephant.png")}
             alt="ඇතුගල්පුර ඔසු - Athugalpura Osu"
             className="w-12 h-12 object-contain filter drop-shadow group-hover:scale-105 transition-transform"
           />

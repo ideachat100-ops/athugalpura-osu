@@ -3,6 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { getAssetPath } from "@/lib/basePath";
 import Nav from "@/components/Nav";
 import FooterSection from "@/components/FooterSection";
 
@@ -16,7 +17,7 @@ export default function AboutPage() {
         <div className="absolute inset-0 z-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/figma/temple_tooth_kandy.jpg"
+            src={getAssetPath("/images/figma/temple_tooth_kandy.jpg")}
             alt="Temple of the Tooth Kandy"
             className="w-full h-full object-cover object-center opacity-30 filter contrast-125"
           />
@@ -94,7 +95,7 @@ export default function AboutPage() {
               <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-[#C6A15B]/50 max-w-[440px] w-full aspect-[4/5] bg-[#211D19]">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/images/figma/traditional_herbalist.jpg"
+                  src={getAssetPath("/images/figma/traditional_herbalist.jpg")}
                   alt="Traditional Herbalist Preparing Remedies"
                   className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
                 />

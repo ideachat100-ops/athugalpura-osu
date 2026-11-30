@@ -2,6 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
+import { getAssetPath } from "@/lib/basePath";
 
 export default function GallerySection() {
   return (
@@ -31,7 +32,7 @@ export default function GallerySection() {
           <div className="lg:col-span-6 rounded-xl border border-[#C6A15B]/40 bg-[#211D19] relative overflow-hidden min-h-[380px] shadow-xl group hover:border-[#E2C98F] transition-all flex flex-col justify-end p-8">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/figma/vajra_featured.png"
+              src={getAssetPath("/images/figma/vajra_featured.png")}
               alt="Wadruyudaya Sacred Product"
               className="absolute inset-0 w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-700"
             />
@@ -52,7 +53,7 @@ export default function GallerySection() {
             <div className="rounded-xl border border-[#C6A15B]/40 bg-[#211D19] relative overflow-hidden min-h-[180px] shadow-md group hover:border-[#E2C98F] transition-all flex flex-col justify-end p-5">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/hero_hela_wedakama.jpg"
+                src={getAssetPath("/images/hero_hela_wedakama.jpg")}
                 alt="Medicine Preparation"
                 className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
               />
@@ -71,7 +72,7 @@ export default function GallerySection() {
             <div className="rounded-xl border border-[#C6A15B]/40 bg-[#211D19] relative overflow-hidden min-h-[180px] shadow-md group hover:border-[#E2C98F] transition-all flex flex-col justify-end p-5">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/herbal_ingredients_bags.jpg"
+                src={getAssetPath("/images/herbal_ingredients_bags.jpg")}
                 alt="Herbal Ingredients"
                 className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
               />
@@ -90,7 +91,7 @@ export default function GallerySection() {
             <div className="rounded-xl border border-[#C6A15B]/40 bg-[#211D19] relative overflow-hidden min-h-[180px] shadow-md group hover:border-[#E2C98F] transition-all flex flex-col justify-end p-5">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/figma/perahera_procession.png"
+                src={getAssetPath("/images/figma/perahera_procession.png")}
                 alt="Kandyan Esala Procession"
                 className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
               />
@@ -109,7 +110,7 @@ export default function GallerySection() {
             <div className="rounded-xl border border-[#C6A15B]/40 bg-[#211D19] relative overflow-hidden min-h-[180px] shadow-md group hover:border-[#E2C98F] transition-all flex flex-col justify-end p-5">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/kandyan_dancer_ritual.jpg"
+                src={getAssetPath("/images/kandyan_dancer_ritual.jpg")}
                 alt="Kandyan Artwork"
                 className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
               />

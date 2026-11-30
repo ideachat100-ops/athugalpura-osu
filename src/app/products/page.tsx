@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { getAssetPath } from "@/lib/basePath";
 import Nav from "@/components/Nav";
 import FooterSection from "@/components/FooterSection";
 
@@ -75,7 +76,7 @@ export default function ProductsPage() {
         <div className="absolute inset-0 z-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/hero_hela_wedakama.jpg"
+            src={getAssetPath("/images/hero_hela_wedakama.jpg")}
             alt="Heritage Products"
             className="w-full h-full object-cover object-center opacity-30 filter contrast-125"
           />
@@ -118,7 +119,7 @@ export default function ProductsPage() {
               <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-[#C6A15B]/50 aspect-square bg-[#211D19]">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/images/figma/vajra_featured.png"
+                  src={getAssetPath("/images/figma/vajra_featured.png")}
                   alt="වජ්‍රායුදය - Wadruyudaya"
                   className="w-full h-full object-contain p-8 transform hover:scale-105 transition-transform duration-700"
                 />
