@@ -30,7 +30,12 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
       - name: Build with Next.js (Static Export)
+        env:
+          NEXT_PUBLIC_BASE_PATH: /athugalpura-osu
         run: |
           npm run build
           touch ./out/.nojekyll

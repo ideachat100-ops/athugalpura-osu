@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { getAssetPath } from "@/lib/basePath";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -6,7 +7,7 @@ export const metadata: Metadata = {
   description:
     "Athugalpura Osu preserves traditional Sri Lankan medicine, herbal heritage and mantra knowledge with the dignity of the Kandyan era. හෙළ වෙදකමේ අභිමානය, පරම්පරාවෙන් පරම්පරාවට.",
   icons: {
-    icon: "/images/figma/logo_elephant.png",
+    icon: getAssetPath("/images/figma/logo_elephant.png"),
   },
 };
 

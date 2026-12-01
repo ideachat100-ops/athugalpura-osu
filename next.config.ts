@@ -1,16 +1,21 @@
 import type { NextConfig } from "next";
 
-const isProd = process.env.NODE_ENV === "production";
-const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? (isProd ? "/athugalpura-osu" : "");
+const isGithubPages =
+  process.env.GITHUB_ACTIONS === "true" || process.env.STATIC_EXPORT === "true";
+const basePath =
+  process.env.NEXT_PUBLIC_BASE_PATH ?? (isGithubPages ? "/athugalpura-osu" : "");
 
 const nextConfig: NextConfig = {
-  output: "export",
+  ...(isGithubPages ? { output: "export" as const } : {}),
   images: {
     unoptimized: true,
   },
   basePath: basePath,
   assetPrefix: basePath ? `${basePath}/` : "",
-  trailingSlash: true,
+  env: {
+    NEXT_PUBLIC_BASE_PATH: basePath,
+  },
+  trailingSlash: isGithubPages,
   turbopack: {
     rules: {
       "*.css": {
