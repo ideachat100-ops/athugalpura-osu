@@ -142,8 +142,20 @@ export default function ServicesPage() {
       </section>
 
         {/* 3. Services Grid matching Figma design strictly */}
-        <section className="bg-[#F5EBD8] text-[#211D19] py-20 lg:py-28">
-          <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
+        <section className="relative bg-[#F5EBD8] text-[#211D19] py-20 lg:py-28 overflow-hidden">
+          {/* Traditional Kandyan Lotus Ceiling Artwork Background */}
+          <div className="absolute inset-0 z-0 pointer-events-none">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={getAssetPath("/images/services_lotus_ceiling_bg.jpg")}
+              alt=""
+              aria-hidden="true"
+              className="w-full h-full object-cover object-center opacity-55"
+            />
+            <div className="absolute inset-0 bg-[#F5EBD8]/25" />
+          </div>
+
+          <div className="relative z-10 max-w-[1440px] mx-auto px-6 lg:px-12">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {/* Cards 1 through 5 */}
               {servicesList.map((s) => (

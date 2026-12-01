@@ -10,59 +10,96 @@ import FooterSection from "@/components/FooterSection";
 const allProducts = [
   {
     id: 1,
-    cat: "FEATURED CREATION",
-    titleSi: "වඩ්‍රයුදය",
-    titleEn: "WADRUYUDAYA",
-    desc: "The flagship traditional creation of Athugalpura Osu, prepared within the Hela Wedakama tradition.",
+    cat: "TRADITIONAL FORMULA",
+    titleSi: "ඇතුගල්පුර කුබෙර දූපය",
+    titleEn: "ATHUGALPURA KUBERA ISLAND",
+    desc: "Sample product — edit name, description and price.",
     price: "Rs. 0,000",
-    image: "/images/figma/vajra_featured.png",
   },
   {
     id: 2,
     cat: "TRADITIONAL FORMULA",
-    titleSi: "ඖෂධීය තෙල",
-    titleEn: "HERBAL OIL",
-    desc: "Classical decoction oil prepared according to ancient indigenous palm leaf recipes.",
+    titleSi: "ඇස් වහා කටවහ දුරුකරන තෙම",
+    titleEn: "HE WHO REMOVES THE 'EVIL EYE' AND THE 'EVIL TONGUE'",
+    desc: "Sample product — edit name, description and price.",
     price: "Rs. 0,000",
-    image: "/images/herbal_ingredients_bags.jpg",
   },
   {
     id: 3,
     cat: "TRADITIONAL FORMULA",
-    titleSi: "කසාය කට්ටලය",
-    titleEn: "KASHAYA BLEND",
-    desc: "Curated blend of dried traditional herbs for authentic wellness decoctions.",
+    titleSi: "කිලිහරිණය",
+    titleEn: "KILIHARINAYA",
+    desc: "Sample product — edit name, description and price.",
     price: "Rs. 0,000",
-    image: "/images/herbal_ingredients_bags.jpg",
   },
   {
     id: 4,
     cat: "TRADITIONAL FORMULA",
-    titleSi: "ඖෂධීය චූර්ණ",
-    titleEn: "HERBAL POWDER",
-    desc: "Finely ground herbal powders processed with sacred traditional purity.",
+    titleSi: "යක්ෂ භූත පහන් තෛලය",
+    titleEn: "YAKSHA BHUTHA LAMP OIL",
+    desc: "Sample product — edit name, description and price.",
     price: "Rs. 0,000",
-    image: "/images/herbal_ingredients_bags.jpg",
   },
   {
     id: 5,
-    cat: "HERITAGE COLLECTION",
-    titleSi: "තෑගි කට්ටලය",
-    titleEn: "HERITAGE GIFT SET",
-    desc: "An elegant presentation of authentic Ayurvedic remedies in a traditional keepsake box.",
+    cat: "TRADITIONAL FORMULA",
+    titleSi: "බෝධි පූජා ඖෂධ මංජුසාව.",
+    titleEn: "BODHI PUJA MEDICINAL OFFERING CASKET",
+    desc: "Sample product — edit name, description and price.",
     price: "Rs. 0,000",
-    image: "/images/figma/vajra_featured.png",
   },
   {
     id: 6,
-    cat: "BESPOKE PREPARATION",
+    cat: "TRADITIONAL FORMULA",
+    titleSi: "සුවඳ දුම් ද්‍රව්‍ය",
+    titleEn: "INCENSE & DHOOP",
+    desc: "Sample product — edit name, description and price.",
+    price: "Rs. 0,000",
+  },
+  {
+    id: 7,
+    cat: "TRADITIONAL FORMULA",
+    titleSi: "තෑගි කට්ටලය",
+    titleEn: "HERITAGE GIFT SET",
+    desc: "Sample product — edit name, description and price.",
+    price: "Rs. 0,000",
+  },
+  {
+    id: 8,
+    cat: "TRADITIONAL FORMULA",
     titleSi: "ඇණවුම් මත",
     titleEn: "MADE TO ORDER",
-    desc: "Custom herbal preparations handcrafted upon consultation with our practitioners.",
+    desc: "Sample product — edit name, description and price.",
     price: "Rs. 0,000",
-    image: "/images/hero_hela_wedakama.jpg",
   },
 ];
+
+function ProductLotusEmblem() {
+  return (
+    <svg
+      width="42"
+      height="42"
+      viewBox="0 0 48 48"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      className="text-[#8B6B38] opacity-85"
+      aria-hidden="true"
+    >
+      <circle cx="24" cy="24" r="4" fill="currentColor" />
+      {Array.from({ length: 8 }).map((_, i) => (
+        <ellipse
+          key={i}
+          cx="24"
+          cy="11"
+          rx="3.4"
+          ry="8.2"
+          fill="currentColor"
+          transform={`rotate(${i * 45} 24 24)`}
+        />
+      ))}
+    </svg>
+  );
+}
 
 export default function ProductsPage() {
   const [activeTab, setActiveTab] = useState("all");
@@ -238,58 +275,66 @@ export default function ProductsPage() {
       </section>
 
       {/* 3. Full Product Catalog Grid */}
-      <section className="bg-[#211D19] text-[#F5EBD8] py-20 lg:py-28 border-t border-[#C6A15B]/30">
+      <section className="bg-[#EDE0C8] text-[#211D19] py-20 lg:py-28 border-t border-[#C6A15B]/40">
         <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
           <div className="text-center max-w-2xl mx-auto mb-16 space-y-3">
-            <span className="font-cinzel text-xs tracking-[0.25em] text-[#C6A15B] uppercase block">
+            <span className="font-cinzel text-xs tracking-[0.25em] text-[#70513A] uppercase block">
               CATALOGUE
             </span>
-            <h2 className="font-abhaya font-extrabold text-4xl sm:text-5xl text-[#F5EBD8]">
+            <h2 className="font-abhaya font-extrabold text-4xl sm:text-5xl text-[#581C24]">
               සියලු නිෂ්පාදන
             </h2>
-            <p className="font-playfair text-lg text-[#E2C98F] italic">
+            <p className="font-playfair text-lg text-[#70513A] italic">
               Traditional formulas and preparations
             </p>
+            <div className="flex items-center justify-center gap-3 pt-1">
+              <div className="h-[1px] w-16 bg-gradient-to-r from-transparent to-[#C6A15B]" />
+              <span className="text-[#C6A15B] text-sm">✦</span>
+              <div className="h-[1px] w-16 bg-gradient-to-l from-transparent to-[#C6A15B]" />
+            </div>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7">
             {allProducts.map((p) => (
               <div
                 key={p.id}
-                className="bg-[#2A2420] border border-[#C6A15B]/40 rounded-xl overflow-hidden flex flex-col justify-between shadow-xl hover:border-[#E2C98F] transition-all duration-300"
+                className="bg-[#FAF6EF] border border-[#C6A15B]/40 rounded-lg overflow-hidden flex flex-col justify-between shadow-lg hover:border-[#C6A15B] hover:-translate-y-1 transition-all duration-300"
               >
-                <div className="relative aspect-video w-full bg-[#1C1815] overflow-hidden">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={getAssetPath(p.image)}
-                    alt={p.titleEn}
-                    className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute top-3 left-3 bg-[#581C24] text-[#F5EBD8] font-cinzel font-bold text-[10px] px-2.5 py-1 rounded-sm tracking-wider uppercase">
-                    {p.cat}
-                  </div>
+                {/* Top Half: Deep Maroon Placeholder Box matching Figma */}
+                <div className="bg-[#4B0E17] p-8 flex flex-col items-center justify-center text-center min-h-[195px] relative overflow-hidden">
+                  <ProductLotusEmblem />
+                  <span className="font-cinzel text-[11px] font-bold tracking-[0.16em] text-[#D8B979] uppercase mt-3">
+                    PRODUCT PHOTO
+                  </span>
+                  <span className="font-playfair text-xs text-[#F5EBD8]/65 italic mt-0.5">
+                    Replace with product image
+                  </span>
                 </div>
 
-                <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
+                {/* Bottom Half: Details */}
+                <div className="p-6 flex-1 flex flex-col justify-between space-y-5">
                   <div>
-                    <h3 className="font-abhaya font-bold text-2xl sm:text-3xl text-[#F5EBD8]">
+                    <span className="font-cinzel font-semibold text-[10px] text-[#70513A] tracking-[0.15em] uppercase block mb-1.5">
+                      {p.cat}
+                    </span>
+                    <h3 className="font-abhaya font-bold text-xl sm:text-[22px] text-[#581C24] leading-snug">
                       {p.titleSi}
                     </h3>
-                    <span className="font-cinzel font-bold text-xs text-[#C6A15B] tracking-wider block uppercase mt-0.5">
+                    <span className="font-cinzel font-bold text-[11px] text-[#211D19] tracking-wider block uppercase mt-1 leading-snug">
                       {p.titleEn}
                     </span>
-                    <p className="font-playfair text-sm text-[#F5EBD8]/80 leading-relaxed mt-3">
+                    <p className="font-playfair text-xs text-[#70513A] leading-relaxed mt-3">
                       {p.desc}
                     </p>
                   </div>
 
-                  <div className="pt-4 border-t border-[#C6A15B]/20 flex items-center justify-between">
-                    <span className="font-playfair font-semibold text-lg text-[#E2C98F]">
+                  <div className="pt-3.5 border-t border-[#C6A15B]/30 flex items-center justify-between">
+                    <span className="font-playfair font-semibold text-sm text-[#211D19]">
                       {p.price}
                     </span>
                     <Link
                       href="/contact"
-                      className="px-5 py-2 bg-[#C6A15B] hover:bg-[#E2C98F] text-[#211D19] font-abhaya font-bold text-sm rounded transition-colors"
+                      className="px-4 py-1.5 rounded border border-[#581C24] text-[#581C24] hover:bg-[#581C24] hover:text-[#F5EBD8] font-abhaya font-semibold text-xs transition-colors"
                     >
                       විමසන්න
                     </Link>

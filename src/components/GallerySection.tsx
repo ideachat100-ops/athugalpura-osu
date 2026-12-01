@@ -7,8 +7,21 @@ import { getAssetPath } from "@/lib/basePath";
 
 export default function GallerySection() {
   return (
-    <section className="bg-[#3B0A11] text-[#F5EBD8] py-20 lg:py-28" id="gallery">
-      <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
+    <section className="relative bg-[#3B0A11] text-[#F5EBD8] py-20 lg:py-28 overflow-hidden" id="gallery">
+      {/* Traditional Kandyan Mural Background */}
+      <div className="absolute inset-0 z-0 pointer-events-none">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={getAssetPath("/images/gallery_kandyan_mural_bg.jpg")}
+          alt=""
+          aria-hidden="true"
+          className="w-full h-full object-cover object-left opacity-45"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#3B0A11]/25 via-[#3B0A11]/65 to-[#3B0A11]/95" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#3B0A11]/60 via-transparent to-[#3B0A11]/70" />
+      </div>
+
+      <div className="relative z-10 max-w-[1440px] mx-auto px-6 lg:px-12">
         {/* Section Heading */}
         <div className="text-center max-w-2xl mx-auto mb-14 space-y-2">
           <span className="font-cinzel text-xs tracking-[0.25em] text-[#C6A15B] uppercase block">
