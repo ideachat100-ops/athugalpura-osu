@@ -87,14 +87,12 @@ export default function FeaturedProduct() {
 
             {/* Action Buttons */}
             <div className="pt-2 flex flex-wrap gap-4 items-center">
-              <a
-                href="https://wa.me/94771234567?text=Hello%20Athugalpura%20Osu!%20I%20would%20like%20to%20order%20Wadruyudaya."
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                href="/products"
                 className="inline-flex items-center justify-center bg-[#C6A15B] hover:bg-[#E2C98F] text-[#211D19] font-yaldevi font-bold text-sm px-7 py-3 rounded border border-[#E2C98F] transition-all duration-200 shadow"
               >
                 දැන් ඇණවුම් කරන්න
-              </a>
+              </Link>
               <a
                 href="https://wa.me/94771234567?text=Hello%20Athugalpura%20Osu!%20I%20would%20like%20to%20inquire%20about%20Wadruyudaya%20via%20WhatsApp."
                 target="_blank"

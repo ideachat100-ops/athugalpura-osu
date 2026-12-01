@@ -82,20 +82,18 @@ export default function ServicesSection() {
                 </div>
 
                 <div className="flex items-center gap-3 pt-2">
-                  <a
-                    href="#contact"
+                  <Link
+                    href="/services"
                     className="flex-1 text-center py-2 px-3 border border-[#581C24] text-[#581C24] hover:bg-[#581C24] hover:text-white rounded font-abhaya font-semibold text-sm transition-colors"
                   >
                     වැඩි විස්තර
-                  </a>
-                  <a
-                    href="https://wa.me/94771234567"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                  </Link>
+                  <Link
+                    href="/contact"
                     className="flex-1 text-center py-2 px-3 bg-[#581C24] hover:bg-[#3B0A11] text-[#F5EBD8] rounded font-abhaya font-semibold text-sm transition-colors shadow"
                   >
                     විමසන්න
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>
@@ -104,12 +102,12 @@ export default function ServicesSection() {
 
         {/* View All Services Button */}
         <div className="text-center mb-16">
-          <a
-            href="#contact"
+          <Link
+            href="/services"
             className="inline-flex items-center justify-center bg-transparent hover:bg-[#C6A15B]/15 text-[#F5EBD8] font-abhaya font-semibold text-base px-8 py-3 rounded border border-[#C6A15B] transition-all"
           >
             සියලු සේවා බලන්න
-          </a>
+          </Link>
         </div>
       </div>
 

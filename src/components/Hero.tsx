@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { getAssetPath } from "@/lib/basePath";
 
 export function KandyanBorderBand() {
@@ -118,18 +119,18 @@ export default function Hero() {
 
             {/* CTAs */}
             <div className="pt-4 flex flex-wrap gap-4 items-center">
-              <a
-                href="#products"
+              <Link
+                href="/products"
                 className="inline-flex items-center justify-center bg-[#C6A15B] hover:bg-[#E2C98F] text-[#211D19] font-yaldevi font-bold text-base px-8 py-4 rounded-sm border border-[#E2C98F] transition-all duration-200 shadow-xl transform hover:-translate-y-0.5"
               >
                 අපගේ නිෂ්පාදන බලන්න
-              </a>
-              <a
-                href="#contact"
+              </Link>
+              <Link
+                href="/contact"
                 className="inline-flex items-center justify-center bg-[#581C24]/40 hover:bg-[#581C24] text-[#F5EBD8] font-yaldevi font-medium text-base px-8 py-4 rounded-sm border border-[#C6A15B]/60 transition-all duration-200 backdrop-blur-sm"
               >
                 අප හා සම්බන්ධ වන්න
-              </a>
+              </Link>
             </div>
 
             {/* Background Image Switcher Indicators */}

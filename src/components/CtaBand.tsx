@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 import { PhoneCall } from "lucide-react";
 
 export default function CtaBand() {
@@ -19,13 +20,13 @@ export default function CtaBand() {
 
         {/* CTA Button */}
         <div>
-          <a
-            href="tel:+94770000000"
+          <Link
+            href="/contact"
             className="inline-flex items-center gap-3 px-8 py-3.5 bg-[#581C24] hover:bg-[#431219] text-[#F5EBD8] font-abhaya text-lg font-semibold rounded-sm shadow-md transition-all duration-200 transform hover:-translate-y-0.5"
           >
             <PhoneCall className="w-5 h-5 text-[#E2C98F]" />
             <span>දැන් අමතන්න</span>
-          </a>
+          </Link>
         </div>
       </div>
     </section>

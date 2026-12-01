@@ -94,14 +94,12 @@ export default function ProductsSection() {
                   <span className="font-playfair font-semibold text-sm text-[#211D19]">
                     {item.price}
                   </span>
-                  <a
-                    href="https://wa.me/94771234567"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                  <Link
+                    href="/contact"
                     className="px-4 py-1.5 rounded border border-[#581C24] text-[#581C24] hover:bg-[#581C24] hover:text-white text-xs font-abhaya font-semibold transition-colors"
                   >
                     විමසන්න
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>
@@ -110,14 +108,12 @@ export default function ProductsSection() {
 
         {/* View All Button */}
         <div className="text-center">
-          <a
-            href="https://wa.me/94771234567?text=Hello!%20I%20would%20like%20to%20view%20all%20products."
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            href="/products"
             className="inline-flex items-center justify-center bg-[#581C24] hover:bg-[#3B0A11] text-[#F5EBD8] font-abhaya font-semibold text-base px-8 py-3 rounded border border-[#C6A15B]/60 transition-all shadow-md"
           >
             සියලු නිෂ්පාදන බලන්න
-          </a>
+          </Link>
         </div>
       </div>
     </section>

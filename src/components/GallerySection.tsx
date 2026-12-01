@@ -2,6 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { getAssetPath } from "@/lib/basePath";
 
 export default function GallerySection() {
@@ -129,12 +130,12 @@ export default function GallerySection() {
 
         {/* Bottom Button */}
         <div className="text-center">
-          <a
-            href="#contact"
+          <Link
+            href="/photos"
             className="inline-flex items-center justify-center bg-transparent hover:bg-[#C6A15B]/15 text-[#F5EBD8] font-abhaya font-semibold text-base px-8 py-3 rounded border border-[#C6A15B] transition-all"
           >
             සියලු ඡායාරූප බලන්න
-          </a>
+          </Link>
         </div>
       </div>
     </section>
