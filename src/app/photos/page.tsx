@@ -1,117 +1,166 @@
 "use client";
 
 import React, { useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { getAssetPath } from "@/lib/basePath";
 import Nav from "@/components/Nav";
 import FooterSection from "@/components/FooterSection";
 
-const galleryItems = [
+interface GalleryItem {
+  id: number;
+  titleSi: string;
+  titleEn: string;
+  category: string;
+  image: string;
+}
+
+const galleryItems: GalleryItem[] = [
   {
     id: 1,
-    titleSi: "වඩ්‍රයුදය ප්‍රධාන නිර්මාණය",
-    titleEn: "WADRUYUDAYA",
-    category: "WADRUYUDAYA",
-    image: "/images/figma/vajra_featured.png",
+    titleSi: "ඇතුගල්පුර ඔසු වෙද මැදුරේ යන්ත්‍ර ජීවම් කරන අවස්ථවක්",
+    titleEn: "SACRED BLESSING RITUAL",
+    category: "RITUALS & CEREMONIES",
+    image: "/images/gallery/gallery_01.jpg",
   },
   {
     id: 2,
-    titleSi: "හෙළ ඔසු නිෂ්පාදනය",
-    titleEn: "MEDICINE PREPARATION",
-    category: "MEDICINE PREPARATION",
-    image: "/images/hero_hela_wedakama.jpg",
+    titleSi: "ඇතුගල්පුර ඔසු වෙද මැදුරේ යන්ත්‍ර ජීවම් කරන අවස්ථවක්",
+    titleEn: "GOKKOLA ALTAR & CEREMONY",
+    category: "RITUALS & CEREMONIES",
+    image: "/images/gallery/gallery_02.jpg",
   },
   {
     id: 3,
-    titleSi: "ඇතුගල්පුර ආයතනික පරිශ්‍රය",
-    titleEn: "INSTITUTION",
-    category: "INSTITUTION",
-    image: "/images/figma/temple_tooth_kandy.jpg",
+    titleSi: "ඇතුගල්පුර ඔසු වෙද මැදුරේ යන්ත්‍ර ජීවම් කරන අවස්ථවක්",
+    titleEn: "TRADITIONAL HEALING RITUAL",
+    category: "RITUALS & CEREMONIES",
+    image: "/images/gallery/gallery_03.jpg",
   },
   {
     id: 4,
-    titleSi: "ස්වභාවික ඖෂධීය ද්‍රව්‍ය",
-    titleEn: "HERBAL INGREDIENTS",
-    category: "HERBAL INGREDIENTS",
-    image: "/images/herbal_ingredients_bags.jpg",
+    titleSi: "ඇතුගල්පුර ඔසු වෙද මැදුරේ යන්ත්‍ර ජීවම් කරන අවස්ථවක්",
+    titleEn: "COMMUNITY BLESSING SESSION",
+    category: "HEALING ENVIRONMENT",
+    image: "/images/gallery/gallery_04.jpg",
   },
   {
     id: 5,
-    titleSi: "උඩරට සාම්ප්‍රදායික කලා",
-    titleEn: "KANDYAN ARTWORK",
-    category: "KANDYAN ARTWORK",
-    image: "/images/kandyan_dancer_ritual.jpg",
+    titleSi: "ඇතුගල්පුර ඔසු වෙද මැදුරේ යන්ත්‍ර ජීවම් කරන අවස්ථවක්",
+    titleEn: "PAVILION RITUAL GATHERING",
+    category: "HEALING ENVIRONMENT",
+    image: "/images/gallery/gallery_05.jpg",
   },
   {
     id: 6,
-    titleSi: "සුවදායී පරිසරය හා පෙරහැර",
-    titleEn: "HEALING ENVIRONMENT",
-    category: "HEALING ENVIRONMENT",
-    image: "/images/figma/perahera_procession.png",
+    titleSi: "සුවඳ දූප ජීවම් කරන අවසථවක්",
+    titleEn: "SACRED INCENSE & OFFERINGS",
+    category: "RITUALS & CEREMONIES",
+    image: "/images/gallery/gallery_06.jpg",
   },
   {
     id: 7,
-    titleSi: "පුරාණ බිතුසිතුවම් කලාව",
-    titleEn: "KANDYAN WALL PAINTING",
-    category: "KANDYAN ARTWORK",
-    image: "/images/kandyan_dancer_ritual.jpg",
+    titleSi: "වද්‍රායුදය පිලිබද විමර්ශනාත්මක ගවේෂණය",
+    titleEn: "ANCIENT HERITAGE SITE",
+    category: "INSTITUTION",
+    image: "/images/gallery/gallery_07.jpg",
   },
   {
     id: 8,
-    titleSi: "වඩ්‍රයුදය සියුම් කැටයම්",
-    titleEn: "WADRUYUDAYA DETAIL",
-    category: "WADRUYUDAYA",
-    image: "/images/figma/vajra_featured.png",
+    titleSi: "වද්‍රායුදය පිලිබද විමර්ශනාත්මක ගවේෂණය",
+    titleEn: "HERITAGE LINEAGE PORTRAIT",
+    category: "INSTITUTION",
+    image: "/images/gallery/gallery_08.jpg",
   },
   {
     id: 9,
-    titleSi: "සාම්ප්‍රදායික ඖෂධ සකස් කිරීම",
-    titleEn: "HERBAL PREPARATION",
-    category: "MEDICINE PREPARATION",
-    image: "/images/figma/traditional_herbalist.jpg",
+    titleSi: "වද්‍රායුදය පිලිබද විමර්ශනාත්මක ගවේෂණය",
+    titleEn: "TRADITIONAL ATTIRE & HERITAGE",
+    category: "INSTITUTION",
+    image: "/images/gallery/gallery_09.jpg",
   },
   {
     id: 10,
-    titleSi: "පුස්කොළ පොත් ලේඛන",
-    titleEn: "OLA LEAF MANUSCRIPT",
-    category: "INSTITUTION",
-    image: "/images/figma/heritage_5_164.png",
+    titleSi: "ඇතුගල්පුර ඔසු වෙද මැදුරේ යන්ත්‍ර ජීවම් කරන අවස්ථවක්",
+    titleEn: "HANDCRAFTED GOKKOLA ART",
+    category: "KANDYAN ARTWORK",
+    image: "/images/gallery/gallery_10.jpg",
   },
   {
     id: 11,
-    titleSi: "ඓතිහාසික විහාර කලා",
-    titleEn: "TEMPLE ARTWORK",
-    category: "KANDYAN ARTWORK",
-    image: "/images/figma/temple_tooth_kandy.jpg",
+    titleSi: "සාම්ප්‍රදායික ඖෂධ සැකසීම",
+    titleEn: "HERBAL & SEED PREPARATION",
+    category: "MEDICINE PREPARATION",
+    image: "/images/gallery/gallery_11.jpg",
   },
   {
     id: 12,
-    titleSi: "සත්කාර කටයුතු",
-    titleEn: "ACTIVITIES",
+    titleSi: "ඇතුගල්පුර ඔසු වෙද මැදුරේ තෙල් ජීවම් කරන අවස්ථවක්",
+    titleEn: "SACRED SHRINE & DECOCTION",
+    category: "MEDICINE PREPARATION",
+    image: "/images/gallery/gallery_12.jpg",
+  },
+  {
+    id: 13,
+    titleSi: "මාධ්‍ය සාකච්ඡා හා දැනුම බෙදාගැනීම",
+    titleEn: "MEDIA & WISDOM SHARING",
+    category: "INSTITUTION",
+    image: "/images/gallery/gallery_13.jpg",
+  },
+  {
+    id: 14,
+    titleSi: "මහා සංඝරත්නයේ ආශිර්වාදය",
+    titleEn: "MONASTIC BLESSING & DIALOGUE",
     category: "HEALING ENVIRONMENT",
-    image: "/images/hero_hela_wedakama.jpg",
+    image: "/images/gallery/gallery_14.jpg",
+  },
+  {
+    id: 15,
+    titleSi: "ඇතුගල්පුර ඔසු වෙද මැදුරේ යන්ත්‍ර ජීවම් කරන අවස්ථවක්",
+    titleEn: "SACRED THREAD & OFFERINGS",
+    category: "RITUALS & CEREMONIES",
+    image: "/images/gallery/gallery_15.jpg",
   },
 ];
 
 const categories = [
   "ALL",
+  "RITUALS & CEREMONIES",
   "MEDICINE PREPARATION",
-  "HERBAL INGREDIENTS",
   "HEALING ENVIRONMENT",
   "KANDYAN ARTWORK",
-  "WADRUYUDAYA",
   "INSTITUTION",
 ];
 
 export default function PhotosPage() {
   const [selectedCat, setSelectedCat] = useState("ALL");
-  const [selectedPhoto, setSelectedPhoto] = useState<any>(null);
+  const [selectedPhoto, setSelectedPhoto] = useState<GalleryItem | null>(null);
 
   const filteredItems =
     selectedCat === "ALL"
       ? galleryItems
       : galleryItems.filter((i) => i.category === selectedCat);
+
+  const selectedIndex = selectedPhoto
+    ? filteredItems.findIndex((item) => item.id === selectedPhoto.id)
+    : -1;
+
+  const showPrevPhoto = (e: React.MouseEvent) => {
+    e.stopPropagation();
+    if (selectedIndex > 0) {
+      setSelectedPhoto(filteredItems[selectedIndex - 1]);
+    } else if (filteredItems.length > 0) {
+      setSelectedPhoto(filteredItems[filteredItems.length - 1]);
+    }
+  };
+
+  const showNextPhoto = (e: React.MouseEvent) => {
+    e.stopPropagation();
+    if (selectedIndex >= 0 && selectedIndex < filteredItems.length - 1) {
+      setSelectedPhoto(filteredItems[selectedIndex + 1]);
+    } else if (filteredItems.length > 0) {
+      setSelectedPhoto(filteredItems[0]);
+    }
+  };
 
   return (
     <div className="min-h-screen bg-[#211D19] text-[#F5EBD8] flex flex-col selection:bg-[#C6A15B] selection:text-[#211D19]">
@@ -164,11 +213,10 @@ export default function PhotosPage() {
               <button
                 key={cat}
                 onClick={() => setSelectedCat(cat)}
-                className={`px-4 py-2 rounded-full font-cinzel text-xs tracking-wider transition-all whitespace-nowrap ${
-                  selectedCat === cat
-                    ? "bg-[#C6A15B] text-[#211D19] font-bold shadow-md"
-                    : "bg-transparent text-[#F5EBD8]/70 hover:text-[#E2C98F] border border-[#C6A15B]/30"
-                }`}
+                className={`px-4 py-2 rounded-full font-cinzel text-xs tracking-wider transition-all whitespace-nowrap ${selectedCat === cat
+                  ? "bg-[#C6A15B] text-[#211D19] font-bold shadow-md"
+                  : "bg-transparent text-[#F5EBD8]/70 hover:text-[#E2C98F] border border-[#C6A15B]/30"
+                  }`}
               >
                 {cat}
               </button>
@@ -185,13 +233,13 @@ export default function PhotosPage() {
               <div
                 key={item.id}
                 onClick={() => setSelectedPhoto(item)}
-                className="group relative rounded-xl overflow-hidden bg-[#2A2420] border border-[#C6A15B]/40 shadow-xl cursor-pointer aspect-[4/3] transform hover:-translate-y-1 hover:border-[#E2C98F] transition-all duration-300"
+                className="group relative rounded-xl overflow-hidden bg-[#2A2420] border border-[#C6A15B]/40 shadow-xl cursor-pointer aspect-[4/5] transform hover:-translate-y-1 hover:border-[#E2C98F] transition-all duration-300"
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={getAssetPath(item.image)}
                   alt={item.titleEn}
-                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
 
                 {/* Dark Vignette Overlay on Hover */}
@@ -237,13 +285,31 @@ export default function PhotosPage() {
             >
               ✕
             </button>
-            <div className="relative aspect-video w-full bg-black">
+            <div className="relative h-[65vh] sm:h-[72vh] w-full bg-black flex items-center justify-center">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={getAssetPath(selectedPhoto.image)}
                 alt={selectedPhoto.titleEn}
                 className="w-full h-full object-contain"
               />
+              {filteredItems.length > 1 && (
+                <>
+                  <button
+                    onClick={showPrevPhoto}
+                    aria-label="Previous photo"
+                    className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#211D19]/80 border border-[#C6A15B]/50 text-[#E2C98F] hover:bg-[#C6A15B] hover:text-[#211D19] flex items-center justify-center text-lg transition-colors"
+                  >
+                    ‹
+                  </button>
+                  <button
+                    onClick={showNextPhoto}
+                    aria-label="Next photo"
+                    className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#211D19]/80 border border-[#C6A15B]/50 text-[#E2C98F] hover:bg-[#C6A15B] hover:text-[#211D19] flex items-center justify-center text-lg transition-colors"
+                  >
+                    ›
+                  </button>
+                </>
+              )}
             </div>
             <div className="p-6 bg-[#181411] flex items-center justify-between">
               <div>

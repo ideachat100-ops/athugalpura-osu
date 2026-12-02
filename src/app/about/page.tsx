@@ -95,9 +95,9 @@ export default function AboutPage() {
               <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-[#C6A15B]/50 max-w-[440px] w-full aspect-[4/5] bg-[#211D19]">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src={getAssetPath("/images/figma/traditional_herbalist.jpg")}
-                  alt="Traditional Herbalist Preparing Remedies"
-                  className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
+                  src={getAssetPath("/images/about_practitioner.jpg")}
+                  alt="Athugalpura Osu Traditional Practitioner"
+                  className="w-full h-full object-cover object-top transform hover:scale-105 transition-transform duration-700"
                 />
               </div>
             </div>

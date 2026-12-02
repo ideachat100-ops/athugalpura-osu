@@ -155,8 +155,8 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Right Column: Majestic Royal Elephant Logo */}
-          <div className="lg:col-span-5 flex flex-col items-center justify-center relative">
+          {/* Right Column: Majestic Royal Elephant Logo (hidden on mobile view) */}
+          <div className="hidden lg:flex lg:col-span-5 flex-col items-center justify-center relative">
             <div className="relative group p-4 flex flex-col items-center">
               {/* Soft gold halo glow behind elephant */}
               <div className="absolute inset-0 bg-[#C6A15B]/15 rounded-full blur-3xl -z-10 group-hover:bg-[#C6A15B]/25 transition-all duration-700" />
