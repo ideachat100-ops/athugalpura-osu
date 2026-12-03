@@ -122,8 +122,23 @@ export default function FooterSection() {
               CONTACT
             </h4>
             <div className="space-y-2.5 font-playfair text-sm text-[#F5EBD8]/85">
-              <p>Tel: +94 XX XXX XXXX</p>
-              <p>WhatsApp: +94 XX XXX XXXX</p>
+              <p>
+                Tel:{" "}
+                <a href="tel:+94768986981" className="hover:text-[#C6A15B] transition-colors">
+                  076 898 6981
+                </a>
+              </p>
+              <p>
+                WhatsApp:{" "}
+                <a
+                  href="https://wa.me/94768986981"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#C6A15B] transition-colors"
+                >
+                  +94 76 898 6981
+                </a>
+              </p>
               <p>
                 <a
                   href="mailto:info@athugalpuraosu.lk"
@@ -132,8 +147,8 @@ export default function FooterSection() {
                   info@athugalpuraosu.lk
                 </a>
               </p>
-              <p className="text-xs text-[#F5EBD8]/60 pt-1">
-                [Address placeholder], Sri Lanka
+              <p className="text-xs text-[#F5EBD8]/70 pt-1">
+                G92H+MCX, Maraluwawa, Kurunegala 60000, Sri Lanka
               </p>
             </div>
           </div>

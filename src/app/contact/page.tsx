@@ -174,7 +174,7 @@ export default function ContactPage() {
                       පණිවිඩය යවන්න
                     </button>
                     <a
-                      href="https://wa.me/94771234567?text=Hello%20Athugalpura%20Osu!%20I%20would%20like%20to%20send%20an%20enquiry."
+                      href="https://wa.me/94768986981?text=Hello%20Athugalpura%20Osu!%20I%20would%20like%20to%20send%20an%20enquiry."
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center justify-center bg-[#183A27] hover:bg-[#122B1E] text-white font-yaldevi font-medium text-base px-7 py-3.5 rounded shadow-lg transition-all"
@@ -201,13 +201,23 @@ export default function ContactPage() {
                 <div className="space-y-4 font-playfair text-sm text-[#F5EBD8]/90">
                   <div className="border-b border-[#C6A15B]/20 pb-3">
                     <span className="font-cinzel text-xs text-[#C6A15B] block mb-0.5">TELEPHONE</span>
-                    <p className="font-medium text-base text-[#F5EBD8]">+94 XX XXX XXXX / +94 XX XXX XXXX</p>
+                    <a
+                      href="tel:+94768986981"
+                      className="font-medium text-base text-[#E2C98F] hover:underline"
+                    >
+                      076 898 6981 / +94 76 898 6981
+                    </a>
                   </div>
 
                   <div className="border-b border-[#C6A15B]/20 pb-3">
                     <span className="font-cinzel text-xs text-[#C6A15B] block mb-0.5">WHATSAPP</span>
-                    <a href="https://wa.me/94771234567" className="text-base text-[#E2C98F] hover:underline">
-                      +94 XX XXX XXXX (tap to chat)
+                    <a
+                      href="https://wa.me/94768986981"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-base text-[#E2C98F] hover:underline"
+                    >
+                      +94 76 898 6981 (tap to chat)
                     </a>
                   </div>
 
@@ -220,8 +230,16 @@ export default function ContactPage() {
 
                   <div>
                     <span className="font-cinzel text-xs text-[#C6A15B] block mb-0.5">ADDRESS</span>
-                    <p className="text-base text-[#F5EBD8]">[Street / Road placeholder]</p>
-                    <p className="text-xs text-[#F5EBD8]/70">Athugalpura, Sri Lanka</p>
+                    <p className="text-base text-[#F5EBD8]">G92H+MCX, Maraluwawa</p>
+                    <p className="text-xs text-[#F5EBD8]/70">Kurunegala 60000, Sri Lanka</p>
+                    <a
+                      href="https://maps.app.goo.gl/3N8kfVWBRSgQACSy5"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-block mt-2 font-cinzel text-[11px] tracking-wider text-[#C6A15B] hover:text-[#E2C98F] underline"
+                    >
+                      OPEN IN GOOGLE MAPS ↗
+                    </a>
                   </div>
                 </div>
 
@@ -249,13 +267,20 @@ export default function ContactPage() {
                 {/* Social Links */}
                 <div className="pt-4 border-t border-[#C6A15B]/20 flex items-center gap-3">
                   <span className="font-cinzel text-xs text-[#C6A15B] tracking-wider uppercase">FOLLOW:</span>
-                  {["FB", "IG", "YT", "WA"].map((item) => (
+                  {[
+                    { label: "FB", href: "#" },
+                    { label: "IG", href: "#" },
+                    { label: "YT", href: "#" },
+                    { label: "WA", href: "https://wa.me/94768986981" },
+                  ].map((item) => (
                     <a
-                      key={item}
-                      href="#"
+                      key={item.label}
+                      href={item.href}
+                      target={item.href.startsWith("http") ? "_blank" : undefined}
+                      rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
                       className="w-8 h-8 rounded-full border border-[#C6A15B] flex items-center justify-center font-cinzel text-[11px] font-bold text-[#C6A15B] hover:bg-[#C6A15B] hover:text-[#211D19] transition-colors"
                     >
-                      {item}
+                      {item.label}
                     </a>
                   ))}
                 </div>
@@ -276,17 +301,29 @@ export default function ContactPage() {
               ස්ථානය
             </h2>
             <p className="font-playfair text-sm text-[#E2C98F] italic">
-              Visit Athugalpura Osu in the historic town of Athugalpura, Sri Lanka
+              Visit Athugalpura Osu at G92H+MCX, Maraluwawa, Kurunegala 60000, Sri Lanka
             </p>
           </div>
 
-          <div className="w-full h-[400px] rounded-2xl overflow-hidden border-2 border-[#C6A15B]/40 shadow-2xl relative bg-[#2A2420]">
+          <div className="w-full h-[420px] rounded-2xl overflow-hidden border-2 border-[#C6A15B]/40 shadow-2xl relative bg-[#2A2420]">
             <iframe
-              title="Athugalpura Osu Location"
-              src="https://maps.google.com/maps?q=Kurunegala,+Sri+Lanka&t=&z=13&ie=UTF8&iwloc=&output=embed"
-              className="w-full h-full border-0 filter contrast-110 grayscale-[30%]"
+              title="Athugalpura Osu Location - Maraluwawa, Kurunegala"
+              src="https://maps.google.com/maps?q=7.5016875,80.3785625&cid=6853523004812441658&z=16&output=embed"
+              className="w-full h-full border-0 filter contrast-110"
               loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
             />
+          </div>
+
+          <div className="mt-6 text-center">
+            <a
+              href="https://maps.app.goo.gl/3N8kfVWBRSgQACSy5"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center bg-[#C6A15B] hover:bg-[#E2C98F] text-[#211D19] font-cinzel font-bold text-xs tracking-widest uppercase px-7 py-3 rounded shadow-lg transition-all"
+            >
+              GET DIRECTIONS ON GOOGLE MAPS ↗
+            </a>
           </div>
         </div>
       </section>

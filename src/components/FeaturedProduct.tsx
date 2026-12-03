@@ -94,7 +94,7 @@ export default function FeaturedProduct() {
                 දැන් ඇණවුම් කරන්න
               </Link>
               <a
-                href="https://wa.me/94771234567?text=Hello%20Athugalpura%20Osu!%20I%20would%20like%20to%20inquire%20about%20Wadruyudaya%20via%20WhatsApp."
+                href="https://wa.me/94768986981?text=Hello%20Athugalpura%20Osu!%20I%20would%20like%20to%20inquire%20about%20Wadruyudaya%20via%20WhatsApp."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center bg-[#183A27] hover:bg-[#122B1E] text-white font-yaldevi font-bold text-sm px-7 py-3 rounded border border-[#183A27] transition-all duration-200 shadow"

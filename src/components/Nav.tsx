@@ -79,7 +79,7 @@ export default function Nav() {
         {/* Right CTA Button */}
         <div className="flex items-center gap-4">
           <a
-            href="https://wa.me/94771234567?text=Hello%20Athugalpura%20Osu!%20I%20would%20like%20to%20order."
+            href="https://wa.me/94768986981?text=Hello%20Athugalpura%20Osu!%20I%20would%20like%20to%20order."
             target="_blank"
             rel="noopener noreferrer"
             className="hidden sm:flex flex-col items-center justify-center bg-[#C6A15B] hover:bg-[#E2C98F] text-[#211D19] px-6 py-2 rounded border border-[#E2C98F] transition-all duration-200 shadow-md group"
@@ -124,7 +124,7 @@ export default function Nav() {
           })}
           <div className="pt-2">
             <a
-              href="https://wa.me/94771234567?text=Hello%20Athugalpura%20Osu!%20I%20would%20like%20to%20order."
+              href="https://wa.me/94768986981?text=Hello%20Athugalpura%20Osu!%20I%20would%20like%20to%20order."
               target="_blank"
               rel="noopener noreferrer"
               className="w-full flex items-center justify-center py-3 bg-[#C6A15B] text-[#211D19] font-abhaya font-bold text-lg rounded shadow"

@@ -293,7 +293,7 @@ export default function ServicesPage() {
                                 </p>
                               </div>
                               <a
-                                href="tel:+94770000000"
+                                href="tel:+94768986981"
                                 className="inline-flex items-center justify-center bg-[#581C24] hover:bg-[#431219] text-[#F5EBD8] font-abhaya font-bold text-lg px-8 py-3.5 rounded shadow-lg transition-all transform hover:-translate-y-0.5"
                               >
                                 දැන් අමතන්න
