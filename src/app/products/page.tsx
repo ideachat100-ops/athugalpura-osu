@@ -101,8 +101,17 @@ function ProductLotusEmblem() {
   );
 }
 
+const wadruyudayaGallery = [
+  { src: "/images/products/vajra_01.jpg", alt: "වඩ්‍රයුදය - Gold Detail" },
+  { src: "/images/products/vajra_02.jpg", alt: "වඩ්‍රයුදය - Brass Craft" },
+  { src: "/images/products/vajra_03.jpg", alt: "වඩ්‍රයුදය - Silver Edition" },
+  { src: "/images/products/vajra_04.jpg", alt: "වඩ්‍රයුදය - Ornate Silver" },
+];
+
+const mainVajraImage = "/images/products/vajra_main.jpg";
+
 export default function ProductsPage() {
-  const [activeTab, setActiveTab] = useState("all");
+  const [selectedImage, setSelectedImage] = useState(mainVajraImage);
 
   return (
     <div className="min-h-screen bg-[#211D19] text-[#F5EBD8] flex flex-col selection:bg-[#C6A15B] selection:text-[#211D19]">
@@ -156,24 +165,38 @@ export default function ProductsPage() {
               <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-[#C6A15B]/50 aspect-square bg-[#211D19]">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src={getAssetPath("/images/figma/vajra_featured.png")}
+                  src={getAssetPath(selectedImage)}
                   alt="වජ්‍රායුදය - Wadruyudaya"
-                  className="w-full h-full object-contain p-8 transform hover:scale-105 transition-transform duration-700"
+                  className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
                 />
               </div>
 
               {/* Thumbnails */}
               <div className="grid grid-cols-4 gap-4">
-                {["MAIN", "DETAIL 1", "DETAIL 2", "PACKAGING"].map((t, idx) => (
-                  <div
-                    key={t}
-                    className="aspect-square bg-[#211D19]/10 rounded-lg border border-[#C6A15B]/40 flex flex-col items-center justify-center cursor-pointer hover:border-[#C6A15B] transition-all p-2 text-center"
-                  >
-                    <span className="font-cinzel font-bold text-[10px] text-[#70513A] tracking-wider">
-                      {t}
-                    </span>
-                  </div>
-                ))}
+                {wadruyudayaGallery.map((thumb) => {
+                  const isSelected = selectedImage === thumb.src;
+                  return (
+                    <button
+                      type="button"
+                      key={thumb.src}
+                      onClick={() =>
+                        setSelectedImage(isSelected ? mainVajraImage : thumb.src)
+                      }
+                      className={`relative aspect-square rounded-lg overflow-hidden border-2 cursor-pointer transition-all group ${
+                        isSelected
+                          ? "border-[#C6A15B] ring-2 ring-[#C6A15B]/50 shadow-lg"
+                          : "border-[#C6A15B]/40 hover:border-[#C6A15B]"
+                      }`}
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={getAssetPath(thumb.src)}
+                        alt={thumb.alt}
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                      />
+                    </button>
+                  );
+                })}
               </div>
             </div>
 
