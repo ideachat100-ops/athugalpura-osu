@@ -13,30 +13,35 @@ const servicesList = [
     titleSi: "කේන්දර බැලීම",
     titleEn: "HOROSCOPE READING",
     desc: "Horoscope readings are conducted using traditional methods.",
+    image: "/images/services/service_01.jpg",
   },
   {
     num: "NO. 02",
     titleSi: "ඖෂධීය සත්කාර සේවා",
     titleEn: "TRADITIONAL HERBAL TREATMENT",
     desc: "Herbal preparations and guidance shared in the spirit of heritage practice.",
+    image: "/images/services/service_02.jpg",
   },
   {
     num: "NO. 03",
     titleSi: "මන්ත්‍ර ශාස්ත්‍ර සේවා",
     titleEn: "MANTHRA SHASTHRAYA SERVICES",
     desc: "Cultural mantra knowledge preserved and offered through the traditional lineage.",
+    image: "/images/services/service_03.jpg",
   },
   {
     num: "NO. 04",
     titleSi: "නැකත් පත්‍ර සැදීම",
     titleEn: "PREPARATION OF AUSPICIOUS TIME CHARTS",
     desc: "For wedding occasions",
+    image: "/images/services/service_04.jpg",
   },
   {
     num: "NO. 05",
     titleSi: "නිවස ආරක්ෂා කිරීම.",
     titleEn: "PROTECTING THE HOME.",
     desc: "Security measures for homes",
+    image: "/images/services/service_05.jpg",
   },
 ];
 
@@ -161,18 +166,16 @@ export default function ServicesPage() {
               {servicesList.map((s) => (
                 <div
                   key={s.num}
-                  className="rounded-xl overflow-hidden border border-[#C6A15B]/50 shadow-xl flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#E2C98F] hover:shadow-2xl"
+                  className="group rounded-xl overflow-hidden border border-[#C6A15B]/50 shadow-xl flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#E2C98F] hover:shadow-2xl"
                 >
-                        {/* Top Half of Card: Dark Green with gold emblem */}
-                        <div className="bg-[#183A27] text-[#F5EBD8] p-8 flex flex-col items-center justify-center text-center min-h-[160px] relative overflow-hidden border-b border-[#C6A15B]/30">
-                          <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(198,161,91,0.1),transparent_70%)]" />
-                          <LotusEmblem />
-                          <span className="font-cinzel font-bold text-xs text-[#C6A15B] tracking-widest uppercase mt-3">
-                            SERVICE ILLUSTRATION
-                          </span>
-                          <span className="font-playfair text-[12px] text-[#E2C98F]/80 italic mt-0.5">
-                            Kandyan-style artwork
-                          </span>
+                        {/* Top Half of Card: AI Generated Heritage Service Photo */}
+                        <div className="bg-[#183A27] aspect-[16/10] w-full relative overflow-hidden border-b border-[#C6A15B]/30">
+                          {/* eslint-disable-next-line @next/next/no-img-element */}
+                          <img
+                            src={getAssetPath(s.image)}
+                            alt={s.titleEn}
+                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                          />
                         </div>
 
                         {/* Bottom Half of Card: Clean Cream Background */}

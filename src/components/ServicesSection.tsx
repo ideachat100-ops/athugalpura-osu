@@ -9,18 +9,21 @@ const services = [
     titleSi: "හෙළ වෙදකම් උපදේශන",
     titleEn: "HELA WEDAKAMA CONSULTATION",
     desc: "Unhurried, respectful consultations rooted in traditional Sinhala medical knowledge.",
+    image: "/images/services/service_01.jpg",
   },
   {
     no: "NO. 02",
     titleSi: "ඖෂධීය සත්කාර සේවා",
     titleEn: "HERBAL TREATMENT SERVICES",
     desc: "Traditional herbal preparations and guidance, shared in the spirit of heritage practice.",
+    image: "/images/services/service_02.jpg",
   },
   {
     no: "NO. 03",
     titleSi: "මන්ත්‍ර ශාස්ත්‍ර සේවා",
     titleEn: "MANTHRA SHASTHRAYA",
     desc: "Cultural mantra knowledge preserved and offered through the traditional lineage.",
+    image: "/images/services/service_03.jpg",
   },
 ];
 
@@ -51,17 +54,16 @@ export default function ServicesSection() {
           {services.map((service) => (
             <div
               key={service.no}
-              className="rounded-xl overflow-hidden border border-[#C6A15B]/50 shadow-xl flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#E2C98F]"
+              className="group rounded-xl overflow-hidden border border-[#C6A15B]/50 shadow-xl flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:border-[#E2C98F]"
             >
-              {/* Top Half of Card: Dark Green with gold emblem */}
-              <div className="bg-[#122B1E] p-8 flex flex-col items-center justify-center text-center border-b border-[#C6A15B]/40 min-h-[170px]">
-                <span className="text-3xl text-[#C6A15B] mb-2">✦</span>
-                <span className="font-cinzel text-xs font-bold tracking-[0.15em] text-[#E2C98F] uppercase">
-                  SERVICE ILLUSTRATION
-                </span>
-                <span className="font-playfair text-xs text-[#F5EBD8]/70 italic mt-0.5">
-                  Kandyan-style artwork
-                </span>
+              {/* Top Half of Card: Heritage Service Photo */}
+              <div className="bg-[#122B1E] aspect-[16/10] w-full relative overflow-hidden border-b border-[#C6A15B]/40">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={getAssetPath(service.image)}
+                  alt={service.titleEn}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
               </div>
 
               {/* Bottom Half of Card: Warm Cream Container */}

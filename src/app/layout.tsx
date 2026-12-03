@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { getAssetPath } from "@/lib/basePath";
+import InitialLoader from "@/components/InitialLoader";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -17,8 +18,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="si" className="scroll-smooth">
+    <html lang="si" className="scroll-smooth" suppressHydrationWarning>
       <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{if(sessionStorage.getItem("athugalpura_intro_seen")==="1"){document.documentElement.dataset.loader="done"}}catch(e){}`,
+          }}
+        />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
@@ -27,6 +33,7 @@ export default function RootLayout({
         />
       </head>
       <body className="bg-[#211D19] text-[#F5EBD8] antialiased selection:bg-[#C6A15B]/30 selection:text-[#F5EBD8]">
+        <InitialLoader />
         {children}
       </body>
     </html>

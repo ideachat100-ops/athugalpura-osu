@@ -1,37 +1,10 @@
 "use client";
 
 import Link from "next/link";
+import { getAssetPath } from "@/lib/basePath";
+import { catalogProducts } from "@/data/products";
 
-const products = [
-  {
-    tag: "FEATURED · HERITAGE CREATION",
-    titleSi: "වජ්‍රායුදය",
-    titleEn: "WADRUYUDAYA",
-    desc: "The flagship traditional creation of Athugalpura Osu.",
-    price: "Rs. 0,000",
-  },
-  {
-    tag: "TRADITIONAL FORMULA",
-    titleSi: "ඖෂධීය තෙල",
-    titleEn: "HERBAL OIL",
-    desc: "Sample product — edit name, description and price.",
-    price: "Rs. 0,000",
-  },
-  {
-    tag: "TRADITIONAL FORMULA",
-    titleSi: "කසාය කට්ටලය",
-    titleEn: "KASHAYA BLEND",
-    desc: "Sample product — edit name, description and price.",
-    price: "Rs. 0,000",
-  },
-  {
-    tag: "TRADITIONAL FORMULA",
-    titleSi: "ඖෂධීය චූර්ණ",
-    titleEn: "HERBAL POWDER",
-    desc: "Sample product — edit name, description and price.",
-    price: "Rs. 0,000",
-  },
-];
+const featuredCatalogProducts = catalogProducts.slice(0, 4);
 
 export default function ProductsSection() {
   return (
@@ -57,27 +30,26 @@ export default function ProductsSection() {
 
         {/* 4 Product Cards Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 mb-14">
-          {products.map((item, idx) => (
+          {featuredCatalogProducts.map((item) => (
             <div
-              key={idx}
-              className="bg-[#FDFBF7] rounded-xl overflow-hidden border border-[#C6A15B]/40 shadow-lg flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl"
+              key={item.id}
+              className="group bg-[#FDFBF7] rounded-xl overflow-hidden border border-[#C6A15B]/40 shadow-lg flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl"
             >
-              {/* Card Photo Top Half: Maroon background with gold star */}
-              <div className="bg-[#4E121A] p-8 flex flex-col items-center justify-center text-center min-h-[190px] relative overflow-hidden">
-                <span className="text-4xl text-[#C6A15B]/80 mb-2">✦</span>
-                <span className="font-cinzel text-xs font-bold tracking-[0.15em] text-[#E2C98F] uppercase">
-                  PRODUCT PHOTO
-                </span>
-                <span className="font-playfair text-xs text-[#F5EBD8]/70 italic mt-0.5">
-                  Replace with product image
-                </span>
+              {/* Card Photo Top Half */}
+              <div className="relative aspect-[4/3] w-full bg-[#211D19] overflow-hidden border-b border-[#C6A15B]/30">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={getAssetPath(item.image)}
+                  alt={item.titleEn}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
               </div>
 
               {/* Card Details Bottom Half */}
               <div className="p-6 flex-1 flex flex-col justify-between">
                 <div>
                   <span className="font-cinzel text-[10px] text-[#70513A] tracking-wider uppercase block mb-1">
-                    {item.tag}
+                    {item.cat}
                   </span>
                   <h3 className="font-abhaya font-bold text-2xl text-[#581C24] leading-snug">
                     {item.titleSi}

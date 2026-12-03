@@ -105,3 +105,97 @@ body {
 .figma-lotus-divider::after {
   background: linear-gradient(90deg, #C6A15B, transparent);
 }
+
+/* First-visit Vajra Loading Animation */
+html[data-loader="done"] #initial-loader {
+  display: none !important;
+}
+
+@keyframes loaderSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes loaderSpinReverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes loaderHalo {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes vajraRotate {
+  0% {
+    opacity: 0;
+    transform: scale(0.85) rotate(0deg);
+  }
+  15% {
+    opacity: 1;
+    transform: scale(1) rotate(54deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(360deg);
+  }
+}
+
+@keyframes loaderText {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes loaderProgress {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+.animate-loader-spin {
+  animation: loaderSpin 8s linear infinite;
+}
+
+.animate-loader-spin-reverse {
+  animation: loaderSpinReverse 12s linear infinite;
+}
+
+.animate-loader-halo {
+  animation: loaderHalo 2.2s ease-in-out infinite;
+}
+
+.animate-vajra-rotate {
+  animation: vajraRotate 4s linear infinite;
+}
+
+.animate-loader-text {
+  animation: loaderText 0.8s ease-out 0.15s both;
+}
+
+.animate-loader-progress {
+  animation: loaderProgress 3.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}

@@ -1,105 +1,11 @@
 "use client";
 
 import React, { useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { getAssetPath } from "@/lib/basePath";
+import { catalogProducts } from "@/data/products";
 import Nav from "@/components/Nav";
 import FooterSection from "@/components/FooterSection";
-
-const allProducts = [
-  {
-    id: 1,
-    cat: "TRADITIONAL FORMULA",
-    titleSi: "ඇතුගල්පුර කුබෙර දූපය",
-    titleEn: "ATHUGALPURA KUBERA ISLAND",
-    desc: "Sample product — edit name, description and price.",
-    price: "Rs. 0,000",
-  },
-  {
-    id: 2,
-    cat: "TRADITIONAL FORMULA",
-    titleSi: "ඇස් වහා කටවහ දුරුකරන තෙම",
-    titleEn: "HE WHO REMOVES THE 'EVIL EYE' AND THE 'EVIL TONGUE'",
-    desc: "Sample product — edit name, description and price.",
-    price: "Rs. 0,000",
-  },
-  {
-    id: 3,
-    cat: "TRADITIONAL FORMULA",
-    titleSi: "කිලිහරිණය",
-    titleEn: "KILIHARINAYA",
-    desc: "Sample product — edit name, description and price.",
-    price: "Rs. 0,000",
-  },
-  {
-    id: 4,
-    cat: "TRADITIONAL FORMULA",
-    titleSi: "යක්ෂ භූත පහන් තෛලය",
-    titleEn: "YAKSHA BHUTHA LAMP OIL",
-    desc: "Sample product — edit name, description and price.",
-    price: "Rs. 0,000",
-  },
-  {
-    id: 5,
-    cat: "TRADITIONAL FORMULA",
-    titleSi: "බෝධි පූජා ඖෂධ මංජුසාව.",
-    titleEn: "BODHI PUJA MEDICINAL OFFERING CASKET",
-    desc: "Sample product — edit name, description and price.",
-    price: "Rs. 0,000",
-  },
-  {
-    id: 6,
-    cat: "TRADITIONAL FORMULA",
-    titleSi: "සුවඳ දුම් ද්‍රව්‍ය",
-    titleEn: "INCENSE & DHOOP",
-    desc: "Sample product — edit name, description and price.",
-    price: "Rs. 0,000",
-  },
-  {
-    id: 7,
-    cat: "TRADITIONAL FORMULA",
-    titleSi: "තෑගි කට්ටලය",
-    titleEn: "HERITAGE GIFT SET",
-    desc: "Sample product — edit name, description and price.",
-    price: "Rs. 0,000",
-  },
-  {
-    id: 8,
-    cat: "TRADITIONAL FORMULA",
-    titleSi: "ඇණවුම් මත",
-    titleEn: "MADE TO ORDER",
-    desc: "Sample product — edit name, description and price.",
-    price: "Rs. 0,000",
-  },
-];
-
-function ProductLotusEmblem() {
-  return (
-    <svg
-      width="42"
-      height="42"
-      viewBox="0 0 48 48"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      className="text-[#8B6B38] opacity-85"
-      aria-hidden="true"
-    >
-      <circle cx="24" cy="24" r="4" fill="currentColor" />
-      {Array.from({ length: 8 }).map((_, i) => (
-        <ellipse
-          key={i}
-          cx="24"
-          cy="11"
-          rx="3.4"
-          ry="8.2"
-          fill="currentColor"
-          transform={`rotate(${i * 45} 24 24)`}
-        />
-      ))}
-    </svg>
-  );
-}
 
 const wadruyudayaGallery = [
   { src: "/images/products/vajra_01.jpg", alt: "වඩ්‍රයුදය - Gold Detail" },
@@ -182,11 +88,10 @@ export default function ProductsPage() {
                       onClick={() =>
                         setSelectedImage(isSelected ? mainVajraImage : thumb.src)
                       }
-                      className={`relative aspect-square rounded-lg overflow-hidden border-2 cursor-pointer transition-all group ${
-                        isSelected
-                          ? "border-[#C6A15B] ring-2 ring-[#C6A15B]/50 shadow-lg"
-                          : "border-[#C6A15B]/40 hover:border-[#C6A15B]"
-                      }`}
+                      className={`relative aspect-square rounded-lg overflow-hidden border-2 cursor-pointer transition-all group ${isSelected
+                        ? "border-[#C6A15B] ring-2 ring-[#C6A15B]/50 shadow-lg"
+                        : "border-[#C6A15B]/40 hover:border-[#C6A15B]"
+                        }`}
                     >
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
@@ -216,7 +121,7 @@ export default function ProductsPage() {
               </div>
 
               <p className="font-playfair italic text-lg sm:text-xl text-[#70513A] leading-snug">
-                A traditional creation of Athugalpura Osu, offered with the dignity of Kandyan heritage.
+                පුරාණ ඉන්දියානු සහ හෙළ සම්ප්‍රදායන්හි ගෞරවයට පාත්‍ර වූ අසමසම ශක්තියේ සංකේතයක්; දියමන්තියක දැඩි බවත්, අකුණක වේගවත් බවත් කැටි කරගත් අපරාජිත බලයේ ප්‍රතිමූර්තියකි.
               </p>
 
               <div className="h-[1px] w-24 bg-[#C6A15B]" />
@@ -229,23 +134,23 @@ export default function ProductsPage() {
               <ul className="space-y-3 font-playfair text-sm sm:text-base text-[#211D19]/90">
                 <li className="flex items-center gap-3">
                   <span className="text-[#C6A15B] text-lg">✦</span>
-                  <span>Prepared in the traditional Hela Wedakama manner</span>
+                  <span>විශ්වීය බ්ලය ඔබ වටා කෙන්ද්‍ර වේ</span>
                 </li>
                 <li className="flex items-center gap-3">
                   <span className="text-[#C6A15B] text-lg">✦</span>
-                  <span>Heritage-inspired presentation and packaging</span>
+                  <span>බලය පාලනය කිරීමේ සුවිශේෂී හැකියාව ඇතිවේ.</span>
                 </li>
                 <li className="flex items-center gap-3">
                   <span className="text-[#C6A15B] text-lg">✦</span>
-                  <span>Guidance shared by experienced practitioners</span>
+                  <span>දේව අශිර්වාදය ලැබෙයි.</span>
                 </li>
                 <li className="flex items-center gap-3">
                   <span className="text-[#C6A15B] text-lg">✦</span>
-                  <span>Made with respect for ancestral knowledge</span>
+                  <span>බොහෝ දෙනා අතර කැපී පෙනෙයි.</span>
                 </li>
                 <li className="flex items-center gap-3">
                   <span className="text-[#C6A15B] text-lg">✦</span>
-                  <span>Honest information — no exaggerated claims</span>
+                  <span>අමනුශ්‍ය දොෂ විනාශවේ.</span>
                 </li>
               </ul>
 
@@ -318,20 +223,19 @@ export default function ProductsPage() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7">
-            {allProducts.map((p) => (
+            {catalogProducts.map((p) => (
               <div
                 key={p.id}
-                className="bg-[#FAF6EF] border border-[#C6A15B]/40 rounded-lg overflow-hidden flex flex-col justify-between shadow-lg hover:border-[#C6A15B] hover:-translate-y-1 transition-all duration-300"
+                className="group bg-[#FAF6EF] border border-[#C6A15B]/40 rounded-lg overflow-hidden flex flex-col justify-between shadow-lg hover:border-[#C6A15B] hover:-translate-y-1 transition-all duration-300"
               >
-                {/* Top Half: Deep Maroon Placeholder Box matching Figma */}
-                <div className="bg-[#4B0E17] p-8 flex flex-col items-center justify-center text-center min-h-[195px] relative overflow-hidden">
-                  <ProductLotusEmblem />
-                  <span className="font-cinzel text-[11px] font-bold tracking-[0.16em] text-[#D8B979] uppercase mt-3">
-                    PRODUCT PHOTO
-                  </span>
-                  <span className="font-playfair text-xs text-[#F5EBD8]/65 italic mt-0.5">
-                    Replace with product image
-                  </span>
+                {/* Top Half: AI Generated Heritage Studio Photo */}
+                <div className="relative aspect-[4/3] w-full bg-[#211D19] overflow-hidden border-b border-[#C6A15B]/30">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={getAssetPath(p.image)}
+                    alt={p.titleEn}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
                 </div>
 
                 {/* Bottom Half: Details */}
