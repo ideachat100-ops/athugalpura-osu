@@ -32,7 +32,7 @@ export default function TestimonialsSection() {
         />
         <div className="w-full min-h-[200px]">
           <div
-            className="elfsight-app-665779f3-7714-4b9c-ba7e-429554addc38"
+            className="elfsight-app-966a8f34-cef9-4871-b99f-24ae2ac553cf"
             data-elfsight-app-lazy
           />
         </div>
