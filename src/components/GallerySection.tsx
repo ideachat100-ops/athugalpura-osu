@@ -1,7 +1,6 @@
 "use client";
 
 import React from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { getAssetPath } from "@/lib/basePath";
 
@@ -40,104 +39,119 @@ export default function GallerySection() {
           </div>
         </div>
 
-        {/* Gallery Grid with authentic photography */}
+        {/* Gallery Grid with authentic Gallery photos */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-12">
           {/* Large Left Featured Box (6 cols) */}
-          <div className="lg:col-span-6 rounded-xl border border-[#C6A15B]/40 bg-[#211D19] relative overflow-hidden min-h-[380px] shadow-xl group hover:border-[#E2C98F] transition-all flex flex-col justify-end p-8">
+          <Link
+            href="/photos"
+            className="lg:col-span-6 rounded-xl border border-[#C6A15B]/40 bg-[#211D19] relative overflow-hidden min-h-[380px] lg:min-h-[440px] shadow-xl group hover:border-[#E2C98F] transition-all flex flex-col justify-end p-8"
+          >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={getAssetPath("/images/figma/vajra_featured.png")}
-              alt="Wadruyudaya Sacred Product"
-              className="absolute inset-0 w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-700"
+              src={getAssetPath("/images/gallery/gallery_01.jpg")}
+              alt="ඇතුගල්පුර ඔසු වෙද මැදුරේ යන්ත්‍ර ජීවම් කරන අවස්ථවක්"
+              className="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#211D19] via-[#211D19]/30 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#211D19] via-[#211D19]/35 to-transparent" />
             <div className="relative z-10">
-              <span className="font-cinzel font-bold text-base text-[#F5EBD8] tracking-widest uppercase block">
-                WADRUYUDAYA PRODUCT
+              <span className="font-cinzel font-bold text-xs sm:text-sm text-[#C6A15B] tracking-widest uppercase block">
+                RITUALS &amp; CEREMONIES
               </span>
-              <span className="font-playfair text-xs text-[#E2C98F] italic mt-1 block">
-                Sacred Vajra Product Craftsmanship
+              <span className="font-abhaya font-bold text-xl sm:text-2xl text-[#F5EBD8] mt-1 block leading-snug">
+                ඇතුගල්පුර ඔසු වෙද මැදුරේ යන්ත්‍ර ජීවම් කරන අවස්ථවක්
               </span>
             </div>
-          </div>
+          </Link>
 
           {/* 4 Smaller Boxes (6 cols in 2x2 grid) */}
           <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-6">
-            {/* 1. Medicine Preparation */}
-            <div className="rounded-xl border border-[#C6A15B]/40 bg-[#211D19] relative overflow-hidden min-h-[180px] shadow-md group hover:border-[#E2C98F] transition-all flex flex-col justify-end p-5">
+            {/* 1. Sacred Incense & Offerings */}
+            <Link
+              href="/photos"
+              className="rounded-xl border border-[#C6A15B]/40 bg-[#211D19] relative overflow-hidden min-h-[205px] shadow-md group hover:border-[#E2C98F] transition-all flex flex-col justify-end p-5"
+            >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={getAssetPath("/images/hero_hela_wedakama.jpg")}
-                alt="Medicine Preparation"
-                className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                src={getAssetPath("/images/gallery/gallery_06.jpg")}
+                alt="සුවඳ දූප ජීවම් කරන අවසථවක්"
+                className="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#211D19] via-[#211D19]/50 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#211D19] via-[#211D19]/45 to-transparent" />
               <div className="relative z-10">
-                <span className="font-cinzel font-bold text-xs text-[#F5EBD8] tracking-widest uppercase block">
+                <span className="font-cinzel font-bold text-[11px] text-[#C6A15B] tracking-widest uppercase block">
+                  SACRED INCENSE &amp; OFFERINGS
+                </span>
+                <span className="font-yaldevi text-xs text-[#F5EBD8] block mt-0.5 leading-snug">
+                  සුවඳ දූප ජීවම් කරන අවසථවක්
+                </span>
+              </div>
+            </Link>
+
+            {/* 2. Heritage Lineage Research */}
+            <Link
+              href="/photos"
+              className="rounded-xl border border-[#C6A15B]/40 bg-[#211D19] relative overflow-hidden min-h-[205px] shadow-md group hover:border-[#E2C98F] transition-all flex flex-col justify-end p-5"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={getAssetPath("/images/gallery/gallery_08.jpg")}
+                alt="වද්‍රායුදය පිලිබද විමර්ශනාත්මක ගවේෂණය"
+                className="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#211D19] via-[#211D19]/45 to-transparent" />
+              <div className="relative z-10">
+                <span className="font-cinzel font-bold text-[11px] text-[#C6A15B] tracking-widest uppercase block">
+                  HERITAGE LINEAGE
+                </span>
+                <span className="font-yaldevi text-xs text-[#F5EBD8] block mt-0.5 leading-snug">
+                  වද්‍රායුදය පිලිබද විමර්ශනාත්මක ගවේෂණය
+                </span>
+              </div>
+            </Link>
+
+            {/* 3. Sacred Shrine & Decoction */}
+            <Link
+              href="/photos"
+              className="rounded-xl border border-[#C6A15B]/40 bg-[#211D19] relative overflow-hidden min-h-[205px] shadow-md group hover:border-[#E2C98F] transition-all flex flex-col justify-end p-5"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={getAssetPath("/images/gallery/gallery_12.jpg")}
+                alt="ඇතුගල්පුර ඔසු වෙද මැදුරේ තෙල් ජීවම් කරන අවස්ථවක්"
+                className="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#211D19] via-[#211D19]/45 to-transparent" />
+              <div className="relative z-10">
+                <span className="font-cinzel font-bold text-[11px] text-[#C6A15B] tracking-widest uppercase block">
                   MEDICINE PREPARATION
                 </span>
-                <span className="font-yaldevi text-[11px] text-[#E2C98F] block">
-                  හෙළ ඔසු නිෂ්පාදනය
+                <span className="font-yaldevi text-xs text-[#F5EBD8] block mt-0.5 leading-snug">
+                  ඇතුගල්පුර ඔසු වෙද මැදුරේ තෙල් ජීවම් කරන අවස්ථවක්
                 </span>
               </div>
-            </div>
+            </Link>
 
-            {/* 2. Herbal Ingredients */}
-            <div className="rounded-xl border border-[#C6A15B]/40 bg-[#211D19] relative overflow-hidden min-h-[180px] shadow-md group hover:border-[#E2C98F] transition-all flex flex-col justify-end p-5">
+            {/* 4. Monastic Blessing & Dialogue */}
+            <Link
+              href="/photos"
+              className="rounded-xl border border-[#C6A15B]/40 bg-[#211D19] relative overflow-hidden min-h-[205px] shadow-md group hover:border-[#E2C98F] transition-all flex flex-col justify-end p-5"
+            >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={getAssetPath("/images/herbal_ingredients_bags.jpg")}
-                alt="Herbal Ingredients"
-                className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                src={getAssetPath("/images/gallery/gallery_14.jpg")}
+                alt="මහා සංඝරත්නයේ ආශිර්වාදය"
+                className="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#211D19] via-[#211D19]/50 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#211D19] via-[#211D19]/45 to-transparent" />
               <div className="relative z-10">
-                <span className="font-cinzel font-bold text-xs text-[#F5EBD8] tracking-widest uppercase block">
-                  HERBAL INGREDIENTS
-                </span>
-                <span className="font-yaldevi text-[11px] text-[#E2C98F] block">
-                  ස්වාභාවික ඖෂධීය ද්‍රව්‍ය
-                </span>
-              </div>
-            </div>
-
-            {/* 3. Healing Environment */}
-            <div className="rounded-xl border border-[#C6A15B]/40 bg-[#211D19] relative overflow-hidden min-h-[180px] shadow-md group hover:border-[#E2C98F] transition-all flex flex-col justify-end p-5">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={getAssetPath("/images/figma/perahera_procession.png")}
-                alt="Kandyan Esala Procession"
-                className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#211D19] via-[#211D19]/50 to-transparent" />
-              <div className="relative z-10">
-                <span className="font-cinzel font-bold text-xs text-[#F5EBD8] tracking-widest uppercase block">
+                <span className="font-cinzel font-bold text-[11px] text-[#C6A15B] tracking-widest uppercase block">
                   HEALING ENVIRONMENT
                 </span>
-                <span className="font-yaldevi text-[11px] text-[#E2C98F] block">
-                  සුවදායී පරිසරය
+                <span className="font-yaldevi text-xs text-[#F5EBD8] block mt-0.5 leading-snug">
+                  මහා සංඝරත්නයේ ආශිර්වාදය
                 </span>
               </div>
-            </div>
-
-            {/* 4. Kandyan Artwork & Ritual */}
-            <div className="rounded-xl border border-[#C6A15B]/40 bg-[#211D19] relative overflow-hidden min-h-[180px] shadow-md group hover:border-[#E2C98F] transition-all flex flex-col justify-end p-5">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={getAssetPath("/images/kandyan_dancer_ritual.jpg")}
-                alt="Kandyan Artwork"
-                className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#211D19] via-[#211D19]/50 to-transparent" />
-              <div className="relative z-10">
-                <span className="font-cinzel font-bold text-xs text-[#F5EBD8] tracking-widest uppercase block">
-                  KANDYAN ARTWORK
-                </span>
-                <span className="font-yaldevi text-[11px] text-[#E2C98F] block">
-                  උඩරට සාම්ප්‍රදායික කලා
-                </span>
-              </div>
-            </div>
+            </Link>
           </div>
         </div>
 
