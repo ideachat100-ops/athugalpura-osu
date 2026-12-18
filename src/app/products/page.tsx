@@ -3,7 +3,10 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { getAssetPath } from "@/lib/basePath";
-import { catalogProducts } from "@/data/products";
+import { catalogProducts, sacredOils, type CatalogProduct } from "@/data/products";
+import CatalogProductCard from "@/components/CatalogProductCard";
+import ProductDetailModal from "@/components/ProductDetailModal";
+import VajrayudayaHistoryPanel from "@/components/VajrayudayaHistoryPanel";
 import Nav from "@/components/Nav";
 import FooterSection from "@/components/FooterSection";
 
@@ -18,6 +21,7 @@ const mainVajraImage = "/images/products/vajra_main.jpg";
 
 export default function ProductsPage() {
   const [selectedImage, setSelectedImage] = useState(mainVajraImage);
+  const [selectedProduct, setSelectedProduct] = useState<CatalogProduct | null>(null);
 
   return (
     <div className="min-h-screen bg-[#211D19] text-[#F5EBD8] flex flex-col selection:bg-[#C6A15B] selection:text-[#211D19]">
@@ -199,6 +203,9 @@ export default function ProductsPage() {
               </p>
             </div>
           </div>
+
+          {/* Vajrayudaya History & Archaeological Context */}
+          <VajrayudayaHistoryPanel />
         </div>
       </section>
 
@@ -224,54 +231,53 @@ export default function ProductsPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7">
             {catalogProducts.map((p) => (
-              <div
+              <CatalogProductCard
                 key={p.id}
-                className="group bg-[#FAF6EF] border border-[#C6A15B]/40 rounded-lg overflow-hidden flex flex-col justify-between shadow-lg hover:border-[#C6A15B] hover:-translate-y-1 transition-all duration-300"
-              >
-                {/* Top Half: AI Generated Heritage Studio Photo */}
-                <div className="relative aspect-[4/3] w-full bg-[#211D19] overflow-hidden border-b border-[#C6A15B]/30">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={getAssetPath(p.image)}
-                    alt={p.titleEn}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                </div>
-
-                {/* Bottom Half: Details */}
-                <div className="p-6 flex-1 flex flex-col justify-between space-y-5">
-                  <div>
-                    <span className="font-cinzel font-semibold text-[10px] text-[#70513A] tracking-[0.15em] uppercase block mb-1.5">
-                      {p.cat}
-                    </span>
-                    <h3 className="font-abhaya font-bold text-xl sm:text-[22px] text-[#581C24] leading-snug">
-                      {p.titleSi}
-                    </h3>
-                    <span className="font-cinzel font-bold text-[11px] text-[#211D19] tracking-wider block uppercase mt-1 leading-snug">
-                      {p.titleEn}
-                    </span>
-                    <p className="font-playfair text-xs text-[#70513A] leading-relaxed mt-3">
-                      {p.desc}
-                    </p>
-                  </div>
-
-                  <div className="pt-3.5 border-t border-[#C6A15B]/30 flex items-center justify-between">
-                    <span className="font-playfair font-semibold text-sm text-[#211D19]">
-                      {p.price}
-                    </span>
-                    <Link
-                      href="/contact"
-                      className="px-4 py-1.5 rounded border border-[#581C24] text-[#581C24] hover:bg-[#581C24] hover:text-[#F5EBD8] font-abhaya font-semibold text-xs transition-colors"
-                    >
-                      විමසන්න
-                    </Link>
-                  </div>
-                </div>
-              </div>
+                product={p}
+                onShowDetails={setSelectedProduct}
+              />
             ))}
           </div>
         </div>
       </section>
+
+      {/* 4. Traditional Oils Section (තෙල් වර්ග) */}
+      <section className="bg-[#211D19] text-[#F5EBD8] py-20 lg:py-28 border-t border-[#C6A15B]/30" id="oils">
+        <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
+          <div className="text-center max-w-2xl mx-auto mb-16 space-y-3">
+            <span className="font-cinzel text-xs tracking-[0.25em] text-[#C6A15B] uppercase block">
+              SACRED TRADITIONAL OILS
+            </span>
+            <h2 className="font-abhaya font-extrabold text-4xl sm:text-5xl text-[#F5EBD8]">
+              තෙල් වර්ග
+            </h2>
+            <p className="font-playfair text-lg text-[#E2C98F] italic">
+              Rare ancestral oils prepared according to traditional Hela Wedakama &amp; Manthra Shasthraya
+            </p>
+            <div className="flex items-center justify-center gap-3 pt-1">
+              <div className="h-[1px] w-16 bg-gradient-to-r from-transparent to-[#C6A15B]" />
+              <span className="text-[#C6A15B] text-sm">✦</span>
+              <div className="h-[1px] w-16 bg-gradient-to-l from-transparent to-[#C6A15B]" />
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7">
+            {sacredOils.map((oil) => (
+              <CatalogProductCard
+                key={oil.id}
+                product={oil}
+                onShowDetails={setSelectedProduct}
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Product Detail Popup Modal */}
+      <ProductDetailModal
+        product={selectedProduct}
+        onClose={() => setSelectedProduct(null)}
+      />
 
       {/* 4. CTA Band */}
       <section className="bg-[#C6A15B] text-[#211D19] py-14">

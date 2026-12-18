@@ -6,6 +6,7 @@ export interface CatalogProduct {
   desc: string;
   price: string;
   image: string;
+  detailImage?: string;
 }
 
 export const catalogProducts: CatalogProduct[] = [
@@ -17,6 +18,7 @@ export const catalogProducts: CatalogProduct[] = [
     desc: "Sample product — edit name, description and price.",
     price: "Rs. 0,000",
     image: "/images/products/catalog_01.jpg",
+    detailImage: "/images/products/detail_01.jpg",
   },
   {
     id: 2,
@@ -26,6 +28,7 @@ export const catalogProducts: CatalogProduct[] = [
     desc: "Sample product — edit name, description and price.",
     price: "Rs. 0,000",
     image: "/images/products/catalog_02.jpg",
+    detailImage: "/images/products/detail_02.jpg",
   },
   {
     id: 3,
@@ -35,6 +38,7 @@ export const catalogProducts: CatalogProduct[] = [
     desc: "Sample product — edit name, description and price.",
     price: "Rs. 0,000",
     image: "/images/products/catalog_03.jpg",
+    detailImage: "/images/products/detail_03.jpg",
   },
   {
     id: 4,
@@ -44,6 +48,7 @@ export const catalogProducts: CatalogProduct[] = [
     desc: "Sample product — edit name, description and price.",
     price: "Rs. 0,000",
     image: "/images/products/catalog_04.jpg",
+    detailImage: "/images/products/detail_04.jpg",
   },
   {
     id: 5,
@@ -53,6 +58,7 @@ export const catalogProducts: CatalogProduct[] = [
     desc: "Sample product — edit name, description and price.",
     price: "Rs. 0,000",
     image: "/images/products/catalog_05.jpg",
+    detailImage: "/images/products/detail_05.jpg",
   },
   {
     id: 6,
@@ -80,5 +86,125 @@ export const catalogProducts: CatalogProduct[] = [
     desc: "Sample product — edit name, description and price.",
     price: "Rs. 0,000",
     image: "/images/products/catalog_08.jpg",
+  },
+];
+
+export const sacredOils: CatalogProduct[] = [
+  {
+    id: 101,
+    cat: "SACRED TRADITIONAL OIL",
+    titleSi: "රාජතරණ්ගනී තෛලය",
+    titleEn: "RAJATHARANGANI THAILAYA",
+    desc: "Traditional royal herbal oil crafted with authentic Kandyan lineage methods.",
+    price: "Rs. 0,000",
+    image: "/images/products/oil_01.jpg",
+  },
+  {
+    id: 102,
+    cat: "SACRED TRADITIONAL OIL",
+    titleSi: "හෙනරාජ තෛලය",
+    titleEn: "HENARAJA THAILAYA",
+    desc: "Classical indigenous oil formulated from ancient Hela Wedakama prescriptions.",
+    price: "Rs. 0,000",
+    image: "/images/products/oil_02.jpg",
+  },
+  {
+    id: 103,
+    cat: "SACRED TRADITIONAL OIL",
+    titleSi: "විජය රාජ තෛලය",
+    titleEn: "VIJAYA RAJA THAILAYA",
+    desc: "Rare traditional preparation compounded according to palm-leaf manuscripts.",
+    price: "Rs. 0,000",
+    image: "/images/products/oil_03.jpg",
+  },
+  {
+    id: 104,
+    cat: "SACRED TRADITIONAL OIL",
+    titleSi: "ඉරුදපන තෛලය",
+    titleEn: "IRUDAPANA THAILAYA",
+    desc: "Herbal infusion prepared at auspicious hours with pure botanical extracts.",
+    price: "Rs. 0,000",
+    image: "/images/products/oil_04.jpg",
+  },
+  {
+    id: 105,
+    cat: "SACRED TRADITIONAL OIL",
+    titleSi: "මහා හස්ථි රාජ තෙල",
+    titleEn: "MAHA HASTHI RAJA THELA",
+    desc: "Powerful traditional oil blend curated with inherited family lineage discipline.",
+    price: "Rs. 0,000",
+    image: "/images/products/oil_05.jpg",
+  },
+  {
+    id: 106,
+    cat: "SACRED TRADITIONAL OIL",
+    titleSi: "මහා තෛයෝරු තෛලය",
+    titleEn: "MAHA THAIYORU THAILAYA",
+    desc: "Classical multi-herb decoction oil prepared with natural forest botanicals.",
+    price: "Rs. 0,000",
+    image: "/images/products/oil_06.jpg",
+  },
+  {
+    id: 107,
+    cat: "SACRED TRADITIONAL OIL",
+    titleSi: "මහා සරස්වතී තෛලය",
+    titleEn: "MAHA SARASWATHI THAILAYA",
+    desc: "Traditional scholarly herbal oil cherished in ancestral Sinhala wisdom.",
+    price: "Rs. 0,000",
+    image: "/images/products/oil_07.jpg",
+  },
+  {
+    id: 108,
+    cat: "SACRED TRADITIONAL OIL",
+    titleSi: "මහා යක්ෂ භූත තෛලය",
+    titleEn: "MAHA YAKSHA BHUTHA THAILAYA",
+    desc: "Sacred protective preparation compounded with revered ritual oils and herbs.",
+    price: "Rs. 0,000",
+    image: "/images/products/oil_08.jpg",
+  },
+  {
+    id: 109,
+    cat: "SACRED TRADITIONAL OIL",
+    titleSi: "විනරාජ තෛලය",
+    titleEn: "VINARAJA THAILAYA",
+    desc: "Traditional protective herbal formulation prepared through ancient lineage rituals.",
+    price: "Rs. 0,000",
+    image: "/images/products/oil_09.jpg",
+  },
+  {
+    id: 110,
+    cat: "SACRED TRADITIONAL OIL",
+    titleSi: "මහා පිල්ලිරාජ තෛලය",
+    titleEn: "MAHA PILLIRAJA THAILAYA",
+    desc: "Rare traditional oil formulated with strict observance of ancestral practices.",
+    price: "Rs. 0,000",
+    image: "/images/products/oil_10.jpg",
+  },
+  {
+    id: 111,
+    cat: "SACRED TRADITIONAL OIL",
+    titleSi: "මහා වෙසමුණී රාජ තෛලය",
+    titleEn: "MAHA WESAMUNI RAJA THAILAYA",
+    desc: "Royal-lineage sacred oil crafted with rare medicinal roots and aromatics.",
+    price: "Rs. 0,000",
+    image: "/images/products/oil_11.jpg",
+  },
+  {
+    id: 112,
+    cat: "SACRED TRADITIONAL OIL",
+    titleSi: "මාතාංගේෂ්වරී රාජ වශී තෛලය",
+    titleEn: "MATHANGESHWARI RAJA WASHEE THAILAYA",
+    desc: "Fragrant traditional aromatic oil prepared with sacred floral and herbal extracts.",
+    price: "Rs. 0,000",
+    image: "/images/products/oil_12.jpg",
+  },
+  {
+    id: 113,
+    cat: "SACRED TRADITIONAL OIL",
+    titleSi: "දිවිය රාජ තෛලය",
+    titleEn: "DIVIYA RAJA THAILAYA",
+    desc: "Authentic indigenous oil crafted with wild medicinal roots and lineage care.",
+    price: "Rs. 0,000",
+    image: "/images/products/oil_13.jpg",
   },
 ];

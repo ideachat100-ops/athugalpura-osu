@@ -29,7 +29,7 @@ export default function HeritageSection() {
 
             {/* English Subtitle */}
             <p className="font-playfair italic text-xl sm:text-2xl text-[#70513A] leading-snug">
-              Rooted in the Kandyan era, carried forward with care.
+              පාරම්පරිකව පැවත එන ශාස්ත්‍රීය හැකියාව සහා ඝවේශණාත්මක සොයාගැනීම් තුලින් තහවුරු කරගැත් පුරාණ වත් පිලිවෙත් චාරිත්‍ර වාරිත්‍ර නිසිලෙස ආරක්ෂා කොට සමාජයේ ඇති ගැටලු වලට අවැසි විසදිම් සදහා ගුප්ත විද්‍යාතමකව සත්කාර කිරීම අපගේ උරුමයෙන් සහා ගවේෂණාත්මක නිගමනයන්ගෙන් අප ලද උරුමයයි.
             </p>
 
             {/* Ornamental Lotus Divider */}
@@ -41,10 +41,7 @@ export default function HeritageSection() {
 
             {/* Description Body Paragraph */}
             <p className="font-playfair text-base sm:text-[17px] text-[#211D19] leading-relaxed max-w-xl">
-              For generations, the knowledge of Hela Wedakama has been passed from
-              teacher to student. Athugalpura Osu continues that lineage — honouring
-              the herbs, the rituals and the artistry that shaped Sri Lanka’s royal
-              healing traditions.
+              වසර තුන්සීයක ලිඛිත ඉතිහාසයකට උරුමකම් කියන පුස්කොළ පොත් සහා මූලාශ්‍ර කරුණූ තුලින් ප්‍රතිනිර්මාණය කරන ලද ගුප්ත විද්‍යාත්මක නිෂ්පාදන අපගේ ඉතිහාසය පිලිබද ශාක්ෂි දරයි.
             </p>
 
             {/* 3 Stats Highlights */}

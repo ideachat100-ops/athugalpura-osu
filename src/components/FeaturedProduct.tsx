@@ -52,38 +52,49 @@ export default function FeaturedProduct() {
 
             {/* Description Paragraph */}
             <p className="font-playfair text-base sm:text-[17px] text-[#70513A] leading-relaxed max-w-xl">
-              A revered traditional creation of Athugalpura Osu, prepared within the Hela Wedakama tradition and presented with the dignity of Kandyan-era craftsmanship.
+              පුරාණ ඉන්දියානු සහ හෙළ සම්ප්‍රදායන්හි ගෞරවයට පාත්‍ර වූ අසමසම ශක්තියේ සංකේතයක්; දියමන්තියක දැඩි බවත්, අකුණක වේගවත් බවත් කැටි කරගත් අපරාජිත බලයේ ප්‍රතිමූර්තියකි
             </p>
 
             {/* 4 Sacred Bullet Points */}
             <ul className="space-y-3 font-yaldevi text-sm sm:text-base text-[#211D19]/90 max-w-xl">
               <li className="flex items-start gap-3">
                 <span className="text-[#C6A15B] text-sm mt-0.5">✦</span>
-                <span>Prepared in keeping with traditional Hela methods</span>
+                <span>දියුණූව ඇතිවේ.</span>
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-[#C6A15B] text-sm mt-0.5">✦</span>
-                <span>Guided by generations of inherited knowledge</span>
+                <span>ආකර්ෂණය ඇතිවේ.</span>
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-[#C6A15B] text-sm mt-0.5">✦</span>
-                <span>Crafted with respect for heritage and detail</span>
+                <span>ව්‍යාපාර දියුණූවට හේතු වේ.</span>
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-[#C6A15B] text-sm mt-0.5">✦</span>
-                <span>Offered with honest, claim-free guidance</span>
+                <span>සමාජයේ කැපී පෙනීමට හේතුවේ.</span>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="text-[#C6A15B] text-sm mt-0.5">✦</span>
+                <span>තරග විභාග වලින් ජය අත්පත් වීමට..</span>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="text-[#C6A15B] text-sm mt-0.5">✦</span>
+                <span>මෙය අත දරන්නෙකු රාජ උදහසට ලක් නොවේ.</span>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="text-[#C6A15B] text-sm mt-0.5">✦</span>
+                <span>ආධ්‍යාත්මික බලය අත දරන්නෙකු බවට පත් වේ</span>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="text-[#C6A15B] text-sm mt-0.5">✦</span>
+                <span>අමනුෂ්‍ය උපද්‍රාවන් දුරු වේ.</span>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="text-[#C6A15B] text-sm mt-0.5">✦</span>
+                <span>රාජ වශියට ලක්වේ.</span>
               </li>
             </ul>
 
-            {/* Price Box */}
-            <div className="pt-4 border-t border-[#C6A15B]/30">
-              <span className="font-cinzel text-[11px] font-bold text-[#70513A] tracking-widest uppercase block mb-1">
-                PRICE
-              </span>
-              <span className="font-abhaya font-bold text-3xl sm:text-4xl text-[#581C24]">
-                Rs. —,— <span className="text-base text-[#70513A] font-normal">(price placeholder)</span>
-              </span>
-            </div>
 
             {/* Action Buttons */}
             <div className="pt-2 flex flex-wrap gap-4 items-center">
