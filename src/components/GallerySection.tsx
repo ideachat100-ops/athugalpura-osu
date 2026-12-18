@@ -3,8 +3,11 @@
 import React from "react";
 import Link from "next/link";
 import { getAssetPath } from "@/lib/basePath";
+import { useLanguage } from "@/context/LanguageContext";
 
 export default function GallerySection() {
+  const { lang } = useLanguage();
+
   return (
     <section className="relative bg-[#3B0A11] text-[#F5EBD8] py-20 lg:py-28 overflow-hidden" id="gallery">
       {/* Traditional Kandyan Mural Background */}
@@ -24,13 +27,19 @@ export default function GallerySection() {
         {/* Section Heading */}
         <div className="text-center max-w-2xl mx-auto mb-14 space-y-2">
           <span className="font-cinzel text-xs tracking-[0.25em] text-[#C6A15B] uppercase block">
-            PHOTO GALLERY
+            {lang === "si" ? "ඡායාරූප එකතුව" : "PHOTO GALLERY"}
           </span>
-          <h2 className="font-abhaya font-extrabold text-4xl sm:text-5xl text-[#F5EBD8]">
-            ඡායාරූප ගැලරිය
+          <h2
+            className={`${
+              lang === "si" ? "font-abhaya font-extrabold text-4xl sm:text-5xl" : "font-cinzel font-bold text-3xl sm:text-4xl"
+            } text-[#F5EBD8]`}
+          >
+            {lang === "si" ? "ඡායාරූප ගැලරිය" : "Moments of Heritage"}
           </h2>
-          <p className="font-playfair text-lg text-[#E2C98F] italic">
-            Glimpses of our heritage, craft and community
+          <p className={`${lang === "si" ? "font-yaldevi" : "font-playfair italic"} text-lg text-[#E2C98F]`}>
+            {lang === "si"
+              ? "අපගේ උරුමය, ශිල්පීය ක්‍රම සහ ප්‍රජා සේවාවන්හි දසුන්"
+              : "Glimpses of our heritage, craft and community"}
           </p>
           <div className="flex items-center justify-center gap-3 py-1">
             <div className="h-[1px] w-16 bg-gradient-to-r from-transparent to-[#C6A15B]" />
@@ -49,16 +58,26 @@ export default function GallerySection() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={getAssetPath("/images/gallery/gallery_01.jpg")}
-              alt="ඇතුගල්පුර ඔසු වෙද මැදුරේ යන්ත්‍ර ජීවම් කරන අවස්ථවක්"
+              alt={
+                lang === "si"
+                  ? "ඇතුගල්පුර ඔසු වෙද මැදුරේ යන්ත්‍ර ජීවම් කරන අවස්ථවක්"
+                  : "Sacred Yanthra Energizing Ceremony at Athugalpura Osu"
+              }
               className="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#211D19] via-[#211D19]/35 to-transparent" />
             <div className="relative z-10">
               <span className="font-cinzel font-bold text-xs sm:text-sm text-[#C6A15B] tracking-widest uppercase block">
-                RITUALS &amp; CEREMONIES
+                {lang === "si" ? "පූජා හා චාරිත්‍ර" : "RITUALS & CEREMONIES"}
               </span>
-              <span className="font-abhaya font-bold text-xl sm:text-2xl text-[#F5EBD8] mt-1 block leading-snug">
-                ඇතුගල්පුර ඔසු වෙද මැදුරේ යන්ත්‍ර ජීවම් කරන අවස්ථවක්
+              <span
+                className={`${
+                  lang === "si" ? "font-abhaya font-bold text-xl sm:text-2xl" : "font-cinzel font-bold text-lg sm:text-xl"
+                } text-[#F5EBD8] mt-1 block leading-snug`}
+              >
+                {lang === "si"
+                  ? "ඇතුගල්පුර ඔසු වෙද මැදුරේ යන්ත්‍ර ජීවම් කරන අවස්ථවක්"
+                  : "Sacred Yanthra Energizing Ceremony at Athugalpura Osu"}
               </span>
             </div>
           </Link>
@@ -73,16 +92,20 @@ export default function GallerySection() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={getAssetPath("/images/gallery/gallery_06.jpg")}
-                alt="සුවඳ දූප ජීවම් කරන අවසථවක්"
+                alt={lang === "si" ? "සුවඳ දූප ජීවම් කරන අවසථවක්" : "Energizing Sacred Herbal Incense"}
                 className="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#211D19] via-[#211D19]/45 to-transparent" />
               <div className="relative z-10">
                 <span className="font-cinzel font-bold text-[11px] text-[#C6A15B] tracking-widest uppercase block">
-                  SACRED INCENSE &amp; OFFERINGS
+                  {lang === "si" ? "සුවඳ දුම් හා පූජා" : "SACRED INCENSE & OFFERINGS"}
                 </span>
-                <span className="font-yaldevi text-xs text-[#F5EBD8] block mt-0.5 leading-snug">
-                  සුවඳ දූප ජීවම් කරන අවසථවක්
+                <span
+                  className={`${
+                    lang === "si" ? "font-yaldevi text-xs" : "font-playfair text-sm"
+                  } text-[#F5EBD8] block mt-0.5 leading-snug`}
+                >
+                  {lang === "si" ? "සුවඳ දූප ජීවම් කරන අවසථවක්" : "Energizing Sacred Herbal Incense"}
                 </span>
               </div>
             </Link>
@@ -95,16 +118,22 @@ export default function GallerySection() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={getAssetPath("/images/gallery/gallery_08.jpg")}
-                alt="වද්‍රායුදය පිලිබද විමර්ශනාත්මක ගවේෂණය"
+                alt={lang === "si" ? "වද්‍රායුදය පිලිබද විමර්ශනාත්මක ගවේෂණය" : "Investigative Research on the Wadruyudaya"}
                 className="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#211D19] via-[#211D19]/45 to-transparent" />
               <div className="relative z-10">
                 <span className="font-cinzel font-bold text-[11px] text-[#C6A15B] tracking-widest uppercase block">
-                  HERITAGE LINEAGE
+                  {lang === "si" ? "පාරම්පරික පරපුර" : "HERITAGE LINEAGE"}
                 </span>
-                <span className="font-yaldevi text-xs text-[#F5EBD8] block mt-0.5 leading-snug">
-                  වද්‍රායුදය පිලිබද විමර්ශනාත්මක ගවේෂණය
+                <span
+                  className={`${
+                    lang === "si" ? "font-yaldevi text-xs" : "font-playfair text-sm"
+                  } text-[#F5EBD8] block mt-0.5 leading-snug`}
+                >
+                  {lang === "si"
+                    ? "වද්‍රායුදය පිලිබද විමර්ශනාත්මක ගවේෂණය"
+                    : "Investigative Research on the Wadruyudaya"}
                 </span>
               </div>
             </Link>
@@ -117,16 +146,26 @@ export default function GallerySection() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={getAssetPath("/images/gallery/gallery_12.jpg")}
-                alt="ඇතුගල්පුර ඔසු වෙද මැදුරේ තෙල් ජීවම් කරන අවස්ථවක්"
+                alt={
+                  lang === "si"
+                    ? "ඇතුගල්පුර ඔසු වෙද මැදුරේ තෙල් ජීවම් කරන අවස්ථවක්"
+                    : "Ceremonial Energizing of Sacred Oils"
+                }
                 className="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#211D19] via-[#211D19]/45 to-transparent" />
               <div className="relative z-10">
                 <span className="font-cinzel font-bold text-[11px] text-[#C6A15B] tracking-widest uppercase block">
-                  MEDICINE PREPARATION
+                  {lang === "si" ? "ඖෂධ පිළියෙළ කිරීම" : "MEDICINE PREPARATION"}
                 </span>
-                <span className="font-yaldevi text-xs text-[#F5EBD8] block mt-0.5 leading-snug">
-                  ඇතුගල්පුර ඔසු වෙද මැදුරේ තෙල් ජීවම් කරන අවස්ථවක්
+                <span
+                  className={`${
+                    lang === "si" ? "font-yaldevi text-xs" : "font-playfair text-sm"
+                  } text-[#F5EBD8] block mt-0.5 leading-snug`}
+                >
+                  {lang === "si"
+                    ? "ඇතුගල්පුර ඔසු වෙද මැදුරේ තෙල් ජීවම් කරන අවස්ථවක්"
+                    : "Ceremonial Energizing of Sacred Oils"}
                 </span>
               </div>
             </Link>
@@ -139,16 +178,20 @@ export default function GallerySection() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={getAssetPath("/images/gallery/gallery_14.jpg")}
-                alt="මහා සංඝරත්නයේ ආශිර්වාදය"
+                alt={lang === "si" ? "මහා සංඝරත්නයේ ආශිර්වාදය" : "Blessings of the Maha Sangha"}
                 className="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#211D19] via-[#211D19]/45 to-transparent" />
               <div className="relative z-10">
                 <span className="font-cinzel font-bold text-[11px] text-[#C6A15B] tracking-widest uppercase block">
-                  HEALING ENVIRONMENT
+                  {lang === "si" ? "වෙද මැදුරු පරිසරය" : "HEALING ENVIRONMENT"}
                 </span>
-                <span className="font-yaldevi text-xs text-[#F5EBD8] block mt-0.5 leading-snug">
-                  මහා සංඝරත්නයේ ආශිර්වාදය
+                <span
+                  className={`${
+                    lang === "si" ? "font-yaldevi text-xs" : "font-playfair text-sm"
+                  } text-[#F5EBD8] block mt-0.5 leading-snug`}
+                >
+                  {lang === "si" ? "මහා සංඝරත්නයේ ආශිර්වාදය" : "Blessings of the Maha Sangha"}
                 </span>
               </div>
             </Link>
@@ -159,9 +202,11 @@ export default function GallerySection() {
         <div className="text-center">
           <Link
             href="/photos"
-            className="inline-flex items-center justify-center bg-transparent hover:bg-[#C6A15B]/15 text-[#F5EBD8] font-abhaya font-semibold text-base px-8 py-3 rounded border border-[#C6A15B] transition-all"
+            className={`inline-flex items-center justify-center bg-transparent hover:bg-[#C6A15B]/15 text-[#F5EBD8] ${
+              lang === "si" ? "font-abhaya font-semibold text-base" : "font-cinzel font-bold text-xs tracking-wider uppercase"
+            } px-8 py-3 rounded border border-[#C6A15B] transition-all`}
           >
-            සියලු ඡායාරූප බලන්න
+            {lang === "si" ? "සියලු ඡායාරූප බලන්න" : "View All Photos"}
           </Link>
         </div>
       </div>

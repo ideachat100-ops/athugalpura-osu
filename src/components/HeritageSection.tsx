@@ -2,8 +2,11 @@
 
 import React from "react";
 import { getAssetPath } from "@/lib/basePath";
+import { useLanguage } from "@/context/LanguageContext";
 
 export default function HeritageSection() {
+  const { lang } = useLanguage();
+
   return (
     <section className="bg-[#F5EBD8] text-[#211D19] relative" id="heritage">
       {/* Main Content Area */}
@@ -14,22 +17,28 @@ export default function HeritageSection() {
             {/* Eyebrow Tag */}
             <div className="flex items-center gap-2">
               <span className="font-cinzel font-bold text-xs sm:text-[13px] tracking-[0.2em] text-[#70513A] uppercase">
-                HERITAGE & HISTORY
-              </span>
-              <span className="text-[#C6A15B] text-sm">•</span>
-              <span className="font-yaldevi font-semibold text-sm sm:text-[15px] text-[#581C24]">
-                උරුමය හා ඉතිහාසය
+                {lang === "si" ? "පරම්පරාගත උරුමය" : "HERITAGE & HISTORY"}
               </span>
             </div>
 
             {/* Main Heading */}
-            <h2 className="font-abhaya font-extrabold text-4xl sm:text-5xl lg:text-[60px] text-[#581C24] leading-[1.12] tracking-tight">
-              උරුමය හා ඉතිහාසය
+            <h2
+              className={`${
+                lang === "si" ? "font-abhaya font-extrabold text-4xl sm:text-5xl lg:text-[60px]" : "font-cinzel font-bold text-3xl sm:text-5xl"
+              } text-[#581C24] leading-[1.12] tracking-tight`}
+            >
+              {lang === "si" ? "උරුමය හා ඉතිහාසය" : "Heritage & History"}
             </h2>
 
-            {/* English Subtitle */}
-            <p className="font-playfair italic text-xl sm:text-2xl text-[#70513A] leading-snug">
-              පාරම්පරිකව පැවත එන ශාස්ත්‍රීය හැකියාව සහා ඝවේශණාත්මක සොයාගැනීම් තුලින් තහවුරු කරගැත් පුරාණ වත් පිලිවෙත් චාරිත්‍ර වාරිත්‍ර නිසිලෙස ආරක්ෂා කොට සමාජයේ ඇති ගැටලු වලට අවැසි විසදිම් සදහා ගුප්ත විද්‍යාතමකව සත්කාර කිරීම අපගේ උරුමයෙන් සහා ගවේෂණාත්මක නිගමනයන්ගෙන් අප ලද උරුමයයි.
+            {/* Subtitle */}
+            <p
+              className={`${
+                lang === "si" ? "font-yaldevi text-base sm:text-lg" : "font-playfair italic text-lg sm:text-xl"
+              } text-[#70513A] leading-relaxed`}
+            >
+              {lang === "si"
+                ? "පාරම්පරිකව පැවත එන ශාස්ත්‍රීය හැකියාව සහ ගවේෂණාත්මක සොයාගැනීම් තුළින් තහවුරු කරගත් පුරාණ වත්පිළිවෙත් චාරිත්‍ර වාරිත්‍ර නිසිලෙස ආරක්ෂා කොට, සමාජයේ ඇති ගැටලුවලට අවැසි විසඳුම් සඳහා ගුප්ත විද්‍යාත්මකව සත්කාර කිරීම අපගේ උරුමයයි."
+                : "Preserving ancient rituals and traditional customs validated through inherited spiritual wisdom and careful research, offering esoteric care and remedies for life’s deepest challenges."}
             </p>
 
             {/* Ornamental Lotus Divider */}
@@ -40,34 +49,52 @@ export default function HeritageSection() {
             </div>
 
             {/* Description Body Paragraph */}
-            <p className="font-playfair text-base sm:text-[17px] text-[#211D19] leading-relaxed max-w-xl">
-              වසර තුන්සීයක ලිඛිත ඉතිහාසයකට උරුමකම් කියන පුස්කොළ පොත් සහා මූලාශ්‍ර කරුණූ තුලින් ප්‍රතිනිර්මාණය කරන ලද ගුප්ත විද්‍යාත්මක නිෂ්පාදන අපගේ ඉතිහාසය පිලිබද ශාක්ෂි දරයි.
+            <p
+              className={`${
+                lang === "si" ? "font-yaldevi" : "font-playfair"
+              } text-base sm:text-[17px] text-[#211D19] leading-relaxed max-w-xl`}
+            >
+              {lang === "si"
+                ? "වසර තුන්සීයක ලිඛිත ඉතිහාසයකට උරුමකම් කියන පුස්කොළ පොත් සහ මූලාශ්‍ර කරුණු තුළින් ප්‍රතිනිර්මාණය කරන ලද ගුප්ත විද්‍යාත්මක නිෂ්පාදන අපගේ ඉතිහාසය පිළිබඳ සාක්ෂි දරයි."
+                : "Ancient ola-leaf (palm-leaf) manuscripts chronicling over three hundred years of written history and sacred preparations reconstructed from authentic ancestral sources stand as living testimony to our heritage."}
             </p>
 
             {/* 3 Stats Highlights */}
             <div className="grid grid-cols-3 gap-6 pt-6 border-t border-[#C6A15B]/30 max-w-lg">
               <div>
                 <span className="block font-cinzel font-bold text-3xl sm:text-4xl text-[#581C24]">
-                  00+
+                  300+
                 </span>
-                <span className="font-playfair text-xs sm:text-[13px] text-[#70513A] mt-1 block leading-snug">
-                  Generations of knowledge
+                <span
+                  className={`${
+                    lang === "si" ? "font-yaldevi" : "font-playfair"
+                  } text-xs sm:text-[13px] text-[#70513A] mt-1 block leading-snug`}
+                >
+                  {lang === "si" ? "වසරක ලිඛිත ඉතිහාසය" : "Years of written heritage"}
                 </span>
               </div>
               <div>
                 <span className="block font-cinzel font-bold text-3xl sm:text-4xl text-[#581C24]">
-                  00
+                  67+
                 </span>
-                <span className="font-playfair text-xs sm:text-[13px] text-[#70513A] mt-1 block leading-snug">
-                  Traditional formulae preserved
+                <span
+                  className={`${
+                    lang === "si" ? "font-yaldevi" : "font-playfair"
+                  } text-xs sm:text-[13px] text-[#70513A] mt-1 block leading-snug`}
+                >
+                  {lang === "si" ? "පරම්පරා ගණනක ඥානය" : "Generations of knowledge"}
                 </span>
               </div>
               <div>
                 <span className="block font-cinzel font-bold text-3xl sm:text-4xl text-[#581C24]">
                   100%
                 </span>
-                <span className="font-playfair text-xs sm:text-[13px] text-[#70513A] mt-1 block leading-snug">
-                  Respect for heritage
+                <span
+                  className={`${
+                    lang === "si" ? "font-yaldevi" : "font-playfair"
+                  } text-xs sm:text-[13px] text-[#70513A] mt-1 block leading-snug`}
+                >
+                  {lang === "si" ? "සාම්ප්‍රදායික ගෞරවය" : "Respect for heritage"}
                 </span>
               </div>
             </div>

@@ -2,45 +2,57 @@
 
 import Link from "next/link";
 import { getAssetPath } from "@/lib/basePath";
+import { useLanguage } from "@/context/LanguageContext";
 
 const services = [
   {
     no: "NO. 01",
     titleSi: "හෙළ වෙදකම් උපදේශන",
     titleEn: "HELA WEDAKAMA CONSULTATION",
-    desc: "Unhurried, respectful consultations rooted in traditional Sinhala medical knowledge.",
+    descSi: "පාරම්පරික සිංහල වෙදකමේ ශාස්ත්‍රීය දැනුම මත පදනම් වූ ගෞරවනීය හා සැලකිලිමත් උපදේශන සේවාව.",
+    descEn: "Unhurried, respectful consultations rooted in traditional Sinhala medical knowledge.",
     image: "/images/services/service_01.jpg",
   },
   {
     no: "NO. 02",
     titleSi: "ඖෂධීය සත්කාර සේවා",
     titleEn: "HERBAL TREATMENT SERVICES",
-    desc: "Traditional herbal preparations and guidance, shared in the spirit of heritage practice.",
+    descSi: "පාරම්පරික උරුමයට අනුකූලව සකසන ලද ස්වභාවික ඖෂධීය සත්කාර හා මඟපෙන්වීම්.",
+    descEn: "Traditional herbal preparations and guidance, shared in the spirit of heritage practice.",
     image: "/images/services/service_02.jpg",
   },
   {
     no: "NO. 03",
     titleSi: "මන්ත්‍ර ශාස්ත්‍ර සේවා",
     titleEn: "MANTHRA SHASTHRAYA",
-    desc: "Cultural mantra knowledge preserved and offered through the traditional lineage.",
+    descSi: "පාරම්පරික පරපුරෙන් සුරැකුණු සංස්කෘතික හා ගුප්ත මන්ත්‍ර ශාස්ත්‍රීය ශාන්තිකර්ම සේවා.",
+    descEn: "Cultural mantra knowledge preserved and offered through the traditional lineage.",
     image: "/images/services/service_03.jpg",
   },
 ];
 
 export default function ServicesSection() {
+  const { lang } = useLanguage();
+
   return (
     <section className="bg-[#183A27] text-[#F5EBD8] pt-20 pb-16 relative overflow-hidden" id="services">
       <div className="max-w-[1440px] mx-auto px-6 lg:px-12">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-14 space-y-3">
           <span className="font-cinzel text-xs tracking-[0.25em] text-[#C6A15B] uppercase block">
-            OUR SERVICES
+            {lang === "si" ? "අපගේ සේවාවන්" : "OUR SERVICES"}
           </span>
-          <h2 className="font-abhaya font-bold text-4xl sm:text-5xl text-[#F5EBD8]">
-            අපගේ සේවා
+          <h2
+            className={`${
+              lang === "si" ? "font-abhaya font-bold text-4xl sm:text-5xl" : "font-cinzel font-bold text-3xl sm:text-4xl"
+            } text-[#F5EBD8]`}
+          >
+            {lang === "si" ? "අපගේ සේවා" : "Sacred Healing Services"}
           </h2>
-          <p className="font-playfair text-lg text-[#E2C98F] italic">
-            Traditional healing practices, offered with respect for heritage
+          <p className={`${lang === "si" ? "font-yaldevi" : "font-playfair italic"} text-lg text-[#E2C98F]`}>
+            {lang === "si"
+              ? "පාරම්පරික උරුමයට ගරු කරමින් පිරිනමනු ලබන හෙළ සත්කාර සේවාවන්"
+              : "Traditional healing practices, offered with respect for heritage"}
           </p>
           <div className="flex items-center justify-center gap-3 py-1">
             <div className="h-[1px] w-16 bg-gradient-to-r from-transparent to-[#C6A15B]" />
@@ -61,7 +73,7 @@ export default function ServicesSection() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={getAssetPath(service.image)}
-                  alt={service.titleEn}
+                  alt={lang === "si" ? service.titleSi : service.titleEn}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
               </div>
@@ -72,29 +84,34 @@ export default function ServicesSection() {
                   <span className="font-cinzel font-bold text-xs text-[#C6A15B] tracking-wider block mb-1">
                     {service.no}
                   </span>
-                  <h3 className="font-abhaya font-bold text-2xl text-[#581C24] leading-snug mb-1">
-                    {service.titleSi}
+                  <h3
+                    className={`${
+                      lang === "si" ? "font-abhaya font-bold text-2xl" : "font-cinzel font-bold text-lg tracking-wide"
+                    } text-[#581C24] leading-snug mb-3`}
+                  >
+                    {lang === "si" ? service.titleSi : service.titleEn}
                   </h3>
-                  <span className="font-cinzel font-bold text-[13px] text-[#211D19] tracking-wider block mb-3">
-                    {service.titleEn}
-                  </span>
-                  <p className="font-playfair text-sm text-[#70513A] leading-relaxed mb-6">
-                    {service.desc}
+                  <p className={`${lang === "si" ? "font-yaldevi" : "font-playfair"} text-sm text-[#70513A] leading-relaxed mb-6`}>
+                    {lang === "si" ? service.descSi : service.descEn}
                   </p>
                 </div>
 
                 <div className="flex items-center gap-3 pt-2">
                   <Link
                     href="/services"
-                    className="flex-1 text-center py-2 px-3 border border-[#581C24] text-[#581C24] hover:bg-[#581C24] hover:text-white rounded font-abhaya font-semibold text-sm transition-colors"
+                    className={`flex-1 text-center py-2 px-3 border border-[#581C24] text-[#581C24] hover:bg-[#581C24] hover:text-white rounded ${
+                      lang === "si" ? "font-abhaya font-semibold text-sm" : "font-cinzel font-bold text-[11px] uppercase tracking-wider"
+                    } transition-colors`}
                   >
-                    වැඩි විස්තර
+                    {lang === "si" ? "වැඩි විස්තර" : "Learn More"}
                   </Link>
                   <Link
                     href="/contact"
-                    className="flex-1 text-center py-2 px-3 bg-[#581C24] hover:bg-[#3B0A11] text-[#F5EBD8] rounded font-abhaya font-semibold text-sm transition-colors shadow"
+                    className={`flex-1 text-center py-2 px-3 bg-[#581C24] hover:bg-[#3B0A11] text-[#F5EBD8] rounded ${
+                      lang === "si" ? "font-abhaya font-semibold text-sm" : "font-cinzel font-bold text-[11px] uppercase tracking-wider"
+                    } transition-colors shadow`}
                   >
-                    විමසන්න
+                    {lang === "si" ? "විමසන්න" : "Inquire"}
                   </Link>
                 </div>
               </div>
@@ -106,9 +123,11 @@ export default function ServicesSection() {
         <div className="text-center mb-16">
           <Link
             href="/services"
-            className="inline-flex items-center justify-center bg-transparent hover:bg-[#C6A15B]/15 text-[#F5EBD8] font-abhaya font-semibold text-base px-8 py-3 rounded border border-[#C6A15B] transition-all"
+            className={`inline-flex items-center justify-center bg-transparent hover:bg-[#C6A15B]/15 text-[#F5EBD8] ${
+              lang === "si" ? "font-abhaya font-semibold text-base" : "font-cinzel font-bold text-xs tracking-wider uppercase"
+            } px-8 py-3 rounded border border-[#C6A15B] transition-all`}
           >
-            සියලු සේවා බලන්න
+            {lang === "si" ? "සියලු සේවා බලන්න" : "View All Services"}
           </Link>
         </div>
       </div>

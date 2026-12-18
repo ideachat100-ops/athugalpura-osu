@@ -1,102 +1,97 @@
 "use client";
 
-import React, { useEffect } from "react";
+import React from "react";
 import Link from "next/link";
 import { getAssetPath } from "@/lib/basePath";
-import type { CatalogProduct } from "@/data/products";
+import { CatalogProduct } from "@/data/products";
+import { useLanguage } from "@/context/LanguageContext";
 
 interface ProductDetailModalProps {
   product: CatalogProduct | null;
   onClose: () => void;
 }
 
-/**
- * Displays a popup modal containing the product's detail brochure image and quick enquiry actions.
- */
 export default function ProductDetailModal({ product, onClose }: ProductDetailModalProps) {
-  useEffect(() => {
-    if (!product) return;
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") onClose();
-    };
-    window.addEventListener("keydown", handleKeyDown);
-    return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [product, onClose]);
+  const { lang } = useLanguage();
 
   if (!product) return null;
 
-  const displaySrc = product.detailImage ?? product.image;
+  const title = lang === "si" ? product.titleSi : product.titleEn;
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6"
+      className="fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4 sm:p-6 overflow-y-auto"
       onClick={onClose}
-      role="dialog"
-      aria-modal="true"
-      aria-label={product.titleEn}
     >
       <div
-        className="relative max-w-4xl w-full bg-[#211D19] border-2 border-[#C6A15B]/70 rounded-2xl overflow-hidden shadow-2xl flex flex-col max-h-[92vh]"
+        className="relative max-w-3xl w-full bg-[#FDFBF7] border-2 border-[#C6A15B] rounded-2xl overflow-hidden shadow-2xl my-auto"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="px-6 py-4 bg-[#181411] border-b border-[#C6A15B]/30 flex items-center justify-between gap-4 shrink-0">
-          <div className="min-w-0">
-            <span className="font-cinzel text-[10px] text-[#C6A15B] tracking-widest uppercase block">
-              {product.titleEn}
+        <div className="bg-[#3E1219] px-6 py-4 flex items-center justify-between border-b border-[#C6A15B]/40">
+          <div>
+            <span className="font-cinzel text-[10px] tracking-[0.2em] text-[#C6A15B] uppercase block">
+              {lang === "si" ? product.catSi : product.catEn}
             </span>
-            <h3 className="font-abhaya font-bold text-xl sm:text-2xl text-[#F5EBD8] truncate">
-              {product.titleSi}
+            <h3
+              className={`${
+                lang === "si" ? "font-abhaya text-2xl sm:text-3xl font-bold" : "font-cinzel text-lg sm:text-2xl font-bold tracking-wide"
+              } text-[#F5EBD8] leading-tight`}
+            >
+              {title}
             </h3>
           </div>
           <button
-            type="button"
             onClick={onClose}
-            aria-label="Close popup"
-            className="w-9 h-9 rounded-full bg-[#581C24] text-[#F5EBD8] hover:bg-[#C6A15B] hover:text-[#211D19] flex items-center justify-center text-base font-bold transition-colors shrink-0 cursor-pointer"
+            aria-label={lang === "si" ? "වසන්න" : "Close details"}
+            className="w-9 h-9 rounded-full bg-[#C6A15B]/20 text-[#F5EBD8] hover:bg-[#C6A15B] hover:text-[#211D19] flex items-center justify-center font-bold transition-colors shrink-0"
           >
             ✕
           </button>
         </div>
 
-        {/* Scrollable Leaflet / Detail Image */}
-        <div className="flex-1 overflow-auto bg-[#14100D] p-3 sm:p-6 flex items-start justify-center">
+        {/* Leaflet Detail Image */}
+        <div className="bg-[#211D19] flex items-center justify-center max-h-[70vh] overflow-y-auto p-3 sm:p-5">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={getAssetPath(displaySrc)}
-            alt={`${product.titleSi} - ${product.titleEn}`}
-            className="max-w-full max-h-[68vh] w-auto h-auto object-contain rounded-lg shadow-xl border border-[#C6A15B]/30"
+            src={getAssetPath(product.detailImage ?? product.image)}
+            alt={`${title} Leaflet`}
+            className="w-full h-auto max-h-[65vh] object-contain rounded-lg shadow-lg"
           />
         </div>
 
-        {/* Footer Actions */}
-        <div className="px-6 py-4 bg-[#181411] border-t border-[#C6A15B]/30 flex flex-wrap items-center justify-between gap-3 shrink-0">
-          <span className="font-playfair font-semibold text-sm sm:text-base text-[#E2C98F]">
-            {product.price}
-          </span>
-          <div className="flex items-center gap-3">
+        {/* Modal Footer */}
+        <div className="px-6 py-4 bg-[#F5EBD8] border-t border-[#C6A15B]/30 flex flex-wrap items-center justify-between gap-3">
+          <div className="font-playfair font-bold text-[#3E1219] text-base">
+            {lang === "si" ? product.priceSi : product.priceEn}
+          </div>
+          <div className="flex flex-wrap items-center gap-3">
             <a
               href={`https://wa.me/94768986981?text=${encodeURIComponent(
-                `Hello Athugalpura Osu! I would like to inquire about ${product.titleSi} (${product.titleEn}).`
+                lang === "si"
+                  ? `හෙලෝ ඇතුගල්පුර ඔසු! මට "${product.titleSi}" පිළිබඳ විස්තර සහ ඇණවුම් කිරීමට අවශ්‍යයි.`
+                  : `Hello Athugalpura Osu! I would like to inquire/order ${product.titleEn} (${product.titleSi}).`
               )}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-5 py-2 rounded bg-[#183A27] hover:bg-[#122B1E] text-white font-yaldevi font-medium text-xs sm:text-sm transition-colors"
+              className="px-5 py-2 rounded bg-[#183A27] hover:bg-[#122B1E] text-white font-yaldevi font-medium text-xs sm:text-sm transition-colors shadow-sm"
             >
-              WhatsApp ඇණවුම
+              {lang === "si" ? "WhatsApp ඇණවුම" : "WhatsApp Order"}
             </a>
             <Link
               href="/contact"
-              className="px-5 py-2 rounded bg-[#C6A15B] hover:bg-[#E2C98F] text-[#211D19] font-abhaya font-bold text-xs sm:text-sm transition-colors"
+              onClick={onClose}
+              className={`${
+                lang === "si" ? "font-abhaya font-bold text-xs sm:text-sm" : "font-cinzel font-bold text-xs uppercase tracking-wider"
+              } px-5 py-2 rounded bg-[#C6A15B] hover:bg-[#581C24] text-[#211D19] hover:text-white transition-colors shadow-sm`}
             >
-              විමසන්න
+              {lang === "si" ? "විමසන්න" : "Inquire"}
             </Link>
             <button
-              type="button"
               onClick={onClose}
-              className="px-4 py-2 rounded border border-[#C6A15B]/60 text-[#E2C98F] hover:bg-[#C6A15B] hover:text-[#211D19] font-cinzel text-xs tracking-wider transition-colors cursor-pointer"
+              className="px-4 py-2 rounded border border-[#581C24]/40 text-[#581C24] hover:bg-[#581C24] hover:text-white font-cinzel font-bold text-xs tracking-wider uppercase transition-colors"
             >
-              CLOSE
+              {lang === "si" ? "වසන්න" : "CLOSE"}
             </button>
           </div>
         </div>

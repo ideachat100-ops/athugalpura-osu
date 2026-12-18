@@ -1,9 +1,9 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { getAssetPath } from "@/lib/basePath";
+import { useLanguage } from "@/context/LanguageContext";
 
 export function KandyanBorderBand() {
   return (
@@ -25,22 +25,23 @@ export function KandyanBorderBand() {
 const heroSlides = [
   {
     image: "/images/hero_hela_wedakama.jpg",
-    title: "හෙළ වෙද පරපුර",
-    subtitle: "Ancient Hela Wedakama Lineage",
+    titleSi: "හෙළ වෙද පරපුර",
+    titleEn: "Ancient Hela Wedakama Lineage",
   },
   {
     image: "/images/kandyan_dancer_ritual.jpg",
-    title: "මන්ත්‍ර ශාස්ත්‍රය",
-    subtitle: "Sacred Kandyan Ritual Arts",
+    titleSi: "මන්ත්‍ර ශාස්ත්‍රය",
+    titleEn: "Sacred Kandyan Ritual Arts",
   },
   {
     image: "/images/herbal_ingredients_bags.jpg",
-    title: "ස්වභාවික ඖෂධ",
-    subtitle: "Pure Indigenous Herbs",
+    titleSi: "ස්වභාවික ඖෂධ",
+    titleEn: "Pure Indigenous Herbs",
   },
 ];
 
 export default function Hero() {
+  const { lang } = useLanguage();
   const [activeSlide, setActiveSlide] = useState(0);
 
   // Auto rotate background every 6.5 seconds
@@ -65,7 +66,7 @@ export default function Hero() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={getAssetPath(slide.image)}
-              alt={slide.subtitle}
+              alt={lang === "si" ? slide.titleSi : slide.titleEn}
               className="w-full h-full object-cover object-center filter contrast-110 brightness-95 scale-105 transition-transform duration-10000"
             />
           </div>
@@ -86,19 +87,30 @@ export default function Hero() {
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#C6A15B]/10 border border-[#C6A15B]/30 text-[#C6A15B]">
               <span className="text-sm">✦</span>
               <span className="font-cinzel font-bold text-[12px] sm:text-[13px] tracking-[0.2em] uppercase">
-                HELA WEDAKAMA · MANTHRA SHASTHRAYA
+                {lang === "si"
+                  ? "හෙළ වෙදකම · මන්ත්‍ර ශාස්ත්‍රය"
+                  : "HELA WEDAKAMA · MANTHRA SHASTHRAYA"}
               </span>
             </div>
 
             {/* Main Heading */}
-            <h1 className="font-abhaya font-extrabold text-4xl sm:text-6xl lg:text-[70px] text-[#F5EBD8] leading-[1.12] tracking-tight">
-              හෙළ වෙදකමේ අභිමානය, <br />
-              <span className="text-[#E2C98F]">පරම්පරාවෙන් පරම්පරාවට</span>
-            </h1>
+            {lang === "si" ? (
+              <h1 className="font-abhaya font-extrabold text-4xl sm:text-6xl lg:text-[70px] text-[#F5EBD8] leading-[1.12] tracking-tight">
+                හෙළ වෙදකමේ අභිමානය, <br />
+                <span className="text-[#E2C98F]">පරම්පරාවෙන් පරම්පරාවට</span>
+              </h1>
+            ) : (
+              <h1 className="font-cinzel font-bold text-3xl sm:text-5xl lg:text-[58px] text-[#F5EBD8] leading-[1.16] tracking-tight">
+                The Pride of Hela Wedakama, <br />
+                <span className="text-[#E2C98F]">From Generation to Generation</span>
+              </h1>
+            )}
 
-            {/* English Subtitle */}
-            <p className="font-playfair text-[#E2C98F] text-xl sm:text-2xl font-normal italic leading-snug">
-              The pride of Hela Wedakama, from generation to generation.
+            {/* Subtitle */}
+            <p className="font-playfair text-[#E2C98F] text-lg sm:text-2xl font-normal italic leading-snug">
+              {lang === "si"
+                ? "පෙර රජ දවසේ සිට සුරැකි හෙළ වෙදකම සහ ගුප්ත ශාස්ත්‍රීය උරුමය."
+                : "Preserving the dignity of traditional Sri Lankan healing and Kandyan sacred wisdom."}
             </p>
 
             {/* Lotus divider */}
@@ -107,36 +119,41 @@ export default function Hero() {
               <div className="h-[1px] w-36 bg-gradient-to-r from-[#C6A15B] to-transparent" />
             </div>
 
-            {/* Sinhala Body */}
-            <p className="font-yaldevi text-base sm:text-[18px] text-[#F5EBD8]/90 leading-relaxed max-w-xl">
-              පෙර රජ දවසේ සිට පරම්පරා ගණනාවක් ආරක්ෂා වී ආ හෙළ වෙදකම, ඖෂධීය දැනුම සහ මන්ත්‍ර ශාස්ත්‍රය ඔබ වෙත ගෙන එන්නෙමු.
-            </p>
-
-            {/* English Body */}
-            <p className="font-playfair text-sm sm:text-[16px] text-[#F5EBD8]/75 leading-relaxed max-w-xl">
-              Athugalpura Osu preserves traditional Sri Lankan medicine, herbal heritage and mantra knowledge with the dignity of the Kandyan era.
+            {/* Body */}
+            <p
+              className={`${
+                lang === "si" ? "font-yaldevi text-base sm:text-[18px]" : "font-playfair text-base sm:text-[17px]"
+              } text-[#F5EBD8]/90 leading-relaxed max-w-xl`}
+            >
+              {lang === "si"
+                ? "පෙර රජ දවසේ සිට පරම්පරා ගණනාවක් ආරක්ෂා වී ආ හෙළ වෙදකම, ඖෂධීය දැනුම සහ මන්ත්‍ර ශාස්ත්‍රය ඔබ වෙත ගෙන එන්නෙමු."
+                : "Athugalpura Osu preserves traditional Sri Lankan medicine, ancestral herbal heritage, and sacred Manthra Shasthraya with the dignity of the Kandyan royal era."}
             </p>
 
             {/* CTAs */}
             <div className="pt-4 flex flex-wrap gap-4 items-center">
               <Link
                 href="/products"
-                className="inline-flex items-center justify-center bg-[#C6A15B] hover:bg-[#E2C98F] text-[#211D19] font-yaldevi font-bold text-base px-8 py-4 rounded-sm border border-[#E2C98F] transition-all duration-200 shadow-xl transform hover:-translate-y-0.5"
+                className={`inline-flex items-center justify-center bg-[#C6A15B] hover:bg-[#E2C98F] text-[#211D19] ${
+                  lang === "si" ? "font-yaldevi font-bold text-base" : "font-cinzel font-bold text-xs tracking-wider uppercase"
+                } px-8 py-4 rounded-sm border border-[#E2C98F] transition-all duration-200 shadow-xl transform hover:-translate-y-0.5`}
               >
-                අපගේ නිෂ්පාදන බලන්න
+                {lang === "si" ? "අපගේ නිෂ්පාදන බලන්න" : "Explore Products"}
               </Link>
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center bg-[#581C24]/40 hover:bg-[#581C24] text-[#F5EBD8] font-yaldevi font-medium text-base px-8 py-4 rounded-sm border border-[#C6A15B]/60 transition-all duration-200 backdrop-blur-sm"
+                className={`inline-flex items-center justify-center bg-[#581C24]/40 hover:bg-[#581C24] text-[#F5EBD8] ${
+                  lang === "si" ? "font-yaldevi font-medium text-base" : "font-cinzel font-semibold text-xs tracking-wider uppercase"
+                } px-8 py-4 rounded-sm border border-[#C6A15B]/60 transition-all duration-200 backdrop-blur-sm`}
               >
-                අප හා සම්බන්ධ වන්න
+                {lang === "si" ? "අප හා සම්බන්ධ වන්න" : "Contact Us"}
               </Link>
             </div>
 
             {/* Background Image Switcher Indicators */}
             <div className="pt-6 flex items-center gap-3">
               <span className="font-cinzel text-[11px] text-[#C6A15B] tracking-widest uppercase">
-                HERITAGE GALLERY:
+                {lang === "si" ? "උරුම ගැලරිය:" : "HERITAGE GALLERY:"}
               </span>
               <div className="flex items-center gap-2">
                 {heroSlides.map((slide, i) => (
@@ -148,7 +165,7 @@ export default function Hero() {
                         ? "w-8 bg-[#C6A15B]"
                         : "w-2 bg-[#C6A15B]/30 hover:bg-[#C6A15B]/60"
                     }`}
-                    title={slide.subtitle}
+                    title={lang === "si" ? slide.titleSi : slide.titleEn}
                   />
                 ))}
               </div>

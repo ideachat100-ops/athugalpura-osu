@@ -2,35 +2,40 @@
 
 import React from "react";
 import Script from "next/script";
+import { useLanguage } from "@/context/LanguageContext";
 
 export default function TestimonialsSection() {
+  const { lang } = useLanguage();
+
   return (
-    <section className="relative w-full bg-[#211D19] py-20 px-6 sm:px-12 lg:px-20 border-t border-[#C6A15B]/20">
-      <div className="max-w-6xl mx-auto">
-        {/* Header */}
-        <div className="text-center mb-12">
-          <p className="font-cinzel text-xs uppercase tracking-[0.25em] text-[#C6A15B] mb-2">
-            GOOGLE REVIEWS
-          </p>
-          <h2 className="font-abhaya text-3xl sm:text-5xl font-extrabold text-[#F5EBD8] mb-3">
-            පාරිභෝගික අදහස්
+    <section
+      id="testimonials"
+      className="py-16 sm:py-24 bg-[#EAE0C8]/40 relative overflow-hidden"
+    >
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        {/* Section Heading */}
+        <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+          <span className="font-cinzel text-xs font-bold tracking-[0.25em] text-[#9A3324] uppercase block mb-2">
+            {lang === "si" ? "ගූගල් පාරිභෝගික ඇගයීම්" : "GOOGLE REVIEWS"}
+          </span>
+          <h2
+            className={`${
+              lang === "si" ? "font-abhaya text-3xl sm:text-5xl font-bold" : "font-cinzel text-3xl sm:text-4xl font-bold"
+            } text-[#3E1219] mb-2`}
+          >
+            {lang === "si" ? "පාරිභෝගික අදහස්" : "Client Testimonials"}
           </h2>
-          <p className="font-playfair italic text-lg sm:text-xl text-[#E2C98F]">
-            Voices from our community
+          <p className={`${lang === "si" ? "font-yaldevi" : "font-playfair"} text-base sm:text-lg text-[#70513A]`}>
+            {lang === "si" ? "අපගේ සේවාවන් ලබාගත් පිරිසගේ සැබෑ අත්දැකීම්" : "Voices from our community"}
           </p>
-          <div className="flex items-center justify-center gap-3 mt-4">
-            <span className="h-px w-12 bg-[#C6A15B]/40" />
-            <span className="w-2 h-2 rotate-45 bg-[#C6A15B]" />
-            <span className="h-px w-12 bg-[#C6A15B]/40" />
-          </div>
         </div>
 
-        {/* Elfsight Google Reviews | Untitled Google Reviews */}
-        <Script
-          src="https://elfsightcdn.com/platform.js"
-          strategy="afterInteractive"
-        />
-        <div className="w-full min-h-[200px]">
+        {/* Elfsight Google Reviews Widget */}
+        <div className="w-full min-h-[280px]">
+          <Script
+            src="https://elfsightcdn.com/platform.js"
+            strategy="afterInteractive"
+          />
           <div
             className="elfsight-app-966a8f34-cef9-4871-b99f-24ae2ac553cf"
             data-elfsight-app-lazy

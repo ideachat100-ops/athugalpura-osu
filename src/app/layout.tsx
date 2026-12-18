@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { getAssetPath } from "@/lib/basePath";
+import { LanguageProvider } from "@/context/LanguageContext";
 import InitialLoader from "@/components/InitialLoader";
 import "./globals.css";
 
@@ -33,8 +34,10 @@ export default function RootLayout({
         />
       </head>
       <body className="bg-[#211D19] text-[#F5EBD8] antialiased selection:bg-[#C6A15B]/30 selection:text-[#F5EBD8]">
-        <InitialLoader />
-        {children}
+        <LanguageProvider>
+          <InitialLoader />
+          {children}
+        </LanguageProvider>
       </body>
     </html>
   );

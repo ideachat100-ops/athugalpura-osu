@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { getAssetPath } from "@/lib/basePath";
+import { useLanguage } from "@/context/LanguageContext";
 import Nav from "@/components/Nav";
 import FooterSection from "@/components/FooterSection";
 
@@ -11,6 +12,7 @@ interface GalleryItem {
   titleSi: string;
   titleEn: string;
   category: string;
+  catLabelSi: string;
   image: string;
 }
 
@@ -20,6 +22,7 @@ const galleryItems: GalleryItem[] = [
     titleSi: "ඇතුගල්පුර ඔසු වෙද මැදුරේ යන්ත්‍ර ජීවම් කරන අවස්ථවක්",
     titleEn: "SACRED BLESSING RITUAL",
     category: "RITUALS & CEREMONIES",
+    catLabelSi: "පූජා හා චාරිත්‍ර",
     image: "/images/gallery/gallery_01.jpg",
   },
   {
@@ -27,6 +30,7 @@ const galleryItems: GalleryItem[] = [
     titleSi: "ඇතුගල්පුර ඔසු වෙද මැදුරේ යන්ත්‍ර ජීවම් කරන අවස්ථවක්",
     titleEn: "GOKKOLA ALTAR & CEREMONY",
     category: "RITUALS & CEREMONIES",
+    catLabelSi: "පූජා හා චාරිත්‍ර",
     image: "/images/gallery/gallery_02.jpg",
   },
   {
@@ -34,6 +38,7 @@ const galleryItems: GalleryItem[] = [
     titleSi: "ඇතුගල්පුර ඔසු වෙද මැදුරේ යන්ත්‍ර ජීවම් කරන අවස්ථවක්",
     titleEn: "TRADITIONAL HEALING RITUAL",
     category: "RITUALS & CEREMONIES",
+    catLabelSi: "පූජා හා චාරිත්‍ර",
     image: "/images/gallery/gallery_03.jpg",
   },
   {
@@ -41,6 +46,7 @@ const galleryItems: GalleryItem[] = [
     titleSi: "ඇතුගල්පුර ඔසු වෙද මැදුරේ යන්ත්‍ර ජීවම් කරන අවස්ථවක්",
     titleEn: "COMMUNITY BLESSING SESSION",
     category: "HEALING ENVIRONMENT",
+    catLabelSi: "වෙද මැදුරු පරිසරය",
     image: "/images/gallery/gallery_04.jpg",
   },
   {
@@ -48,6 +54,7 @@ const galleryItems: GalleryItem[] = [
     titleSi: "ඇතුගල්පුර ඔසු වෙද මැදුරේ යන්ත්‍ර ජීවම් කරන අවස්ථවක්",
     titleEn: "PAVILION RITUAL GATHERING",
     category: "HEALING ENVIRONMENT",
+    catLabelSi: "වෙද මැදුරු පරිසරය",
     image: "/images/gallery/gallery_05.jpg",
   },
   {
@@ -55,6 +62,7 @@ const galleryItems: GalleryItem[] = [
     titleSi: "සුවඳ දූප ජීවම් කරන අවසථවක්",
     titleEn: "SACRED INCENSE & OFFERINGS",
     category: "RITUALS & CEREMONIES",
+    catLabelSi: "පූජා හා චාරිත්‍ර",
     image: "/images/gallery/gallery_06.jpg",
   },
   {
@@ -62,6 +70,7 @@ const galleryItems: GalleryItem[] = [
     titleSi: "වද්‍රායුදය පිලිබද විමර්ශනාත්මක ගවේෂණය",
     titleEn: "ANCIENT HERITAGE SITE",
     category: "INSTITUTION",
+    catLabelSi: "ආයතනය",
     image: "/images/gallery/gallery_07.jpg",
   },
   {
@@ -69,6 +78,7 @@ const galleryItems: GalleryItem[] = [
     titleSi: "වද්‍රායුදය පිලිබද විමර්ශනාත්මක ගවේෂණය",
     titleEn: "HERITAGE LINEAGE PORTRAIT",
     category: "INSTITUTION",
+    catLabelSi: "ආයතනය",
     image: "/images/gallery/gallery_08.jpg",
   },
   {
@@ -76,6 +86,7 @@ const galleryItems: GalleryItem[] = [
     titleSi: "වද්‍රායුදය පිලිබද විමර්ශනාත්මක ගවේෂණය",
     titleEn: "TRADITIONAL ATTIRE & HERITAGE",
     category: "INSTITUTION",
+    catLabelSi: "ආයතනය",
     image: "/images/gallery/gallery_09.jpg",
   },
   {
@@ -83,6 +94,7 @@ const galleryItems: GalleryItem[] = [
     titleSi: "ඇතුගල්පුර ඔසු වෙද මැදුරේ යන්ත්‍ර ජීවම් කරන අවස්ථවක්",
     titleEn: "HANDCRAFTED GOKKOLA ART",
     category: "KANDYAN ARTWORK",
+    catLabelSi: "උඩරට කලා නිර්මාණ",
     image: "/images/gallery/gallery_10.jpg",
   },
   {
@@ -90,6 +102,7 @@ const galleryItems: GalleryItem[] = [
     titleSi: "සාම්ප්‍රදායික ඖෂධ සැකසීම",
     titleEn: "HERBAL & SEED PREPARATION",
     category: "MEDICINE PREPARATION",
+    catLabelSi: "ඖෂධ පිළියෙළ කිරීම",
     image: "/images/gallery/gallery_11.jpg",
   },
   {
@@ -97,6 +110,7 @@ const galleryItems: GalleryItem[] = [
     titleSi: "ඇතුගල්පුර ඔසු වෙද මැදුරේ තෙල් ජීවම් කරන අවස්ථවක්",
     titleEn: "SACRED SHRINE & DECOCTION",
     category: "MEDICINE PREPARATION",
+    catLabelSi: "ඖෂධ පිළියෙළ කිරීම",
     image: "/images/gallery/gallery_12.jpg",
   },
   {
@@ -104,6 +118,7 @@ const galleryItems: GalleryItem[] = [
     titleSi: "මාධ්‍ය සාකච්ඡා හා දැනුම බෙදාගැනීම",
     titleEn: "MEDIA & WISDOM SHARING",
     category: "INSTITUTION",
+    catLabelSi: "ආයතනය",
     image: "/images/gallery/gallery_13.jpg",
   },
   {
@@ -111,6 +126,7 @@ const galleryItems: GalleryItem[] = [
     titleSi: "මහා සංඝරත්නයේ ආශිර්වාදය",
     titleEn: "MONASTIC BLESSING & DIALOGUE",
     category: "HEALING ENVIRONMENT",
+    catLabelSi: "වෙද මැදුරු පරිසරය",
     image: "/images/gallery/gallery_14.jpg",
   },
   {
@@ -118,20 +134,22 @@ const galleryItems: GalleryItem[] = [
     titleSi: "ඇතුගල්පුර ඔසු වෙද මැදුරේ යන්ත්‍ර ජීවම් කරන අවස්ථවක්",
     titleEn: "SACRED THREAD & OFFERINGS",
     category: "RITUALS & CEREMONIES",
+    catLabelSi: "පූජා හා චාරිත්‍ර",
     image: "/images/gallery/gallery_15.jpg",
   },
 ];
 
 const categories = [
-  "ALL",
-  "RITUALS & CEREMONIES",
-  "MEDICINE PREPARATION",
-  "HEALING ENVIRONMENT",
-  "KANDYAN ARTWORK",
-  "INSTITUTION",
+  { key: "ALL", labelSi: "සියල්ල", labelEn: "ALL" },
+  { key: "RITUALS & CEREMONIES", labelSi: "පූජා හා චාරිත්‍ර", labelEn: "RITUALS & CEREMONIES" },
+  { key: "MEDICINE PREPARATION", labelSi: "ඖෂධ පිළියෙළ කිරීම", labelEn: "MEDICINE PREPARATION" },
+  { key: "HEALING ENVIRONMENT", labelSi: "වෙද මැදුරු පරිසරය", labelEn: "HEALING ENVIRONMENT" },
+  { key: "KANDYAN ARTWORK", labelSi: "උඩරට කලා නිර්මාණ", labelEn: "KANDYAN ARTWORK" },
+  { key: "INSTITUTION", labelSi: "ආයතනය", labelEn: "INSTITUTION" },
 ];
 
 export default function PhotosPage() {
+  const { lang } = useLanguage();
   const [selectedCat, setSelectedCat] = useState("ALL");
   const [selectedPhoto, setSelectedPhoto] = useState<GalleryItem | null>(null);
 
@@ -181,20 +199,24 @@ export default function PhotosPage() {
         <div className="relative z-10 max-w-[1440px] mx-auto px-6 lg:px-12 text-center space-y-4">
           <div className="flex items-center justify-center gap-2 text-[#C6A15B]">
             <Link href="/" className="font-cinzel text-xs tracking-[0.2em] hover:text-[#E2C98F] transition-colors">
-              HOME
+              {lang === "si" ? "මුල් පිටුව" : "HOME"}
             </Link>
             <span className="text-xs">/</span>
             <span className="font-cinzel font-bold text-xs tracking-[0.2em] text-[#E2C98F]">
-              PHOTOS
+              {lang === "si" ? "ඡායාරූප" : "PHOTOS"}
             </span>
           </div>
 
-          <h1 className="font-abhaya font-extrabold text-5xl sm:text-6xl lg:text-[76px] text-[#F5EBD8] tracking-tight">
-            ඡායාරූප ගැලරිය
+          <h1
+            className={`${
+              lang === "si" ? "font-abhaya font-extrabold text-5xl sm:text-6xl lg:text-[76px]" : "font-cinzel font-bold text-4xl sm:text-5xl lg:text-6xl"
+            } text-[#F5EBD8] tracking-tight`}
+          >
+            {lang === "si" ? "ඡායාරූප ගැලරිය" : "Photo Gallery"}
           </h1>
 
           <p className="font-cinzel text-sm sm:text-lg tracking-[0.25em] text-[#E2C98F] uppercase">
-            PHOTO GALLERY
+            {lang === "si" ? "අපගේ උරුමය සහ චාරිත්‍ර එකතුව" : "HERITAGE RITUALS & MOMENTS"}
           </p>
 
           <div className="flex items-center justify-center gap-3 pt-2">
@@ -211,14 +233,17 @@ export default function PhotosPage() {
           <div className="flex items-center justify-start lg:justify-center gap-2 overflow-x-auto no-scrollbar py-2">
             {categories.map((cat) => (
               <button
-                key={cat}
-                onClick={() => setSelectedCat(cat)}
-                className={`px-4 py-2 rounded-full font-cinzel text-xs tracking-wider transition-all whitespace-nowrap ${selectedCat === cat
-                  ? "bg-[#C6A15B] text-[#211D19] font-bold shadow-md"
-                  : "bg-transparent text-[#F5EBD8]/70 hover:text-[#E2C98F] border border-[#C6A15B]/30"
-                  }`}
+                key={cat.key}
+                onClick={() => setSelectedCat(cat.key)}
+                className={`px-4 py-2 rounded-full ${
+                  lang === "si" ? "font-yaldevi text-xs" : "font-cinzel text-xs tracking-wider"
+                } transition-all whitespace-nowrap ${
+                  selectedCat === cat.key
+                    ? "bg-[#C6A15B] text-[#211D19] font-bold shadow-md"
+                    : "bg-transparent text-[#F5EBD8]/70 hover:text-[#E2C98F] border border-[#C6A15B]/30"
+                }`}
               >
-                {cat}
+                {lang === "si" ? cat.labelSi : cat.labelEn}
               </button>
             ))}
           </div>
@@ -238,7 +263,7 @@ export default function PhotosPage() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={getAssetPath(item.image)}
-                  alt={item.titleEn}
+                  alt={lang === "si" ? item.titleSi : item.titleEn}
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
 
@@ -246,17 +271,21 @@ export default function PhotosPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-[#211D19] via-[#211D19]/60 to-transparent opacity-80 group-hover:opacity-95 transition-opacity duration-300 flex flex-col justify-end p-6">
                   <div className="transform group-hover:-translate-y-1 transition-transform duration-300">
                     <span className="font-cinzel font-bold text-[10px] text-[#C6A15B] tracking-widest uppercase block mb-1">
-                      {item.titleEn}
+                      {lang === "si" ? item.catLabelSi : item.category}
                     </span>
-                    <h3 className="font-abhaya font-bold text-2xl text-[#F5EBD8] leading-tight">
-                      {item.titleSi}
+                    <h3
+                      className={`${
+                        lang === "si" ? "font-abhaya font-bold text-2xl" : "font-cinzel font-bold text-base uppercase tracking-wide"
+                      } text-[#F5EBD8] leading-tight`}
+                    >
+                      {lang === "si" ? item.titleSi : item.titleEn}
                     </h3>
                   </div>
 
                   {/* View Details prompt on hover */}
                   <div className="flex items-center justify-between pt-3 mt-3 border-t border-[#C6A15B]/30 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    <span className="font-yaldevi text-xs text-[#E2C98F]">
-                      ඡායාරූපය බලන්න
+                    <span className={`${lang === "si" ? "font-yaldevi" : "font-cinzel uppercase tracking-wider"} text-xs text-[#E2C98F]`}>
+                      {lang === "si" ? "ඡායාරූපය බලන්න" : "View Photo"}
                     </span>
                     <span className="w-7 h-7 rounded-full bg-[#C6A15B] text-[#211D19] font-bold flex items-center justify-center text-sm">
                       +
@@ -281,6 +310,7 @@ export default function PhotosPage() {
           >
             <button
               onClick={() => setSelectedPhoto(null)}
+              aria-label={lang === "si" ? "වසන්න" : "Close lightbox"}
               className="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-[#581C24] text-white flex items-center justify-center text-lg hover:bg-[#C6A15B] hover:text-[#211D19] transition-colors"
             >
               ✕
@@ -289,7 +319,7 @@ export default function PhotosPage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={getAssetPath(selectedPhoto.image)}
-                alt={selectedPhoto.titleEn}
+                alt={lang === "si" ? selectedPhoto.titleSi : selectedPhoto.titleEn}
                 className="w-full h-full object-contain"
               />
               {filteredItems.length > 1 && (
@@ -311,20 +341,20 @@ export default function PhotosPage() {
                 </>
               )}
             </div>
-            <div className="p-6 bg-[#181411] flex items-center justify-between">
+            <div className="p-6 bg-[#181411] flex items-center justify-between gap-4">
               <div>
-                <span className="font-cinzel text-xs text-[#C6A15B] tracking-widest uppercase">
-                  {selectedPhoto.titleEn}
+                <span className="font-cinzel text-xs text-[#C6A15B] tracking-widest uppercase block">
+                  {lang === "si" ? selectedPhoto.catLabelSi : selectedPhoto.category}
                 </span>
-                <h3 className="font-abhaya font-bold text-2xl text-[#F5EBD8]">
-                  {selectedPhoto.titleSi}
+                <h3 className={`${lang === "si" ? "font-abhaya font-bold text-2xl" : "font-cinzel font-bold text-lg uppercase"} text-[#F5EBD8]`}>
+                  {lang === "si" ? selectedPhoto.titleSi : selectedPhoto.titleEn}
                 </h3>
               </div>
               <button
                 onClick={() => setSelectedPhoto(null)}
-                className="px-5 py-2 rounded border border-[#C6A15B] text-[#E2C98F] font-cinzel text-xs tracking-wider hover:bg-[#C6A15B] hover:text-[#211D19] transition-colors"
+                className="px-5 py-2 rounded border border-[#C6A15B] text-[#E2C98F] font-cinzel text-xs tracking-wider hover:bg-[#C6A15B] hover:text-[#211D19] transition-colors shrink-0"
               >
-                CLOSE
+                {lang === "si" ? "වසන්න" : "CLOSE"}
               </button>
             </div>
           </div>

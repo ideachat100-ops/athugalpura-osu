@@ -2,11 +2,13 @@
 
 import React, { useEffect, useState } from "react";
 import { getAssetPath } from "@/lib/basePath";
+import { useLanguage } from "@/context/LanguageContext";
 
 const STORAGE_KEY = "athugalpura_intro_seen";
 
 export default function InitialLoader() {
   const [phase, setPhase] = useState<"visible" | "fading" | "hidden">("visible");
+  const { lang } = useLanguage();
 
   useEffect(() => {
     try {
@@ -88,11 +90,17 @@ export default function InitialLoader() {
 
       {/* Brand Wordmark & Golden Progress Line */}
       <div className="relative z-10 mt-6 text-center space-y-2 animate-loader-text">
-        <h2 className="font-abhaya font-extrabold text-3xl sm:text-4xl text-[#C6A15B] tracking-wide">
-          ඇතුගල්පුර ඔසු
-        </h2>
+        {lang === "si" ? (
+          <h2 className="font-abhaya font-extrabold text-3xl sm:text-4xl text-[#C6A15B] tracking-wide">
+            ඇතුගල්පුර ඔසු
+          </h2>
+        ) : (
+          <h2 className="font-cinzel font-extrabold text-2xl sm:text-3xl text-[#C6A15B] tracking-[0.22em] uppercase">
+            ATHUGALPURA OSU
+          </h2>
+        )}
         <p className="font-cinzel text-[11px] sm:text-xs tracking-[0.35em] text-[#E2C98F]/85 uppercase">
-          ATHUGALPURA OSU
+          {lang === "si" ? "හෙළ වෙදකම හා මන්ත්‍ර ශාස්ත්‍රය" : "HELA WEDAKAMA & MANTHRA SHASTHRAYA"}
         </p>
 
         {/* Golden Progress Track */}
